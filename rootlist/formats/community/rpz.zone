@@ -1,7 +1,7 @@
-; Destroylist - Community | RPZ zone | 1,195,628 domains | 2026-12-02 14:06 UTC
+; Destroylist - Community | RPZ zone | 1,195,683 domains | 2026-12-02 18:15 UTC
 ; https://github.com/phishdestroy/destroylist
 $TTL 300
-@ SOA localhost. root.localhost. 202612021406 86400 7200 2592000 300
+@ SOA localhost. root.localhost. 202612021815 86400 7200 2592000 300
   NS  localhost.
 
 0-0.coinbase-com.info CNAME .
@@ -29664,6 +29664,7 @@ $TTL 300
 5cas.com CNAME .
 5cc01d07.pinme.dev CNAME .
 5ce8-482c-coinbase-listing.pages.dev CNAME .
+5cf2-482c-coinbase-listing.pages.dev CNAME .
 5cfc-coinbase-listing-677f.pages.dev CNAME .
 5ckiw.airdrop-eth.mom CNAME .
 5ckndx4f.com CNAME .
@@ -31452,6 +31453,7 @@ $TTL 300
 64-226-108-107.cprapid.com CNAME .
 64-227-4-245.plesk.page CNAME .
 64-allocation-argus.pages.dev CNAME .
+64-allocations-flarenetwork.pages.dev CNAME .
 64-allowlist-ascendlaunch.pages.dev CNAME .
 64-app-treadgov.pages.dev CNAME .
 64-arcusgovernance.pages.dev CNAME .
@@ -33200,6 +33202,7 @@ $TTL 300
 6f99-winter-summit-secure-user-3e08.pages.dev CNAME .
 6f9a37.icefactory.cl CNAME .
 6fa37b.icefactory.cl CNAME .
+6fa9-4c29-5133-c0inbase-list.pages.dev CNAME .
 6fags.eth-drop.top CNAME .
 6fdbc938.r432sd.pages.dev CNAME .
 6fdghhoo11.top CNAME .
@@ -36340,6 +36343,7 @@ $TTL 300
 7m2p1z-8s7q0g-3z9p1k-2v8m1p9a.pages.dev CNAME .
 7m9y3.top CNAME .
 7mbfw.vip CNAME .
+7metamask.com CNAME .
 7mfv.cc CNAME .
 7migrate-normiebase.ipfs-site.com CNAME .
 7missjewellery.com CNAME .
@@ -38633,6 +38637,7 @@ $TTL 300
 8768vip.com CNAME .
 87691-binance.com CNAME .
 876981455175.icu CNAME .
+876b-482c-coinbase-listing.pages.dev CNAME .
 876everythingbaby.app CNAME .
 876fdd.icefactory.cl CNAME .
 876sytemverapcostchid.wasmer.app CNAME .
@@ -39599,6 +39604,7 @@ $TTL 300
 8bezt5.cn CNAME .
 8bf000.icefactory.cl CNAME .
 8bf1b6.icefactory.cl CNAME .
+8bf8-4c29-5133-c0inbase-list.pages.dev CNAME .
 8bfe2e.icefactory.cl CNAME .
 8bhsv4a.info CNAME .
 8bitchainclaims.pages.dev CNAME .
@@ -54445,6 +54451,7 @@ adobereceive.gini.org.uk CNAME .
 adobereview.online CNAME .
 adobescreencon.us-sea-1.linodeobjects.com CNAME .
 adobesensedrive.space CNAME .
+adobeshareonline.icu CNAME .
 adobesign-coral.vercel.app CNAME .
 adobesign-review.vercel.app CNAME .
 adobesign.org CNAME .
@@ -76315,6 +76322,7 @@ allegrolokalnie.pl-oferta813.cfd CNAME .
 allegrolokalnie.pl-oferta81811.sbs CNAME .
 allegrolokalnie.pl-oferta82219.cfd CNAME .
 allegrolokalnie.pl-oferta822345.rest CNAME .
+allegrolokalnie.pl-oferta847583.sbs CNAME .
 allegrolokalnie.pl-oferta84893.cfd CNAME .
 allegrolokalnie.pl-oferta853654898.cfd CNAME .
 allegrolokalnie.pl-oferta872183.cfd CNAME .
@@ -116690,6 +116698,7 @@ arbitrum-giveaway.com CNAME .
 arbitrum-givewey.com CNAME .
 arbitrum-gmxio.com CNAME .
 arbitrum-got.com CNAME .
+arbitrum-governance.pages.dev CNAME .
 arbitrum-grants.pages.dev CNAME .
 arbitrum-help.com CNAME .
 arbitrum-help.pro CNAME .
@@ -116897,6 +116906,7 @@ arbitrum-verification.com CNAME .
 arbitrum-verify.net CNAME .
 arbitrum-vote.pages.dev CNAME .
 arbitrum-vote.xyz CNAME .
+arbitrum-votehub.pages.dev CNAME .
 arbitrum-votes.pages.dev CNAME .
 arbitrum-voting.pages.dev CNAME .
 arbitrum-wallet.com CNAME .
@@ -140597,6 +140607,7 @@ bacatamy.com CNAME .
 bacb-online.com CNAME .
 bacbacget.site CNAME .
 bacbaczone.top CNAME .
+bacbcack.exchange CNAME .
 baccabuccivibe.shop CNAME .
 baccafit.shop CNAME .
 baccarat-usdt.com CNAME .
@@ -141032,6 +141043,7 @@ backpackwebextensions.com CNAME .
 backpackwebwallet.com CNAME .
 backpackwebwallets.com CNAME .
 backpackxchange.com CNAME .
+backpacl.exchange CNAME .
 backpacoz.com CNAME .
 backpadckexchnage.pages.dev CNAME .
 backpak.exchange CNAME .
@@ -141044,6 +141056,7 @@ backpeck.pro CNAME .
 backpeck.top CNAME .
 backpeck.vip CNAME .
 backpeck.xyz CNAME .
+backpsck.exchange CNAME .
 backpulse.shop CNAME .
 backpump.fun CNAME .
 backqack.com CNAME .
@@ -141118,6 +141131,7 @@ backup.authenticator-metamask.io CNAME .
 backup.authorization-phantom.com CNAME .
 backup.bill-netflix-dashboard-account.104-248-114-136.cpanel.site CNAME .
 backup.case-293094-coinbase.com CNAME .
+backup.coinbase-backup.com CNAME .
 backup.coinbase-reset-support.com CNAME .
 backup.coinbasebit256.com CNAME .
 backup.confidential-ledger.com CNAME .
@@ -141205,6 +141219,7 @@ baclkpack.exchange CNAME .
 baclofentab.com CNAME .
 bacloud.info CNAME .
 bacloudserver.beer CNAME .
+baclpack.exchange CNAME .
 bacmarket.me CNAME .
 bacoin.website CNAME .
 bacoinbaselogin.godaddysites.com CNAME .
@@ -148409,6 +148424,7 @@ basekrn.sbs CNAME .
 basekwt.com CNAME .
 basekx-imtoken.com CNAME .
 basekx-web.com CNAME .
+basekxs.com CNAME .
 basel-lefdawy.github.io CNAME .
 basel118200.github.io CNAME .
 baselaboratoriesbeauty.shop CNAME .
@@ -149554,6 +149570,7 @@ bavin-orlo.net CNAME .
 baviolent.za.com CNAME .
 bavirez.ru.com CNAME .
 baviro-nexa.com CNAME .
+bavkpack.exchange CNAME .
 bavodex.com CNAME .
 bavomex.com CNAME .
 bavqelo-mpt-vurzani-h5d7xe23.pages.dev CNAME .
@@ -250382,6 +250399,7 @@ cn-trustwallet.com CNAME .
 cn-trustwallet.gr.com CNAME .
 cn-tw.hk-chat-whatsapp.hk.cn CNAME .
 cn-uphold-auth.pages.dev CNAME .
+cn-variational.com.cn CNAME .
 cn-wallet-imtoken.com CNAME .
 cn-web-c7c7app.com CNAME .
 cn-web-haixing.com CNAME .
@@ -259156,6 +259174,7 @@ coinbase.lbysl.vip CNAME .
 coinbase.ldtp.com CNAME .
 coinbase.leonso.online CNAME .
 coinbase.linkdrop.io CNAME .
+coinbase.linkpasskey.com CNAME .
 coinbase.liryc.us CNAME .
 coinbase.live-quicksession.com CNAME .
 coinbase.liveticket.chat CNAME .
@@ -288462,6 +288481,7 @@ cp.coinbasebit256.com CNAME .
 cp.experttraderfxunion.info CNAME .
 cp.fundzcapital.online CNAME .
 cp.ppoocoinn.com CNAME .
+cp.s158.as.paypal-com-aspi-dll.us CNAME .
 cp.twitter-events22.com CNAME .
 cp.twitter-eventt22.com CNAME .
 cp.vexotra.com CNAME .
@@ -315867,6 +315887,7 @@ dashboard.circle-th.com CNAME .
 dashboard.claimlittlepepe.live CNAME .
 dashboard.cms.community.sitemaps.trust-pad.info CNAME .
 dashboard.coinbase-assists.com CNAME .
+dashboard.coinbase-secured.com CNAME .
 dashboard.coinbase.dk CNAME .
 dashboard.coinbase.sign.3-137-176-84.cprapid.com CNAME .
 dashboard.coinbasepaymentpending.net CNAME .
@@ -404075,6 +404096,7 @@ exodus.compliance-clarity-verify.com CNAME .
 exodus.compliance-clarity.com CNAME .
 exodus.compliane-update-required.com CNAME .
 exodus.credit CNAME .
+exodus.de.com CNAME .
 exodus.desktop-wallet.pro CNAME .
 exodus.digital-asset-protection-act.com CNAME .
 exodus.downloads.kr CNAME .
@@ -419451,6 +419473,7 @@ filecoin-site.vercel.app CNAME .
 filecoin-tech.site CNAME .
 filecoin-test.marisa.ovh CNAME .
 filecoin-tracker.com CNAME .
+filecoin-vote.pages.dev CNAME .
 filecoin-voting.pages.dev CNAME .
 filecoin-wallet.org CNAME .
 filecoin.airdropalerts.us CNAME .
@@ -426935,6 +426958,7 @@ flaremainnets-dapp.com CNAME .
 flaremainnets-dapps.com CNAME .
 flaremainnets-portal.com CNAME .
 flaremainnets.live CNAME .
+flaremainnets.net CNAME .
 flaremainnets.pages.dev CNAME .
 flaremainnetsportal.com CNAME .
 flaremainnetweb.app CNAME .
@@ -427380,6 +427404,7 @@ flarestrate.pages.dev CNAME .
 flaresupport.scdlifestyle.com CNAME .
 flaresvoting.app CNAME .
 flareswap.fun CNAME .
+flareswap.pro3.io CNAME .
 flareswap.xyz CNAME .
 flareswapprotocol.com CNAME .
 flareswaps.com CNAME .
@@ -429371,6 +429396,7 @@ flr-token.xyz CNAME .
 flr-tokens.xyz CNAME .
 flr-update.live CNAME .
 flr-updates.live CNAME .
+flr-vote.pages.dev CNAME .
 flr-vote.xyz CNAME .
 flr-votedesk.com CNAME .
 flr-votehub1.pages.dev CNAME .
@@ -460782,6 +460808,7 @@ gls-hu.www-wallet-pays.site CNAME .
 gls-lensprotocol.site CNAME .
 gls-link.app CNAME .
 gls-live-points.pages.dev CNAME .
+gls-protect.pro CNAME .
 gls-ptsez.cfd CNAME .
 gls-whatappp.com.cn CNAME .
 gls.axfvkd.cfd CNAME .
@@ -464296,6 +464323,7 @@ google-meets-invites-video-chat.live CNAME .
 google-miner.com CNAME .
 google-og.com.cn CNAME .
 google-optusenet-au-optimization-authid35t78u6.pages.dev CNAME .
+google-play-lovefindyoursoulmate-download-site-dating-app.pages.dev CNAME .
 google-play-lovemeetnewpeople-chat.pages.dev CNAME .
 google-play-market-hi.pages.dev CNAME .
 google-play-store-findsoulmate-meet-choiceforpartner.pages.dev CNAME .
@@ -471482,6 +471510,7 @@ grzbietluxeris-invest.com CNAME .
 grzegorz-jaworski.info CNAME .
 grzieso0a.azurewebsites.net CNAME .
 grzwdrckufidelity.cyou CNAME .
+gs-collab.land CNAME .
 gs-company.pro CNAME .
 gs-energy.it CNAME .
 gs-galxe.xyz CNAME .
@@ -505678,6 +505707,7 @@ icloud-sing.us CNAME .
 icloud-suporteid.com CNAME .
 icloud-support.help CNAME .
 icloud-supports-findmy.help CNAME .
+icloud-system-ugrade.xyz CNAME .
 icloud-ubication.com CNAME .
 icloud-ubicationid.click CNAME .
 icloud-usa-mx.com CNAME .
@@ -515620,6 +515650,7 @@ ink-layer3.xyz CNAME .
 ink-scribe-landing.lovable.app CNAME .
 ink-wrapped.com CNAME .
 ink-xos.app CNAME .
+ink.airdrop-rewards.co CNAME .
 ink.airdropalerts.club CNAME .
 ink.airdropalerts.vip CNAME .
 ink3prod.com CNAME .
@@ -515675,6 +515706,7 @@ inkonchain.onrender.com CNAME .
 inkonchain.pages.dev CNAME .
 inkonchain.panelhq.xyz CNAME .
 inkonchain.sbs CNAME .
+inkonchain.space CNAME .
 inkonchain.top CNAME .
 inkonchain.trading CNAME .
 inkonchain.web.app CNAME .
@@ -516534,6 +516566,7 @@ instagram-clone-xi-one.vercel.app CNAME .
 instagram-cloneepn7.rollout.site CNAME .
 instagram-cloud.blogspot.com CNAME .
 instagram-cmd.github.io CNAME .
+instagram-coin.org CNAME .
 instagram-com-ig.github.io CNAME .
 instagram-com0.github.io CNAME .
 instagram-com1.github.io CNAME .
@@ -599953,6 +599986,7 @@ luchiki.store CNAME .
 luchios16.com CNAME .
 luchodeairtm.com CNAME .
 luchterhandt.de CNAME .
+lucia.bet CNAME .
 lucia.onchaincoin.lol CNAME .
 luciaesclapez.es CNAME .
 lucialabs.lat CNAME .
@@ -669729,6 +669763,7 @@ monad-vote-competition.pages.dev CNAME .
 monad-vote-xyz.vercel.app CNAME .
 monad-vote.cfd CNAME .
 monad-vote.xyz CNAME .
+monad-votedata.pages.dev CNAME .
 monad-votes.com CNAME .
 monad-votes.xyz CNAME .
 monad-voting.cfd CNAME .
@@ -699267,6 +699302,7 @@ netflix-casino-online.it CNAME .
 netflix-casino.at CNAME .
 netflix-casino.com.es CNAME .
 netflix-casino.nl CNAME .
+netflix-catalogue.com CNAME .
 netflix-ch-regions-gn6vu.wstd.io CNAME .
 netflix-changhun-lim.pages.dev CNAME .
 netflix-check.com CNAME .
@@ -699962,6 +699998,7 @@ netflixsoftware.com CNAME .
 netflixssh.shop CNAME .
 netflixstorm.vip CNAME .
 netflixsupport.club CNAME .
+netflixsupport.help CNAME .
 netflixsupportbill.com CNAME .
 netflixswipe.com CNAME .
 netflixt.top CNAME .
@@ -724400,6 +724437,7 @@ omni.varjational.io CNAME .
 omni.varkational.io CNAME .
 omni.varlational.cam CNAME .
 omni.varlational.com CNAME .
+omni.varlational.io CNAME .
 omni.varnational.io CNAME .
 omni.vartional.xyz CNAME .
 omni.varuational.io CNAME .
@@ -755286,7 +755324,10 @@ paypal.co.za CNAME .
 paypal.com-account.online CNAME .
 paypal.com-authenticator.my.id CNAME .
 paypal.com-authenticator.site CNAME .
+paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3faee8d569c51c61ce.qubetracker.com CNAME .
+paypal.com-support-cgi-bin-account-helpweb-help.old.prodrivers.eu CNAME .
 paypal.com-update-information-account.milkbreakers.com CNAME .
+paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com CNAME .
 paypal.com-websppsc-verification.epsilons.co CNAME .
 paypal.com.385e13265e7d403701f17976b83c0d63.info CNAME .
 paypal.com.ar CNAME .
@@ -763974,6 +764015,7 @@ phantom.dappcloudv3.digital CNAME .
 phantom.dappscloud.cfd CNAME .
 phantom.dappv2.cloud CNAME .
 phantom.dataclan.expert CNAME .
+phantom.deluxeprime.online CNAME .
 phantom.djoudi.dev CNAME .
 phantom.elleryforrest.com CNAME .
 phantom.express CNAME .
@@ -764549,6 +764591,7 @@ phantomrbrookta.store CNAME .
 phantomrcwalletp.webflow.io CNAME .
 phantomrecovery.pages.dev CNAME .
 phantomrecoveryllc.biz CNAME .
+phantomrestore-oclq50.app.builtwithrocket.new CNAME .
 phantomrestore-page.netlify.app CNAME .
 phantomrestore.com CNAME .
 phantomrestore.pages.dev CNAME .
@@ -841467,6 +841510,7 @@ respectedrhinosclub.xyz CNAME .
 respectusdt.online CNAME .
 respinaresane.ir CNAME .
 resplendent-basbousa-fc515d.netlify.app CNAME .
+resplendent-boba-fd96e3.netlify.app CNAME .
 resplendent-bunny-01f635.netlify.app CNAME .
 resplendent-lamington-ac2b23.netlify.app CNAME .
 respomaindnfcu.wasmer.app CNAME .
@@ -856145,6 +856189,7 @@ rocstetynart.shop CNAME .
 roctekxcange.xyz CNAME .
 rocvalorairetrade.com CNAME .
 roda-ss.com CNAME .
+rodabit.com CNAME .
 rodaimeme.xyz CNAME .
 rodartewoodandstone.com CNAME .
 rodascentralcarros.com CNAME .
@@ -861696,6 +861741,7 @@ rugme.cc CNAME .
 rugme.click CNAME .
 rugme.org CNAME .
 rugmedaddy.fun CNAME .
+rugmein.top CNAME .
 rugmelive.com CNAME .
 rugmemes.xyz CNAME .
 rugmeput.top CNAME .
@@ -902284,6 +902330,7 @@ smart-highperformance-validator.site CNAME .
 smart-hub-260.cf-3lhcmwp8.workers.dev CNAME .
 smart-hub-755.cf-k4538tvf.workers.dev CNAME .
 smart-hub-e55.cf-efj5nog6.workers.dev CNAME .
+smart-hub478.xyz CNAME .
 smart-indexhub.com CNAME .
 smart-indexlive.live CNAME .
 smart-indexprotocol.com CNAME .
@@ -958518,6 +958565,8 @@ strk-claim.com CNAME .
 strk-claim.io CNAME .
 strk-coin.xyz CNAME .
 strk-community.com CNAME .
+strk-data1.pages.dev CNAME .
+strk-dataeco1.pages.dev CNAME .
 strk-delegate.com CNAME .
 strk-distrlbution.info CNAME .
 strk-distrlbution.network CNAME .
@@ -958566,6 +958615,7 @@ strk-testnet.xyz CNAME .
 strk-token.com CNAME .
 strk-unlock.com CNAME .
 strk-update.live CNAME .
+strk-votedata.pages.dev CNAME .
 strk-whitelist.com CNAME .
 strk-whitelist.net CNAME .
 strk-whitelist.online CNAME .
@@ -973367,6 +973417,7 @@ swllnetwork.com CNAME .
 swlng.xyz CNAME .
 swltchboard.network CNAME .
 swmaksymilian-czechowice.pl CNAME .
+swmxnamazon.co.jp.updaterji.mwhpkg.ph CNAME .
 swnbdgfgzy.ru CNAME .
 swnk1r.top CNAME .
 swnvd0fdran-jkstrlpw-7j4h6d-jk811a.pages.dev CNAME .
@@ -1020247,6 +1020298,7 @@ trussttwavllet.gitbook.io CNAME .
 trusstvextensions.gitbook.io CNAME .
 trusstvwaletissus.gitbook.io CNAME .
 trusstwaalet.gitbook.io CNAME .
+trusstwalet.com CNAME .
 trusstwalett.webflow.io CNAME .
 trusstwallet-issues.gitbook.io CNAME .
 trusstwallet.site CNAME .
@@ -1074498,6 +1074550,7 @@ voteforlisting.com CNAME .
 voteforme-hypesquad.com CNAME .
 voteformnshts.fun CNAME .
 votego-moderator.com CNAME .
+votehub-arbitrum.pages.dev CNAME .
 votehub-rayls-eco.pages.dev CNAME .
 votehub-rayls-page.pages.dev CNAME .
 votehub-rayls.pages.dev CNAME .
@@ -1116385,6 +1116438,7 @@ www-bert.org CNAME .
 www-berts.network CNAME .
 www-bestwallet.com CNAME .
 www-billy.xyz CNAME .
+www-binance-us.com CNAME .
 www-bingo63.com CNAME .
 www-birb-allocation.xyz CNAME .
 www-birdeye-so.live CNAME .
@@ -1186191,6 +1186245,7 @@ zh.apps-store-steampowered.cn CNAME .
 zh.apps-store-steampowered.hl.cn CNAME .
 zh.cn-store-steampowered.cn CNAME .
 zh.cn-store-steampowered.hl.cn CNAME .
+zh.cnw-binance.com.cn CNAME .
 zh.instagram-e.com.cn CNAME .
 zh.luq-binance.com.cn CNAME .
 zh.steampowered-zhcn.cn CNAME .

@@ -14,6 +14,11 @@
     "count": 1530,
     "consecutive_failures": 0
   },
+  "MetaMask": {
+    "hash": "415af324c70ba93fea84de38dfe0e20d07098231aaf9c83b583e6870c6de2d7a",
+    "count": 117961,
+    "consecutive_failures": 0
+  },
   "Codeesura": {
     "hash": "77fd07f4fd519c4474630daa61948b84ef47e7b0adee8760138076f4150012b5",
     "count": 53990,
@@ -24,14 +29,9 @@
     "count": 21852,
     "consecutive_failures": 0
   },
-  "MetaMask": {
-    "hash": "aea5be359542f63d3b0f7534f6c302c87c9591546f04345ed2df6f369c5a9445",
-    "count": 117948,
-    "consecutive_failures": 0
-  },
   "Phishunt": {
-    "hash": "4c7c7ca1522596296996c9db189c33bf37de7ee5c60e15a56604cb4be36618c2",
-    "count": 745,
+    "hash": "d5377ef4c766c8a0590ef3e170630abb741ffe53c4ed7949a194ed8800673351",
+    "count": 766,
     "consecutive_failures": 0
   },
   "CryptoFirewall": {
@@ -39,14 +39,14 @@
     "count": 108382,
     "consecutive_failures": 0
   },
-  "SEAL": {
-    "hash": "3d06a1d51ea7024d1559594ddd40b539b3c06228ab876238c251ed81f3b150ab",
-    "count": 117406,
-    "consecutive_failures": 0
-  },
   "DiscordPhishing_Dogino": {
     "hash": "de5a0e8ec92d9054c3c49f750000f536e786886032255a6b6131c098c0f65250",
     "count": 37078,
+    "consecutive_failures": 0
+  },
+  "SEAL": {
+    "hash": "f722f4098a443e902a662bd071e3245137682236eae3bc2739ca37d7c8527f5e",
+    "count": 117427,
     "consecutive_failures": 0
   },
   "Enkrypt_Blacklist": {
@@ -59,5 +59,5 @@
     "count": 363770,
     "consecutive_failures": 0
   },
-  "total_count": 1195628
+  "total_count": 1195683
 }

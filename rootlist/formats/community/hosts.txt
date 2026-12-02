@@ -1,4 +1,4 @@
-# Destroylist - Community | hosts | 1,195,628 domains | 2026-12-02 14:06 UTC
+# Destroylist - Community | hosts | 1,195,683 domains | 2026-12-02 18:15 UTC
 # https://github.com/phishdestroy/destroylist
 
 0.0.0.0 0-0.coinbase-com.info
@@ -29661,6 +29661,7 @@
 0.0.0.0 5cas.com
 0.0.0.0 5cc01d07.pinme.dev
 0.0.0.0 5ce8-482c-coinbase-listing.pages.dev
+0.0.0.0 5cf2-482c-coinbase-listing.pages.dev
 0.0.0.0 5cfc-coinbase-listing-677f.pages.dev
 0.0.0.0 5ckiw.airdrop-eth.mom
 0.0.0.0 5ckndx4f.com
@@ -31449,6 +31450,7 @@
 0.0.0.0 64-226-108-107.cprapid.com
 0.0.0.0 64-227-4-245.plesk.page
 0.0.0.0 64-allocation-argus.pages.dev
+0.0.0.0 64-allocations-flarenetwork.pages.dev
 0.0.0.0 64-allowlist-ascendlaunch.pages.dev
 0.0.0.0 64-app-treadgov.pages.dev
 0.0.0.0 64-arcusgovernance.pages.dev
@@ -33197,6 +33199,7 @@
 0.0.0.0 6f99-winter-summit-secure-user-3e08.pages.dev
 0.0.0.0 6f9a37.icefactory.cl
 0.0.0.0 6fa37b.icefactory.cl
+0.0.0.0 6fa9-4c29-5133-c0inbase-list.pages.dev
 0.0.0.0 6fags.eth-drop.top
 0.0.0.0 6fdbc938.r432sd.pages.dev
 0.0.0.0 6fdghhoo11.top
@@ -36337,6 +36340,7 @@
 0.0.0.0 7m2p1z-8s7q0g-3z9p1k-2v8m1p9a.pages.dev
 0.0.0.0 7m9y3.top
 0.0.0.0 7mbfw.vip
+0.0.0.0 7metamask.com
 0.0.0.0 7mfv.cc
 0.0.0.0 7migrate-normiebase.ipfs-site.com
 0.0.0.0 7missjewellery.com
@@ -38630,6 +38634,7 @@
 0.0.0.0 8768vip.com
 0.0.0.0 87691-binance.com
 0.0.0.0 876981455175.icu
+0.0.0.0 876b-482c-coinbase-listing.pages.dev
 0.0.0.0 876everythingbaby.app
 0.0.0.0 876fdd.icefactory.cl
 0.0.0.0 876sytemverapcostchid.wasmer.app
@@ -39596,6 +39601,7 @@
 0.0.0.0 8bezt5.cn
 0.0.0.0 8bf000.icefactory.cl
 0.0.0.0 8bf1b6.icefactory.cl
+0.0.0.0 8bf8-4c29-5133-c0inbase-list.pages.dev
 0.0.0.0 8bfe2e.icefactory.cl
 0.0.0.0 8bhsv4a.info
 0.0.0.0 8bitchainclaims.pages.dev
@@ -54442,6 +54448,7 @@
 0.0.0.0 adobereview.online
 0.0.0.0 adobescreencon.us-sea-1.linodeobjects.com
 0.0.0.0 adobesensedrive.space
+0.0.0.0 adobeshareonline.icu
 0.0.0.0 adobesign-coral.vercel.app
 0.0.0.0 adobesign-review.vercel.app
 0.0.0.0 adobesign.org
@@ -76312,6 +76319,7 @@
 0.0.0.0 allegrolokalnie.pl-oferta81811.sbs
 0.0.0.0 allegrolokalnie.pl-oferta82219.cfd
 0.0.0.0 allegrolokalnie.pl-oferta822345.rest
+0.0.0.0 allegrolokalnie.pl-oferta847583.sbs
 0.0.0.0 allegrolokalnie.pl-oferta84893.cfd
 0.0.0.0 allegrolokalnie.pl-oferta853654898.cfd
 0.0.0.0 allegrolokalnie.pl-oferta872183.cfd
@@ -116687,6 +116695,7 @@
 0.0.0.0 arbitrum-givewey.com
 0.0.0.0 arbitrum-gmxio.com
 0.0.0.0 arbitrum-got.com
+0.0.0.0 arbitrum-governance.pages.dev
 0.0.0.0 arbitrum-grants.pages.dev
 0.0.0.0 arbitrum-help.com
 0.0.0.0 arbitrum-help.pro
@@ -116894,6 +116903,7 @@
 0.0.0.0 arbitrum-verify.net
 0.0.0.0 arbitrum-vote.pages.dev
 0.0.0.0 arbitrum-vote.xyz
+0.0.0.0 arbitrum-votehub.pages.dev
 0.0.0.0 arbitrum-votes.pages.dev
 0.0.0.0 arbitrum-voting.pages.dev
 0.0.0.0 arbitrum-wallet.com
@@ -140594,6 +140604,7 @@
 0.0.0.0 bacb-online.com
 0.0.0.0 bacbacget.site
 0.0.0.0 bacbaczone.top
+0.0.0.0 bacbcack.exchange
 0.0.0.0 baccabuccivibe.shop
 0.0.0.0 baccafit.shop
 0.0.0.0 baccarat-usdt.com
@@ -141029,6 +141040,7 @@
 0.0.0.0 backpackwebwallet.com
 0.0.0.0 backpackwebwallets.com
 0.0.0.0 backpackxchange.com
+0.0.0.0 backpacl.exchange
 0.0.0.0 backpacoz.com
 0.0.0.0 backpadckexchnage.pages.dev
 0.0.0.0 backpak.exchange
@@ -141041,6 +141053,7 @@
 0.0.0.0 backpeck.top
 0.0.0.0 backpeck.vip
 0.0.0.0 backpeck.xyz
+0.0.0.0 backpsck.exchange
 0.0.0.0 backpulse.shop
 0.0.0.0 backpump.fun
 0.0.0.0 backqack.com
@@ -141115,6 +141128,7 @@
 0.0.0.0 backup.authorization-phantom.com
 0.0.0.0 backup.bill-netflix-dashboard-account.104-248-114-136.cpanel.site
 0.0.0.0 backup.case-293094-coinbase.com
+0.0.0.0 backup.coinbase-backup.com
 0.0.0.0 backup.coinbase-reset-support.com
 0.0.0.0 backup.coinbasebit256.com
 0.0.0.0 backup.confidential-ledger.com
@@ -141202,6 +141216,7 @@
 0.0.0.0 baclofentab.com
 0.0.0.0 bacloud.info
 0.0.0.0 bacloudserver.beer
+0.0.0.0 baclpack.exchange
 0.0.0.0 bacmarket.me
 0.0.0.0 bacoin.website
 0.0.0.0 bacoinbaselogin.godaddysites.com
@@ -148406,6 +148421,7 @@
 0.0.0.0 basekwt.com
 0.0.0.0 basekx-imtoken.com
 0.0.0.0 basekx-web.com
+0.0.0.0 basekxs.com
 0.0.0.0 basel-lefdawy.github.io
 0.0.0.0 basel118200.github.io
 0.0.0.0 baselaboratoriesbeauty.shop
@@ -149551,6 +149567,7 @@
 0.0.0.0 baviolent.za.com
 0.0.0.0 bavirez.ru.com
 0.0.0.0 baviro-nexa.com
+0.0.0.0 bavkpack.exchange
 0.0.0.0 bavodex.com
 0.0.0.0 bavomex.com
 0.0.0.0 bavqelo-mpt-vurzani-h5d7xe23.pages.dev
@@ -250379,6 +250396,7 @@
 0.0.0.0 cn-trustwallet.gr.com
 0.0.0.0 cn-tw.hk-chat-whatsapp.hk.cn
 0.0.0.0 cn-uphold-auth.pages.dev
+0.0.0.0 cn-variational.com.cn
 0.0.0.0 cn-wallet-imtoken.com
 0.0.0.0 cn-web-c7c7app.com
 0.0.0.0 cn-web-haixing.com
@@ -259153,6 +259171,7 @@
 0.0.0.0 coinbase.ldtp.com
 0.0.0.0 coinbase.leonso.online
 0.0.0.0 coinbase.linkdrop.io
+0.0.0.0 coinbase.linkpasskey.com
 0.0.0.0 coinbase.liryc.us
 0.0.0.0 coinbase.live-quicksession.com
 0.0.0.0 coinbase.liveticket.chat
@@ -288459,6 +288478,7 @@
 0.0.0.0 cp.experttraderfxunion.info
 0.0.0.0 cp.fundzcapital.online
 0.0.0.0 cp.ppoocoinn.com
+0.0.0.0 cp.s158.as.paypal-com-aspi-dll.us
 0.0.0.0 cp.twitter-events22.com
 0.0.0.0 cp.twitter-eventt22.com
 0.0.0.0 cp.vexotra.com
@@ -315864,6 +315884,7 @@
 0.0.0.0 dashboard.claimlittlepepe.live
 0.0.0.0 dashboard.cms.community.sitemaps.trust-pad.info
 0.0.0.0 dashboard.coinbase-assists.com
+0.0.0.0 dashboard.coinbase-secured.com
 0.0.0.0 dashboard.coinbase.dk
 0.0.0.0 dashboard.coinbase.sign.3-137-176-84.cprapid.com
 0.0.0.0 dashboard.coinbasepaymentpending.net
@@ -404072,6 +404093,7 @@
 0.0.0.0 exodus.compliance-clarity.com
 0.0.0.0 exodus.compliane-update-required.com
 0.0.0.0 exodus.credit
+0.0.0.0 exodus.de.com
 0.0.0.0 exodus.desktop-wallet.pro
 0.0.0.0 exodus.digital-asset-protection-act.com
 0.0.0.0 exodus.downloads.kr
@@ -419448,6 +419470,7 @@
 0.0.0.0 filecoin-tech.site
 0.0.0.0 filecoin-test.marisa.ovh
 0.0.0.0 filecoin-tracker.com
+0.0.0.0 filecoin-vote.pages.dev
 0.0.0.0 filecoin-voting.pages.dev
 0.0.0.0 filecoin-wallet.org
 0.0.0.0 filecoin.airdropalerts.us
@@ -426932,6 +426955,7 @@
 0.0.0.0 flaremainnets-dapps.com
 0.0.0.0 flaremainnets-portal.com
 0.0.0.0 flaremainnets.live
+0.0.0.0 flaremainnets.net
 0.0.0.0 flaremainnets.pages.dev
 0.0.0.0 flaremainnetsportal.com
 0.0.0.0 flaremainnetweb.app
@@ -427377,6 +427401,7 @@
 0.0.0.0 flaresupport.scdlifestyle.com
 0.0.0.0 flaresvoting.app
 0.0.0.0 flareswap.fun
+0.0.0.0 flareswap.pro3.io
 0.0.0.0 flareswap.xyz
 0.0.0.0 flareswapprotocol.com
 0.0.0.0 flareswaps.com
@@ -429368,6 +429393,7 @@
 0.0.0.0 flr-tokens.xyz
 0.0.0.0 flr-update.live
 0.0.0.0 flr-updates.live
+0.0.0.0 flr-vote.pages.dev
 0.0.0.0 flr-vote.xyz
 0.0.0.0 flr-votedesk.com
 0.0.0.0 flr-votehub1.pages.dev
@@ -460779,6 +460805,7 @@
 0.0.0.0 gls-lensprotocol.site
 0.0.0.0 gls-link.app
 0.0.0.0 gls-live-points.pages.dev
+0.0.0.0 gls-protect.pro
 0.0.0.0 gls-ptsez.cfd
 0.0.0.0 gls-whatappp.com.cn
 0.0.0.0 gls.axfvkd.cfd
@@ -464293,6 +464320,7 @@
 0.0.0.0 google-miner.com
 0.0.0.0 google-og.com.cn
 0.0.0.0 google-optusenet-au-optimization-authid35t78u6.pages.dev
+0.0.0.0 google-play-lovefindyoursoulmate-download-site-dating-app.pages.dev
 0.0.0.0 google-play-lovemeetnewpeople-chat.pages.dev
 0.0.0.0 google-play-market-hi.pages.dev
 0.0.0.0 google-play-store-findsoulmate-meet-choiceforpartner.pages.dev
@@ -471479,6 +471507,7 @@
 0.0.0.0 grzegorz-jaworski.info
 0.0.0.0 grzieso0a.azurewebsites.net
 0.0.0.0 grzwdrckufidelity.cyou
+0.0.0.0 gs-collab.land
 0.0.0.0 gs-company.pro
 0.0.0.0 gs-energy.it
 0.0.0.0 gs-galxe.xyz
@@ -505675,6 +505704,7 @@
 0.0.0.0 icloud-suporteid.com
 0.0.0.0 icloud-support.help
 0.0.0.0 icloud-supports-findmy.help
+0.0.0.0 icloud-system-ugrade.xyz
 0.0.0.0 icloud-ubication.com
 0.0.0.0 icloud-ubicationid.click
 0.0.0.0 icloud-usa-mx.com
@@ -515617,6 +515647,7 @@
 0.0.0.0 ink-scribe-landing.lovable.app
 0.0.0.0 ink-wrapped.com
 0.0.0.0 ink-xos.app
+0.0.0.0 ink.airdrop-rewards.co
 0.0.0.0 ink.airdropalerts.club
 0.0.0.0 ink.airdropalerts.vip
 0.0.0.0 ink3prod.com
@@ -515672,6 +515703,7 @@
 0.0.0.0 inkonchain.pages.dev
 0.0.0.0 inkonchain.panelhq.xyz
 0.0.0.0 inkonchain.sbs
+0.0.0.0 inkonchain.space
 0.0.0.0 inkonchain.top
 0.0.0.0 inkonchain.trading
 0.0.0.0 inkonchain.web.app
@@ -516531,6 +516563,7 @@
 0.0.0.0 instagram-cloneepn7.rollout.site
 0.0.0.0 instagram-cloud.blogspot.com
 0.0.0.0 instagram-cmd.github.io
+0.0.0.0 instagram-coin.org
 0.0.0.0 instagram-com-ig.github.io
 0.0.0.0 instagram-com0.github.io
 0.0.0.0 instagram-com1.github.io
@@ -599950,6 +599983,7 @@
 0.0.0.0 luchios16.com
 0.0.0.0 luchodeairtm.com
 0.0.0.0 luchterhandt.de
+0.0.0.0 lucia.bet
 0.0.0.0 lucia.onchaincoin.lol
 0.0.0.0 luciaesclapez.es
 0.0.0.0 lucialabs.lat
@@ -669726,6 +669760,7 @@
 0.0.0.0 monad-vote-xyz.vercel.app
 0.0.0.0 monad-vote.cfd
 0.0.0.0 monad-vote.xyz
+0.0.0.0 monad-votedata.pages.dev
 0.0.0.0 monad-votes.com
 0.0.0.0 monad-votes.xyz
 0.0.0.0 monad-voting.cfd
@@ -699264,6 +699299,7 @@
 0.0.0.0 netflix-casino.at
 0.0.0.0 netflix-casino.com.es
 0.0.0.0 netflix-casino.nl
+0.0.0.0 netflix-catalogue.com
 0.0.0.0 netflix-ch-regions-gn6vu.wstd.io
 0.0.0.0 netflix-changhun-lim.pages.dev
 0.0.0.0 netflix-check.com
@@ -699959,6 +699995,7 @@
 0.0.0.0 netflixssh.shop
 0.0.0.0 netflixstorm.vip
 0.0.0.0 netflixsupport.club
+0.0.0.0 netflixsupport.help
 0.0.0.0 netflixsupportbill.com
 0.0.0.0 netflixswipe.com
 0.0.0.0 netflixt.top
@@ -724397,6 +724434,7 @@
 0.0.0.0 omni.varkational.io
 0.0.0.0 omni.varlational.cam
 0.0.0.0 omni.varlational.com
+0.0.0.0 omni.varlational.io
 0.0.0.0 omni.varnational.io
 0.0.0.0 omni.vartional.xyz
 0.0.0.0 omni.varuational.io
@@ -755283,7 +755321,10 @@
 0.0.0.0 paypal.com-account.online
 0.0.0.0 paypal.com-authenticator.my.id
 0.0.0.0 paypal.com-authenticator.site
+0.0.0.0 paypal.com-cgi-bin-webscr.cmd-login-submit.dispatch-5885d80a13c0db1f8e263663d3faee8d569c51c61ce.qubetracker.com
+0.0.0.0 paypal.com-support-cgi-bin-account-helpweb-help.old.prodrivers.eu
 0.0.0.0 paypal.com-update-information-account.milkbreakers.com
+0.0.0.0 paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com
 0.0.0.0 paypal.com-websppsc-verification.epsilons.co
 0.0.0.0 paypal.com.385e13265e7d403701f17976b83c0d63.info
 0.0.0.0 paypal.com.ar
@@ -763971,6 +764012,7 @@
 0.0.0.0 phantom.dappscloud.cfd
 0.0.0.0 phantom.dappv2.cloud
 0.0.0.0 phantom.dataclan.expert
+0.0.0.0 phantom.deluxeprime.online
 0.0.0.0 phantom.djoudi.dev
 0.0.0.0 phantom.elleryforrest.com
 0.0.0.0 phantom.express
@@ -764546,6 +764588,7 @@
 0.0.0.0 phantomrcwalletp.webflow.io
 0.0.0.0 phantomrecovery.pages.dev
 0.0.0.0 phantomrecoveryllc.biz
+0.0.0.0 phantomrestore-oclq50.app.builtwithrocket.new
 0.0.0.0 phantomrestore-page.netlify.app
 0.0.0.0 phantomrestore.com
 0.0.0.0 phantomrestore.pages.dev
@@ -841464,6 +841507,7 @@
 0.0.0.0 respectusdt.online
 0.0.0.0 respinaresane.ir
 0.0.0.0 resplendent-basbousa-fc515d.netlify.app
+0.0.0.0 resplendent-boba-fd96e3.netlify.app
 0.0.0.0 resplendent-bunny-01f635.netlify.app
 0.0.0.0 resplendent-lamington-ac2b23.netlify.app
 0.0.0.0 respomaindnfcu.wasmer.app
@@ -856142,6 +856186,7 @@
 0.0.0.0 roctekxcange.xyz
 0.0.0.0 rocvalorairetrade.com
 0.0.0.0 roda-ss.com
+0.0.0.0 rodabit.com
 0.0.0.0 rodaimeme.xyz
 0.0.0.0 rodartewoodandstone.com
 0.0.0.0 rodascentralcarros.com
@@ -861693,6 +861738,7 @@
 0.0.0.0 rugme.click
 0.0.0.0 rugme.org
 0.0.0.0 rugmedaddy.fun
+0.0.0.0 rugmein.top
 0.0.0.0 rugmelive.com
 0.0.0.0 rugmemes.xyz
 0.0.0.0 rugmeput.top
@@ -902281,6 +902327,7 @@
 0.0.0.0 smart-hub-260.cf-3lhcmwp8.workers.dev
 0.0.0.0 smart-hub-755.cf-k4538tvf.workers.dev
 0.0.0.0 smart-hub-e55.cf-efj5nog6.workers.dev
+0.0.0.0 smart-hub478.xyz
 0.0.0.0 smart-indexhub.com
 0.0.0.0 smart-indexlive.live
 0.0.0.0 smart-indexprotocol.com
@@ -958515,6 +958562,8 @@
 0.0.0.0 strk-claim.io
 0.0.0.0 strk-coin.xyz
 0.0.0.0 strk-community.com
+0.0.0.0 strk-data1.pages.dev
+0.0.0.0 strk-dataeco1.pages.dev
 0.0.0.0 strk-delegate.com
 0.0.0.0 strk-distrlbution.info
 0.0.0.0 strk-distrlbution.network
@@ -958563,6 +958612,7 @@
 0.0.0.0 strk-token.com
 0.0.0.0 strk-unlock.com
 0.0.0.0 strk-update.live
+0.0.0.0 strk-votedata.pages.dev
 0.0.0.0 strk-whitelist.com
 0.0.0.0 strk-whitelist.net
 0.0.0.0 strk-whitelist.online
@@ -973364,6 +973414,7 @@
 0.0.0.0 swlng.xyz
 0.0.0.0 swltchboard.network
 0.0.0.0 swmaksymilian-czechowice.pl
+0.0.0.0 swmxnamazon.co.jp.updaterji.mwhpkg.ph
 0.0.0.0 swnbdgfgzy.ru
 0.0.0.0 swnk1r.top
 0.0.0.0 swnvd0fdran-jkstrlpw-7j4h6d-jk811a.pages.dev
@@ -1020244,6 +1020295,7 @@
 0.0.0.0 trusstvextensions.gitbook.io
 0.0.0.0 trusstvwaletissus.gitbook.io
 0.0.0.0 trusstwaalet.gitbook.io
+0.0.0.0 trusstwalet.com
 0.0.0.0 trusstwalett.webflow.io
 0.0.0.0 trusstwallet-issues.gitbook.io
 0.0.0.0 trusstwallet.site
@@ -1074495,6 +1074547,7 @@
 0.0.0.0 voteforme-hypesquad.com
 0.0.0.0 voteformnshts.fun
 0.0.0.0 votego-moderator.com
+0.0.0.0 votehub-arbitrum.pages.dev
 0.0.0.0 votehub-rayls-eco.pages.dev
 0.0.0.0 votehub-rayls-page.pages.dev
 0.0.0.0 votehub-rayls.pages.dev
@@ -1116382,6 +1116435,7 @@
 0.0.0.0 www-berts.network
 0.0.0.0 www-bestwallet.com
 0.0.0.0 www-billy.xyz
+0.0.0.0 www-binance-us.com
 0.0.0.0 www-bingo63.com
 0.0.0.0 www-birb-allocation.xyz
 0.0.0.0 www-birdeye-so.live
@@ -1186188,6 +1186242,7 @@
 0.0.0.0 zh.apps-store-steampowered.hl.cn
 0.0.0.0 zh.cn-store-steampowered.cn
 0.0.0.0 zh.cn-store-steampowered.hl.cn
+0.0.0.0 zh.cnw-binance.com.cn
 0.0.0.0 zh.instagram-e.com.cn
 0.0.0.0 zh.luq-binance.com.cn
 0.0.0.0 zh.steampowered-zhcn.cn

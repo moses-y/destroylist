@@ -1,8 +1,8 @@
-Sync: -110 MetaMask, +6 Phishunt, -5 SEAL
+Sync: +13 MetaMask, +21 Phishunt, +21 SEAL
 
-Total domains: 1,195,628
+Total domains: 1,195,683
 
 Changes:
-- MetaMask: -110
-- Phishunt: +6
-- SEAL: -5
+- MetaMask: +13
+- Phishunt: +21
+- SEAL: +21
