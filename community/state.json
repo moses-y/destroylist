@@ -1,7 +1,7 @@
 {
-  "Codeesura": {
-    "hash": "77fd07f4fd519c4474630daa61948b84ef47e7b0adee8760138076f4150012b5",
-    "count": 53990,
+  "OpenPhish": {
+    "hash": "1a9f0fbc9d1424f144b0ef48b993f21320ea6bc3c271cf433e8afd5046da97f7",
+    "count": 292,
     "consecutive_failures": 0
   },
   "Polkadot": {
@@ -9,19 +9,14 @@
     "count": 53990,
     "consecutive_failures": 0
   },
-  "OpenPhish": {
-    "hash": "1a9f0fbc9d1424f144b0ef48b993f21320ea6bc3c271cf433e8afd5046da97f7",
-    "count": 292,
-    "consecutive_failures": 0
-  },
-  "MetaMask": {
-    "hash": "6d1dfb54c5bc1921df159c2246704fab95e61015376ab6101ba9ff9eeac5b148",
-    "count": 118058,
-    "consecutive_failures": 0
-  },
   "SPMedia_DetectedURLs": {
     "hash": "52c041c4cd77ff3f19d6459397872645cab285e6ac8fc0884c425a170668d31f",
     "count": 1530,
+    "consecutive_failures": 0
+  },
+  "Codeesura": {
+    "hash": "77fd07f4fd519c4474630daa61948b84ef47e7b0adee8760138076f4150012b5",
+    "count": 53990,
     "consecutive_failures": 0
   },
   "DiscordPhishing_Nikolai": {
@@ -29,9 +24,14 @@
     "count": 21852,
     "consecutive_failures": 0
   },
+  "MetaMask": {
+    "hash": "aea5be359542f63d3b0f7534f6c302c87c9591546f04345ed2df6f369c5a9445",
+    "count": 117948,
+    "consecutive_failures": 0
+  },
   "Phishunt": {
-    "hash": "7d585997e12f81013cfe603f5c757f0a34f36e50f6359c429f5aee40100d8df0",
-    "count": 739,
+    "hash": "4c7c7ca1522596296996c9db189c33bf37de7ee5c60e15a56604cb4be36618c2",
+    "count": 745,
     "consecutive_failures": 0
   },
   "CryptoFirewall": {
@@ -39,19 +39,14 @@
     "count": 108382,
     "consecutive_failures": 0
   },
+  "SEAL": {
+    "hash": "3d06a1d51ea7024d1559594ddd40b539b3c06228ab876238c251ed81f3b150ab",
+    "count": 117406,
+    "consecutive_failures": 0
+  },
   "DiscordPhishing_Dogino": {
     "hash": "de5a0e8ec92d9054c3c49f750000f536e786886032255a6b6131c098c0f65250",
     "count": 37078,
-    "consecutive_failures": 0
-  },
-  "SEAL": {
-    "hash": "72451b25d3b7809fb8efe43cf730e4115cb99d136338523503e5785d53f908c1",
-    "count": 117411,
-    "consecutive_failures": 0
-  },
-  "ScamSniffer": {
-    "hash": "b1f48e8c5357a3b0e4b269d840e143a6a81acb2440ed680f66d70cc241ede21c",
-    "count": 363770,
     "consecutive_failures": 0
   },
   "Enkrypt_Blacklist": {
@@ -59,5 +54,10 @@
     "count": 243830,
     "consecutive_failures": 0
   },
-  "total_count": 1195604
+  "ScamSniffer": {
+    "hash": "b1f48e8c5357a3b0e4b269d840e143a6a81acb2440ed680f66d70cc241ede21c",
+    "count": 363770,
+    "consecutive_failures": 0
+  },
+  "total_count": 1195628
 }

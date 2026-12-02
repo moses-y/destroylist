@@ -1,7 +1,7 @@
-; Destroylist - Community | RPZ zone | 1,195,604 domains | 2026-12-02 12:30 UTC
+; Destroylist - Community | RPZ zone | 1,195,628 domains | 2026-12-02 14:06 UTC
 ; https://github.com/phishdestroy/destroylist
 $TTL 300
-@ SOA localhost. root.localhost. 202612021230 86400 7200 2592000 300
+@ SOA localhost. root.localhost. 202612021406 86400 7200 2592000 300
   NS  localhost.
 
 0-0.coinbase-com.info CNAME .
@@ -11049,6 +11049,7 @@ $TTL 300
 1adb37.icefactory.cl CNAME .
 1ae5-4c29-5133-c0inbase-list.pages.dev CNAME .
 1aed6c.icefactory.cl CNAME .
+1af8-482c-coinbase-listing.pages.dev CNAME .
 1afen32.cc CNAME .
 1aggregation.com CNAME .
 1aggregation.net CNAME .
@@ -22931,6 +22932,7 @@ $TTL 300
 3dstudiobd.com CNAME .
 3dtrump.xyz CNAME .
 3dzied.top CNAME .
+3e09-67ae-colnbase-listings.pages.dev CNAME .
 3e0d-482c-coinbase-listing.pages.dev CNAME .
 3e1e961f.lightchainwalletverifierhub.pages.dev CNAME .
 3e5ak-l1y-zlax-7pzqs-11-09-2026-hh.pages.dev CNAME .
@@ -24755,6 +24757,7 @@ $TTL 300
 43092.tw CNAME .
 430932-coinbase.com CNAME .
 430986-coinbase.com CNAME .
+430d-482c-coinbase-listing.pages.dev CNAME .
 431-curvefi.pages.dev CNAME .
 431-reallocate-flare.pages.dev CNAME .
 43112-cdn-satoshilabs.com CNAME .
@@ -28663,6 +28666,7 @@ $TTL 300
 556b6de6.pathsss.pages.dev CNAME .
 556yabo.com CNAME .
 557-reallocate-flare.pages.dev CNAME .
+5570-4c29-5133-c0inbase-list.pages.dev CNAME .
 5570634148-3lb.pages.dev CNAME .
 5570634148-41s.pages.dev CNAME .
 557158-crypto.com CNAME .
@@ -31217,6 +31221,7 @@ $TTL 300
 629546-coinbase.com CNAME .
 629574-coinbase.com CNAME .
 629592-coinbase.com CNAME .
+6296-67ae-colnbase-listings.pages.dev CNAME .
 629631-coinbase.com CNAME .
 629641-coinbase.com CNAME .
 629841coinbase.com CNAME .
@@ -31853,6 +31858,7 @@ $TTL 300
 65654wweesswwdtrtggrsse.weeblysite.com CNAME .
 65657.pages.dev CNAME .
 6567582591-pt3.pages.dev CNAME .
+6568-67ae-colnbase-listings.pages.dev CNAME .
 656830-coinbase.com CNAME .
 6568bdfa15f2f206de383621--elegant-dango-fe59cb.netlify.app CNAME .
 656yabo.com CNAME .
@@ -32689,6 +32695,7 @@ $TTL 300
 686748.opensea-gifts.com CNAME .
 686863.xyz CNAME .
 6868dc.com CNAME .
+686c-67ae-colnbase-listings.pages.dev CNAME .
 686dc80e05a94c21.trustmss.cc CNAME .
 686shopgear.shop CNAME .
 68707.cc CNAME .
@@ -36131,6 +36138,7 @@ $TTL 300
 7deadlysinsquiz.online CNAME .
 7ded-67ae-colnbase-listings.pages.dev CNAME .
 7df545d1-cdca-423c-adf5-b04119d24a91.coinbaseswitch.com CNAME .
+7dfa-482c-coinbase-listing.pages.dev CNAME .
 7dgw.com CNAME .
 7dhpfsm.cc CNAME .
 7dhzrw85gm-cell.github.io CNAME .
@@ -39550,6 +39558,7 @@ $TTL 300
 8aca51e0.ewedfeewe.pages.dev CNAME .
 8acd0e.icefactory.cl CNAME .
 8adiletasarim.com CNAME .
+8afc-4c29-5133-c0inbase-list.pages.dev CNAME .
 8afd-482c-coinbase-listing.pages.dev CNAME .
 8ajx6-uvc-4vds-noat8-07-09-2026-hh.pages.dev CNAME .
 8ampf.pro CNAME .
@@ -204019,7 +204028,9 @@ canton-tges-com.pages.dev CNAME .
 canton-tges-net.pages.dev CNAME .
 canton-vmetrics.cttestnet.pathrocknetwork.org CNAME .
 canton-voreproject11.pages.dev CNAME .
+canton-vote-15r.pages.dev CNAME .
 canton-vote.pages.dev CNAME .
+canton-votedata.pages.dev CNAME .
 canton-votehub55.pages.dev CNAME .
 canton-votes.pages.dev CNAME .
 canton-wallet.cttestnet.pathrocknetwork.org CNAME .
@@ -210742,6 +210753,7 @@ cc8080.net CNAME .
 cc9090.net CNAME .
 cc943e1d.bonuszircuit.pages.dev CNAME .
 cc94dc3cc94dc30f1f04bba2960fcc94dc30f1f04bba2.pages.dev CNAME .
+cc97-67ae-colnbase-listings.pages.dev CNAME .
 cc9c-67ae-colnbase-listings.pages.dev CNAME .
 cca-uniswap.com CNAME .
 cca42f.arcadejafet.cl CNAME .
@@ -261147,6 +261159,7 @@ coinbaselltsion.gitbook.io CNAME .
 coinbasellxtion.gitbook.io CNAME .
 coinbaseloan.com CNAME .
 coinbaseloans.com CNAME .
+coinbaselock.com CNAME .
 coinbaselog-en.pages.dev CNAME .
 coinbaselog-in.pages.dev CNAME .
 coinbaselog-in.webflow.io CNAME .
@@ -362500,6 +362513,7 @@ e23859.icefactory.cl CNAME .
 e25040c0c305567e12d0a6ee8ea2197e6d74c5c7.s3.eu-central-3.ionoscloud.com CNAME .
 e28d-4c29-5133-c0inbase-list.pages.dev CNAME .
 e2a3-482c-coinbase-listing.pages.dev CNAME .
+e2ae-d9f0-cb-listings.pages.dev CNAME .
 e2agy-lnl-y1r9-o0le0-17-09-2026-hh.pages.dev CNAME .
 e2ahzt2.pro CNAME .
 e2b37f.icefactory.cl CNAME .
@@ -416919,6 +416933,7 @@ ff6000.me CNAME .
 ff6000.online CNAME .
 ff6060.net CNAME .
 ff6aa7.arcadejafet.cl CNAME .
+ff6b-482c-coinbase-listing.pages.dev CNAME .
 ff6bad.arcadejafet.cl CNAME .
 ff7.live CNAME .
 ff700ff.co CNAME .
@@ -548139,6 +548154,7 @@ kineitiq.cc CNAME .
 kineitiq.com CNAME .
 kineitiq.org CNAME .
 kineitiq.xyz CNAME .
+kineitiqcom.webflow.io CNAME .
 kineitq-foundation.org CNAME .
 kinela.mx CNAME .
 kinemasterwithoutwatermark.app CNAME .
@@ -559422,6 +559438,7 @@ krakenhclogin.gitbook.io CNAME .
 krakenhcoins.wixstudio.com CNAME .
 krakenhelpdesk.jimdosite.com CNAME .
 krakenhelpdesks.com CNAME .
+krakenhelping.com CNAME .
 krakenhelplogin.pages.dev CNAME .
 krakenhelpnow.readthedocs.io CNAME .
 krakenhelpslogin.pages.dev CNAME .
@@ -561503,6 +561520,7 @@ krkenloin158.godaddysites.com CNAME .
 krkenloin17.godaddysites.com CNAME .
 krkenloin19.godaddysites.com CNAME .
 krkenloin3.godaddysites.com CNAME .
+krkenloin30.godaddysites.com CNAME .
 krkenloin4.godaddysites.com CNAME .
 krkenloin45.godaddysites.com CNAME .
 krkenloin50.godaddysites.com CNAME .
@@ -639269,6 +639287,7 @@ metamask.store CNAME .
 metamask.su CNAME .
 metamask.super-link.vip CNAME .
 metamask.support CNAME .
+metamask.surf CNAME .
 metamask.sx CNAME .
 metamask.sync-ddns.sbs CNAME .
 metamask.sync-net.sbs CNAME .
@@ -772643,8 +772662,10 @@ plowson.site CNAME .
 ploxqenj.top CNAME .
 ploy-markt.com CNAME .
 ployconnect.pages.dev CNAME .
+ploymaket.com CNAME .
 ploymarket.com CNAME .
 ploymarket.fun CNAME .
+ploymart.com CNAME .
 ploysync.pages.dev CNAME .
 ployv1.pages.dev CNAME .
 ployv2.pages.dev CNAME .
@@ -939089,6 +939110,7 @@ starknet-verification.web.app CNAME .
 starknet-verify.vercel.app CNAME .
 starknet-vote.pages.dev CNAME .
 starknet-vote.xyz CNAME .
+starknet-votedata.pages.dev CNAME .
 starknet-votes.pages.dev CNAME .
 starknet-voting.pages.dev CNAME .
 starknet-voting.xyz CNAME .
@@ -1058738,6 +1058760,7 @@ variational-season.xyz CNAME .
 variational-tge.icu CNAME .
 variational-tge.xyz CNAME .
 variational-vaults.com CNAME .
+variational-vote.pages.dev CNAME .
 variational-vote.xyz CNAME .
 variational.airdop.co CNAME .
 variational.airdrop-rewards.co CNAME .
@@ -1092574,6 +1092597,7 @@ web05app.com CNAME .
 web05call.com CNAME .
 web05driver.com CNAME .
 web05meet.us CNAME .
+web05n.us.com CNAME .
 web05r.us CNAME .
 web05room.com CNAME .
 web05us.com CNAME .

@@ -4,9 +4,9 @@
 ! Homepage: https://github.com/phishdestroy/destroylist
 ! License: https://github.com/phishdestroy/destroylist/blob/main/LICENSE
 ! Expires: 1 day
-! Last modified: 2026-12-02 12:30 UTC
-! Version: 202612021230
-! Total domains: 1,195,604
+! Last modified: 2026-12-02 14:06 UTC
+! Version: 202612021406
+! Total domains: 1,195,628
 ||0-0.coinbase-com.info^
 ||0-0.icu^
 ||0-105.com^
@@ -11052,6 +11052,7 @@
 ||1adb37.icefactory.cl^
 ||1ae5-4c29-5133-c0inbase-list.pages.dev^
 ||1aed6c.icefactory.cl^
+||1af8-482c-coinbase-listing.pages.dev^
 ||1afen32.cc^
 ||1aggregation.com^
 ||1aggregation.net^
@@ -22934,6 +22935,7 @@
 ||3dstudiobd.com^
 ||3dtrump.xyz^
 ||3dzied.top^
+||3e09-67ae-colnbase-listings.pages.dev^
 ||3e0d-482c-coinbase-listing.pages.dev^
 ||3e1e961f.lightchainwalletverifierhub.pages.dev^
 ||3e5ak-l1y-zlax-7pzqs-11-09-2026-hh.pages.dev^
@@ -24758,6 +24760,7 @@
 ||43092.tw^
 ||430932-coinbase.com^
 ||430986-coinbase.com^
+||430d-482c-coinbase-listing.pages.dev^
 ||431-curvefi.pages.dev^
 ||431-reallocate-flare.pages.dev^
 ||43112-cdn-satoshilabs.com^
@@ -28666,6 +28669,7 @@
 ||556b6de6.pathsss.pages.dev^
 ||556yabo.com^
 ||557-reallocate-flare.pages.dev^
+||5570-4c29-5133-c0inbase-list.pages.dev^
 ||5570634148-3lb.pages.dev^
 ||5570634148-41s.pages.dev^
 ||557158-crypto.com^
@@ -31220,6 +31224,7 @@
 ||629546-coinbase.com^
 ||629574-coinbase.com^
 ||629592-coinbase.com^
+||6296-67ae-colnbase-listings.pages.dev^
 ||629631-coinbase.com^
 ||629641-coinbase.com^
 ||629841coinbase.com^
@@ -31856,6 +31861,7 @@
 ||65654wweesswwdtrtggrsse.weeblysite.com^
 ||65657.pages.dev^
 ||6567582591-pt3.pages.dev^
+||6568-67ae-colnbase-listings.pages.dev^
 ||656830-coinbase.com^
 ||6568bdfa15f2f206de383621--elegant-dango-fe59cb.netlify.app^
 ||656yabo.com^
@@ -32692,6 +32698,7 @@
 ||686748.opensea-gifts.com^
 ||686863.xyz^
 ||6868dc.com^
+||686c-67ae-colnbase-listings.pages.dev^
 ||686dc80e05a94c21.trustmss.cc^
 ||686shopgear.shop^
 ||68707.cc^
@@ -36134,6 +36141,7 @@
 ||7deadlysinsquiz.online^
 ||7ded-67ae-colnbase-listings.pages.dev^
 ||7df545d1-cdca-423c-adf5-b04119d24a91.coinbaseswitch.com^
+||7dfa-482c-coinbase-listing.pages.dev^
 ||7dgw.com^
 ||7dhpfsm.cc^
 ||7dhzrw85gm-cell.github.io^
@@ -39553,6 +39561,7 @@
 ||8aca51e0.ewedfeewe.pages.dev^
 ||8acd0e.icefactory.cl^
 ||8adiletasarim.com^
+||8afc-4c29-5133-c0inbase-list.pages.dev^
 ||8afd-482c-coinbase-listing.pages.dev^
 ||8ajx6-uvc-4vds-noat8-07-09-2026-hh.pages.dev^
 ||8ampf.pro^
@@ -204022,7 +204031,9 @@
 ||canton-tges-net.pages.dev^
 ||canton-vmetrics.cttestnet.pathrocknetwork.org^
 ||canton-voreproject11.pages.dev^
+||canton-vote-15r.pages.dev^
 ||canton-vote.pages.dev^
+||canton-votedata.pages.dev^
 ||canton-votehub55.pages.dev^
 ||canton-votes.pages.dev^
 ||canton-wallet.cttestnet.pathrocknetwork.org^
@@ -210745,6 +210756,7 @@
 ||cc9090.net^
 ||cc943e1d.bonuszircuit.pages.dev^
 ||cc94dc3cc94dc30f1f04bba2960fcc94dc30f1f04bba2.pages.dev^
+||cc97-67ae-colnbase-listings.pages.dev^
 ||cc9c-67ae-colnbase-listings.pages.dev^
 ||cca-uniswap.com^
 ||cca42f.arcadejafet.cl^
@@ -261150,6 +261162,7 @@
 ||coinbasellxtion.gitbook.io^
 ||coinbaseloan.com^
 ||coinbaseloans.com^
+||coinbaselock.com^
 ||coinbaselog-en.pages.dev^
 ||coinbaselog-in.pages.dev^
 ||coinbaselog-in.webflow.io^
@@ -362503,6 +362516,7 @@
 ||e25040c0c305567e12d0a6ee8ea2197e6d74c5c7.s3.eu-central-3.ionoscloud.com^
 ||e28d-4c29-5133-c0inbase-list.pages.dev^
 ||e2a3-482c-coinbase-listing.pages.dev^
+||e2ae-d9f0-cb-listings.pages.dev^
 ||e2agy-lnl-y1r9-o0le0-17-09-2026-hh.pages.dev^
 ||e2ahzt2.pro^
 ||e2b37f.icefactory.cl^
@@ -416922,6 +416936,7 @@
 ||ff6000.online^
 ||ff6060.net^
 ||ff6aa7.arcadejafet.cl^
+||ff6b-482c-coinbase-listing.pages.dev^
 ||ff6bad.arcadejafet.cl^
 ||ff7.live^
 ||ff700ff.co^
@@ -548142,6 +548157,7 @@
 ||kineitiq.com^
 ||kineitiq.org^
 ||kineitiq.xyz^
+||kineitiqcom.webflow.io^
 ||kineitq-foundation.org^
 ||kinela.mx^
 ||kinemasterwithoutwatermark.app^
@@ -559425,6 +559441,7 @@
 ||krakenhcoins.wixstudio.com^
 ||krakenhelpdesk.jimdosite.com^
 ||krakenhelpdesks.com^
+||krakenhelping.com^
 ||krakenhelplogin.pages.dev^
 ||krakenhelpnow.readthedocs.io^
 ||krakenhelpslogin.pages.dev^
@@ -561506,6 +561523,7 @@
 ||krkenloin17.godaddysites.com^
 ||krkenloin19.godaddysites.com^
 ||krkenloin3.godaddysites.com^
+||krkenloin30.godaddysites.com^
 ||krkenloin4.godaddysites.com^
 ||krkenloin45.godaddysites.com^
 ||krkenloin50.godaddysites.com^
@@ -639272,6 +639290,7 @@
 ||metamask.su^
 ||metamask.super-link.vip^
 ||metamask.support^
+||metamask.surf^
 ||metamask.sx^
 ||metamask.sync-ddns.sbs^
 ||metamask.sync-net.sbs^
@@ -772646,8 +772665,10 @@
 ||ploxqenj.top^
 ||ploy-markt.com^
 ||ployconnect.pages.dev^
+||ploymaket.com^
 ||ploymarket.com^
 ||ploymarket.fun^
+||ploymart.com^
 ||ploysync.pages.dev^
 ||ployv1.pages.dev^
 ||ployv2.pages.dev^
@@ -939092,6 +939113,7 @@
 ||starknet-verify.vercel.app^
 ||starknet-vote.pages.dev^
 ||starknet-vote.xyz^
+||starknet-votedata.pages.dev^
 ||starknet-votes.pages.dev^
 ||starknet-voting.pages.dev^
 ||starknet-voting.xyz^
@@ -1058741,6 +1058763,7 @@
 ||variational-tge.icu^
 ||variational-tge.xyz^
 ||variational-vaults.com^
+||variational-vote.pages.dev^
 ||variational-vote.xyz^
 ||variational.airdop.co^
 ||variational.airdrop-rewards.co^
@@ -1092577,6 +1092600,7 @@
 ||web05call.com^
 ||web05driver.com^
 ||web05meet.us^
+||web05n.us.com^
 ||web05r.us^
 ||web05room.com^
 ||web05us.com^
