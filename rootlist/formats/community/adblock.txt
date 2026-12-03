@@ -4,8 +4,8 @@
 ! Homepage: https://github.com/phishdestroy/destroylist
 ! License: https://github.com/phishdestroy/destroylist/blob/main/LICENSE
 ! Expires: 1 day
-! Last modified: 2026-12-03 15:04 UTC
-! Version: 202612031504
+! Last modified: 2026-12-03 16:51 UTC
+! Version: 202612031651
 ! Total domains: 1,196,881
 ||0-0.coinbase-com.info^
 ||0-0.icu^
