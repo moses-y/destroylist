@@ -1,8 +1,8 @@
 {
  "date": "2026-12-03",
  "period_start": "2026-12-03T00:00:00+00:00",
- "period_end": "2026-12-03T16:52:02.686797+00:00",
- "complete": false,
+ "period_end": "2026-12-04T00:00:00+00:00",
+ "complete": true,
  "primary_added": [],
  "primary_removed": [],
  "primary_count": 238544,
