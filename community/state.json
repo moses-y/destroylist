@@ -10,38 +10,33 @@
     "consecutive_failures": 0
   },
   "SPMedia_DetectedURLs": {
-    "hash": "52634cc9f8d50b3a2ddeffdcfcb91a8ace0e33b9095357616759045f48e2a560",
-    "count": 1533,
+    "hash": "0a65ea3c1fd168423284178ba49a8b90ede898650b10ab6be02c86d94b927ac7",
+    "count": 1534,
     "consecutive_failures": 0
+  },
+  "MetaMask": {
+    "hash": "b02e16bd9ae3a05485ffd21eba98c1ac151f3a8623495ea54784f19f67b6ac2c",
+    "count": 118053,
+    "consecutive_failures": 0
+  },
+  "Enkrypt_Blacklist": {
+    "hash": "44a33a2cb3c0aa63123be0947268bd61e0339d029e3f67555cce6fd4c744ff7a",
+    "count": 243830,
+    "consecutive_failures": 2
   },
   "Codeesura": {
     "hash": "77fd07f4fd519c4474630daa61948b84ef47e7b0adee8760138076f4150012b5",
     "count": 53990,
     "consecutive_failures": 0
   },
-  "Enkrypt_Blacklist": {
-    "hash": "44a33a2cb3c0aa63123be0947268bd61e0339d029e3f67555cce6fd4c744ff7a",
-    "count": 243830,
-    "consecutive_failures": 1
-  },
   "DiscordPhishing_Nikolai": {
     "hash": "70924f3426700d55cbe180c86a91390ee515bccbd5614fb724192e2e260ad301",
     "count": 21852,
     "consecutive_failures": 0
   },
-  "MetaMask": {
-    "hash": "a76dc825216644c442c1ab9f6655b037fc736a01c02881fcd33fa9f6020c8bc3",
-    "count": 118078,
-    "consecutive_failures": 0
-  },
   "Phishunt": {
-    "hash": "8c3484b3bcc102cc84615c7bd0c6b87ee4ac5ada949d2741653a6960598b54c4",
-    "count": 778,
-    "consecutive_failures": 0
-  },
-  "CryptoFirewall": {
-    "hash": "dbcf7de79226c864eca7a5881dc2ead8c10b1d0dff9b84c88bf872284f3a8bcd",
-    "count": 108382,
+    "hash": "8ca23c62003c5a65786fa01fd20b3c8bf21c8180e7035f0b97cdc3382bc864c3",
+    "count": 785,
     "consecutive_failures": 0
   },
   "DiscordPhishing_Dogino": {
@@ -49,15 +44,20 @@
     "count": 37078,
     "consecutive_failures": 0
   },
+  "CryptoFirewall": {
+    "hash": "dbcf7de79226c864eca7a5881dc2ead8c10b1d0dff9b84c88bf872284f3a8bcd",
+    "count": 108382,
+    "consecutive_failures": 0
+  },
   "SEAL": {
-    "hash": "126997942895c5bc2e8580d59d7e32abe7462a75f0841161ba2a771357f5eaee",
-    "count": 117537,
+    "hash": "39afef6ae8592672d68fa1ad0bf803c3b79229c43e34c37731ecb64f909e7682",
+    "count": 117512,
     "consecutive_failures": 0
   },
   "ScamSniffer": {
-    "hash": "c11f5810a081afb48ddcc6637f186ced3f8fd39e2143be70933853dfa00c301a",
-    "count": 363924,
+    "hash": "93767c578627d30982dedc2bf419783be940d5490c5dd973fb9d42a03fb36ecd",
+    "count": 363993,
     "consecutive_failures": 0
   },
-  "total_count": 1197688
+  "total_count": 1197785
 }

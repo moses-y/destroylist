@@ -1,11 +1,10 @@
-Sync: -19 OpenPhish, +2 SPMedia_DetectedURLs, -119 MetaMask, +38 Phis...
+Sync: +1 SPMedia_DetectedURLs, -25 MetaMask, +7 Phishunt, -25 SEAL, +...
 
-Total domains: 1,197,688
+Total domains: 1,197,785
 
 Changes:
-- OpenPhish: -19
-- SPMedia_DetectedURLs: +2
-- MetaMask: -119
-- Phishunt: +38
-- SEAL: -121
-- ScamSniffer: +61
+- SPMedia_DetectedURLs: +1
+- MetaMask: -25
+- Phishunt: +7
+- SEAL: -25
+- ScamSniffer: +69
