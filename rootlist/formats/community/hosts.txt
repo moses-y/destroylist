@@ -1,4 +1,4 @@
-# Destroylist - Community | hosts | 1,198,372 domains | 2026-12-05 18:05 UTC
+# Destroylist - Community | hosts | 1,198,375 domains | 2026-12-05 22:06 UTC
 # https://github.com/phishdestroy/destroylist
 
 0.0.0.0 0-0.coinbase-com.info
@@ -76592,6 +76592,7 @@
 0.0.0.0 allegrolokalnie.oswps.sbs
 0.0.0.0 allegrolokalnie.oswspw.sbs
 0.0.0.0 allegrolokalnie.p09oferta9374zvs93.rest
+0.0.0.0 allegrolokalnie.p1.lat
 0.0.0.0 allegrolokalnie.panel-aukcje1026.lol
 0.0.0.0 allegrolokalnie.pi-0910.shop
 0.0.0.0 allegrolokalnie.pi-8592185.lat
@@ -137739,6 +137740,7 @@
 0.0.0.0 axiomsniper.me
 0.0.0.0 axiomsniper.media
 0.0.0.0 axiomsniper.net
+0.0.0.0 axiomsniper.org
 0.0.0.0 axiomsniper.pro
 0.0.0.0 axiomso.pro
 0.0.0.0 axiomsol.pro
@@ -348685,6 +348687,7 @@
 0.0.0.0 document-microsoft-onedrive-file.github.io
 0.0.0.0 document-n004.pages.dev
 0.0.0.0 document-pdf-001files.vfmfb.online
+0.0.0.0 document-portal.vu
 0.0.0.0 document-printr.money
 0.0.0.0 document-share-secure.com
 0.0.0.0 document-share.exceptionalsonepc.com

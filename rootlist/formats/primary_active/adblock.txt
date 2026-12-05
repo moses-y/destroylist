@@ -4,8 +4,8 @@
 ! Homepage: https://github.com/phishdestroy/destroylist
 ! License: https://github.com/phishdestroy/destroylist/blob/main/LICENSE
 ! Expires: 1 day
-! Last modified: 2026-12-05 18:04 UTC
-! Version: 202612051804
+! Last modified: 2026-12-05 22:06 UTC
+! Version: 202612052206
 ! Total domains: 143,528
 ||0-105.com^
 ||0-autht-lo-xfin-ity-w0965.vercel.app^

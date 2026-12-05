@@ -1,7 +1,7 @@
-; Destroylist - Community | RPZ zone | 1,198,372 domains | 2026-12-05 18:05 UTC
+; Destroylist - Community | RPZ zone | 1,198,375 domains | 2026-12-05 22:06 UTC
 ; https://github.com/phishdestroy/destroylist
 $TTL 300
-@ SOA localhost. root.localhost. 202612051805 86400 7200 2592000 300
+@ SOA localhost. root.localhost. 202612052206 86400 7200 2592000 300
   NS  localhost.
 
 0-0.coinbase-com.info CNAME .
@@ -76595,6 +76595,7 @@ allegrolokalnie.orbvsdkcjvrdcs.sbs CNAME .
 allegrolokalnie.oswps.sbs CNAME .
 allegrolokalnie.oswspw.sbs CNAME .
 allegrolokalnie.p09oferta9374zvs93.rest CNAME .
+allegrolokalnie.p1.lat CNAME .
 allegrolokalnie.panel-aukcje1026.lol CNAME .
 allegrolokalnie.pi-0910.shop CNAME .
 allegrolokalnie.pi-8592185.lat CNAME .
@@ -137742,6 +137743,7 @@ axiomsniper.info CNAME .
 axiomsniper.me CNAME .
 axiomsniper.media CNAME .
 axiomsniper.net CNAME .
+axiomsniper.org CNAME .
 axiomsniper.pro CNAME .
 axiomso.pro CNAME .
 axiomsol.pro CNAME .
@@ -348688,6 +348690,7 @@ document-manager.us CNAME .
 document-microsoft-onedrive-file.github.io CNAME .
 document-n004.pages.dev CNAME .
 document-pdf-001files.vfmfb.online CNAME .
+document-portal.vu CNAME .
 document-printr.money CNAME .
 document-share-secure.com CNAME .
 document-share.exceptionalsonepc.com CNAME .

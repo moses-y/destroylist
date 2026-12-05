@@ -4,9 +4,9 @@
 ! Homepage: https://github.com/phishdestroy/destroylist
 ! License: https://github.com/phishdestroy/destroylist/blob/main/LICENSE
 ! Expires: 1 day
-! Last modified: 2026-12-05 18:05 UTC
-! Version: 202612051805
-! Total domains: 1,198,372
+! Last modified: 2026-12-05 22:06 UTC
+! Version: 202612052206
+! Total domains: 1,198,375
 ||0-0.coinbase-com.info^
 ||0-0.icu^
 ||0-105.com^
@@ -76598,6 +76598,7 @@
 ||allegrolokalnie.oswps.sbs^
 ||allegrolokalnie.oswspw.sbs^
 ||allegrolokalnie.p09oferta9374zvs93.rest^
+||allegrolokalnie.p1.lat^
 ||allegrolokalnie.panel-aukcje1026.lol^
 ||allegrolokalnie.pi-0910.shop^
 ||allegrolokalnie.pi-8592185.lat^
@@ -137745,6 +137746,7 @@
 ||axiomsniper.me^
 ||axiomsniper.media^
 ||axiomsniper.net^
+||axiomsniper.org^
 ||axiomsniper.pro^
 ||axiomso.pro^
 ||axiomsol.pro^
@@ -348691,6 +348693,7 @@
 ||document-microsoft-onedrive-file.github.io^
 ||document-n004.pages.dev^
 ||document-pdf-001files.vfmfb.online^
+||document-portal.vu^
 ||document-printr.money^
 ||document-share-secure.com^
 ||document-share.exceptionalsonepc.com^
