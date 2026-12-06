@@ -1,7 +1,7 @@
-; Destroylist - Community | RPZ zone | 1,198,547 domains | 2026-12-06 00:32 UTC
+; Destroylist - Community | RPZ zone | 1,198,563 domains | 2026-12-06 05:03 UTC
 ; https://github.com/phishdestroy/destroylist
 $TTL 300
-@ SOA localhost. root.localhost. 202612060032 86400 7200 2592000 300
+@ SOA localhost. root.localhost. 202612060503 86400 7200 2592000 300
   NS  localhost.
 
 0-0.coinbase-com.info CNAME .
@@ -11931,6 +11931,7 @@ $TTL 300
 1inch-wallet-docs.teachable.com CNAME .
 1inch-wallet-exe.vercel.app CNAME .
 1inch-wallet.com CNAME .
+1inch-wallet.gitbook.io CNAME .
 1inch-wallet.org CNAME .
 1inch-wallet.pw CNAME .
 1inch-wallet.site CNAME .
@@ -76028,6 +76029,7 @@ allegro.pfw498tr2323.homes CNAME .
 allegro.pi-ofeta089139.shop CNAME .
 allegro.pl-473935.sbs CNAME .
 allegro.pl-643639l4.cfd CNAME .
+allegro.pl-7563897653.cfd CNAME .
 allegro.pl-893057502435.icu CNAME .
 allegro.pl-kategoria49812747612461782489142.shop CNAME .
 allegro.pl-kategoria598323491.click CNAME .
@@ -76689,6 +76691,7 @@ allegrolokalnie.pl-65891248791243.sbs CNAME .
 allegrolokalnie.pl-690179578124.xyz CNAME .
 allegrolokalnie.pl-7252f5626152652oferta02092827392.cfd CNAME .
 allegrolokalnie.pl-72739.sbs CNAME .
+allegrolokalnie.pl-7563897653.cfd CNAME .
 allegrolokalnie.pl-76751678378128635.top CNAME .
 allegrolokalnie.pl-772001917q228oferta2277171009.cfd CNAME .
 allegrolokalnie.pl-783642.sbs CNAME .
@@ -88673,6 +88676,7 @@ amuletdrop-win.xyz CNAME .
 amuletdrop.top CNAME .
 amuletpro.shop CNAME .
 amulyam.in CNAME .
+amundmaarud.no CNAME .
 amunet.store CNAME .
 amunra-cas.com CNAME .
 amureo.shop CNAME .
@@ -154073,6 +154077,7 @@ began-raydium-swaap-en-us.pages.dev CNAME .
 began-raydium-swaap-io-us.pages.dev CNAME .
 began-raydium-swap-en-us.pages.dev CNAME .
 began-raydium-swap-io-us.pages.dev CNAME .
+began-raydiuum-swaap-en-us.pages.dev CNAME .
 began-strt-trezorio.pages.dev CNAME .
 began-suite-trezor-app-eng-us.pages.dev CNAME .
 began-swap-raydium-en-us.pages.dev CNAME .
@@ -169904,6 +169909,7 @@ bitreflll.com-gift-cards-btc2.com CNAME .
 bitreflll.com-gift-cards-busd1.com CNAME .
 bitreflll.com-gift-cards-cake2.com CNAME .
 bitreflll.com-gift-cards-celo1.com CNAME .
+bitreflll.com-gift-cards-celo2.com CNAME .
 bitreflll.com-gift-cards-comp2.com CNAME .
 bitreflll.com-gift-cards-cro1.com CNAME .
 bitreflll.com-gift-cards-crv1.com CNAME .
@@ -169935,6 +169941,7 @@ bitreflll.com-gift-cards-kava2.com CNAME .
 bitreflll.com-gift-cards-ldo1.com CNAME .
 bitreflll.com-gift-cards-leo1.com CNAME .
 bitreflll.com-gift-cards-link2.com CNAME .
+bitreflll.com-gift-cards-lrc2.com CNAME .
 bitreflll.com-gift-cards-ltc2.com CNAME .
 bitreflll.com-gift-cards-mana2.com CNAME .
 bitreflll.com-gift-cards-matic1.com CNAME .
@@ -424533,6 +424540,7 @@ firelighteligibility.info CNAME .
 firelighteligiblity.com CNAME .
 firelightensodisjsahsa.pages.dev CNAME .
 firelightfi-access.live CNAME .
+firelightfi-advent.icu CNAME .
 firelightfi-airdrop.com CNAME .
 firelightfi-allocation.live CNAME .
 firelightfi-allocation.xyz CNAME .
@@ -820884,6 +820892,7 @@ rainbetcasino-pt.com CNAME .
 rainbetcasino-ro.com CNAME .
 rainbetcasino-ro.com.ro CNAME .
 rainbetcasino-ro.ro CNAME .
+rainbetcasino-se-eu-134795-dnz.pages.dev CNAME .
 rainbetcasino-se-eu-134795.pages.dev CNAME .
 rainbetcasino-se.eu CNAME .
 rainbetcasino-se.online CNAME .
@@ -821118,6 +821127,7 @@ rainbetcasinosite.com CNAME .
 rainbetcasinosk-com.pages.dev CNAME .
 rainbetcasinosk.com CNAME .
 rainbetcasinosuk.com CNAME .
+rainbetcasinosuk.org CNAME .
 rainbetcasinosuomi-com.pages.dev CNAME .
 rainbetcasinosuomi.com CNAME .
 rainbetcasinosweden-com.pages.dev CNAME .
@@ -929494,6 +929504,7 @@ ss-v1-swap.luxe CNAME .
 ss-v3.ink CNAME .
 ss-v3.sbs CNAME .
 ss-v5.luxe CNAME .
+ss-web.whatsappapk.org CNAME .
 ss.idms-service-cloud2-651246814854185.workers.dev CNAME .
 ss.kakap22.click CNAME .
 ss.studentstay.com.na CNAME .
@@ -1005122,6 +1005133,8 @@ tokenrocketpool.org CNAME .
 tokenrouter-btk.pages.dev CNAME .
 tokenrouter.co CNAME .
 tokenrouter.furongwy.shop CNAME .
+tokenrouter.xiaoxuezi.top CNAME .
+tokenrouter.xttt.ai CNAME .
 tokenrouter.xyz CNAME .
 tokenru.xyz CNAME .
 tokenrug.top CNAME .
@@ -1026679,6 +1026692,7 @@ trustwallet.gift CNAME .
 trustwallet.gifts CNAME .
 trustwallet.gl CNAME .
 trustwallet.global CNAME .
+trustwallet.globalsmssender.com CNAME .
 trustwallet.gr.com CNAME .
 trustwallet.group CNAME .
 trustwallet.gu.cc CNAME .
@@ -1035088,6 +1035102,7 @@ ubiipagoscredits.netlify.app CNAME .
 ubiipagosv.pages.dev CNAME .
 ubiipagosvene.pages.dev CNAME .
 ubiipagosvenez.pages.dev CNAME .
+ubiipagosvenezu.pages.dev CNAME .
 ubiipagoswwe.iceiy.com CNAME .
 ubiipogoingprosu-production.up.railway.app CNAME .
 ubild.top CNAME .
@@ -1115740,6 +1115755,7 @@ wrestlingenvivo.com CNAME .
 wrestoration.vercel.app CNAME .
 wrevenu-agency.co CNAME .
 wrevoke.cash CNAME .
+wrexgroup.com CNAME .
 wrezs.com CNAME .
 wrf1001-31kf.ca CNAME .
 wrfvcpjf.workers.dev CNAME .

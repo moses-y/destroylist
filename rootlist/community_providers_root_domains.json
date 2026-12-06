@@ -6,11 +6,11 @@
   "providers": {
     "multi_tenant_hosting": {
       "total_domains": 58,
-      "total_entries": 178707,
+      "total_entries": 178710,
       "items": [
         {
           "domain": "pages.dev",
-          "count": 99798,
+          "count": 99801,
           "hosts": [
             "0-redirect-21516.pages.dev",
             "00-e8k.pages.dev",
@@ -20713,6 +20713,7 @@
             "began-raydium-swaap-io-us.pages.dev",
             "began-raydium-swap-en-us.pages.dev",
             "began-raydium-swap-io-us.pages.dev",
+            "began-raydiuum-swaap-en-us.pages.dev",
             "began-strt-trezorio.pages.dev",
             "began-suite-trezor-app-eng-us.pages.dev",
             "began-swap-raydium-en-us.pages.dev",
@@ -71426,6 +71427,7 @@
             "rainbetcasino-nor-com.pages.dev",
             "rainbetcasino-norge-com.pages.dev",
             "rainbetcasino-nz-net-133197.pages.dev",
+            "rainbetcasino-se-eu-134795-dnz.pages.dev",
             "rainbetcasino-se-eu-134795.pages.dev",
             "rainbetcasino-uk.pages.dev",
             "rainbetcasinoaus-org-132876.pages.dev",
@@ -90269,6 +90271,7 @@
             "ubiipagosv.pages.dev",
             "ubiipagosvene.pages.dev",
             "ubiipagosvenez.pages.dev",
+            "ubiipagosvenezu.pages.dev",
             "ubitcoin.pages.dev",
             "ubitrefundclaim.pages.dev",
             "ubitscan.pages.dev",
@@ -179067,11 +179070,11 @@
     },
     "site_builders": {
       "total_domains": 39,
-      "total_entries": 71918,
+      "total_entries": 71919,
       "items": [
         {
           "domain": "gitbook.io",
-          "count": 22400,
+          "count": 22401,
           "hosts": [
             "0365-microsoft.gitbook.io",
             "0pensea.gitbook.io",
@@ -179084,6 +179087,7 @@
             "1inch-network-defi.gitbook.io",
             "1inch-review.gitbook.io",
             "1inch-wallet-1.gitbook.io",
+            "1inch-wallet.gitbook.io",
             "1inch.gitbook.io",
             "3gnexus.gitbook.io",
             "a-coinbesext.gitbook.io",

@@ -1,4 +1,4 @@
-# Destroylist - Community | hosts | 1,198,547 domains | 2026-12-06 00:32 UTC
+# Destroylist - Community | hosts | 1,198,563 domains | 2026-12-06 05:03 UTC
 # https://github.com/phishdestroy/destroylist
 
 0.0.0.0 0-0.coinbase-com.info
@@ -11928,6 +11928,7 @@
 0.0.0.0 1inch-wallet-docs.teachable.com
 0.0.0.0 1inch-wallet-exe.vercel.app
 0.0.0.0 1inch-wallet.com
+0.0.0.0 1inch-wallet.gitbook.io
 0.0.0.0 1inch-wallet.org
 0.0.0.0 1inch-wallet.pw
 0.0.0.0 1inch-wallet.site
@@ -76025,6 +76026,7 @@
 0.0.0.0 allegro.pi-ofeta089139.shop
 0.0.0.0 allegro.pl-473935.sbs
 0.0.0.0 allegro.pl-643639l4.cfd
+0.0.0.0 allegro.pl-7563897653.cfd
 0.0.0.0 allegro.pl-893057502435.icu
 0.0.0.0 allegro.pl-kategoria49812747612461782489142.shop
 0.0.0.0 allegro.pl-kategoria598323491.click
@@ -76686,6 +76688,7 @@
 0.0.0.0 allegrolokalnie.pl-690179578124.xyz
 0.0.0.0 allegrolokalnie.pl-7252f5626152652oferta02092827392.cfd
 0.0.0.0 allegrolokalnie.pl-72739.sbs
+0.0.0.0 allegrolokalnie.pl-7563897653.cfd
 0.0.0.0 allegrolokalnie.pl-76751678378128635.top
 0.0.0.0 allegrolokalnie.pl-772001917q228oferta2277171009.cfd
 0.0.0.0 allegrolokalnie.pl-783642.sbs
@@ -88670,6 +88673,7 @@
 0.0.0.0 amuletdrop.top
 0.0.0.0 amuletpro.shop
 0.0.0.0 amulyam.in
+0.0.0.0 amundmaarud.no
 0.0.0.0 amunet.store
 0.0.0.0 amunra-cas.com
 0.0.0.0 amureo.shop
@@ -154070,6 +154074,7 @@
 0.0.0.0 began-raydium-swaap-io-us.pages.dev
 0.0.0.0 began-raydium-swap-en-us.pages.dev
 0.0.0.0 began-raydium-swap-io-us.pages.dev
+0.0.0.0 began-raydiuum-swaap-en-us.pages.dev
 0.0.0.0 began-strt-trezorio.pages.dev
 0.0.0.0 began-suite-trezor-app-eng-us.pages.dev
 0.0.0.0 began-swap-raydium-en-us.pages.dev
@@ -169901,6 +169906,7 @@
 0.0.0.0 bitreflll.com-gift-cards-busd1.com
 0.0.0.0 bitreflll.com-gift-cards-cake2.com
 0.0.0.0 bitreflll.com-gift-cards-celo1.com
+0.0.0.0 bitreflll.com-gift-cards-celo2.com
 0.0.0.0 bitreflll.com-gift-cards-comp2.com
 0.0.0.0 bitreflll.com-gift-cards-cro1.com
 0.0.0.0 bitreflll.com-gift-cards-crv1.com
@@ -169932,6 +169938,7 @@
 0.0.0.0 bitreflll.com-gift-cards-ldo1.com
 0.0.0.0 bitreflll.com-gift-cards-leo1.com
 0.0.0.0 bitreflll.com-gift-cards-link2.com
+0.0.0.0 bitreflll.com-gift-cards-lrc2.com
 0.0.0.0 bitreflll.com-gift-cards-ltc2.com
 0.0.0.0 bitreflll.com-gift-cards-mana2.com
 0.0.0.0 bitreflll.com-gift-cards-matic1.com
@@ -424530,6 +424537,7 @@
 0.0.0.0 firelighteligiblity.com
 0.0.0.0 firelightensodisjsahsa.pages.dev
 0.0.0.0 firelightfi-access.live
+0.0.0.0 firelightfi-advent.icu
 0.0.0.0 firelightfi-airdrop.com
 0.0.0.0 firelightfi-allocation.live
 0.0.0.0 firelightfi-allocation.xyz
@@ -820881,6 +820889,7 @@
 0.0.0.0 rainbetcasino-ro.com
 0.0.0.0 rainbetcasino-ro.com.ro
 0.0.0.0 rainbetcasino-ro.ro
+0.0.0.0 rainbetcasino-se-eu-134795-dnz.pages.dev
 0.0.0.0 rainbetcasino-se-eu-134795.pages.dev
 0.0.0.0 rainbetcasino-se.eu
 0.0.0.0 rainbetcasino-se.online
@@ -821115,6 +821124,7 @@
 0.0.0.0 rainbetcasinosk-com.pages.dev
 0.0.0.0 rainbetcasinosk.com
 0.0.0.0 rainbetcasinosuk.com
+0.0.0.0 rainbetcasinosuk.org
 0.0.0.0 rainbetcasinosuomi-com.pages.dev
 0.0.0.0 rainbetcasinosuomi.com
 0.0.0.0 rainbetcasinosweden-com.pages.dev
@@ -929491,6 +929501,7 @@
 0.0.0.0 ss-v3.ink
 0.0.0.0 ss-v3.sbs
 0.0.0.0 ss-v5.luxe
+0.0.0.0 ss-web.whatsappapk.org
 0.0.0.0 ss.idms-service-cloud2-651246814854185.workers.dev
 0.0.0.0 ss.kakap22.click
 0.0.0.0 ss.studentstay.com.na
@@ -1005119,6 +1005130,8 @@
 0.0.0.0 tokenrouter-btk.pages.dev
 0.0.0.0 tokenrouter.co
 0.0.0.0 tokenrouter.furongwy.shop
+0.0.0.0 tokenrouter.xiaoxuezi.top
+0.0.0.0 tokenrouter.xttt.ai
 0.0.0.0 tokenrouter.xyz
 0.0.0.0 tokenru.xyz
 0.0.0.0 tokenrug.top
@@ -1026676,6 +1026689,7 @@
 0.0.0.0 trustwallet.gifts
 0.0.0.0 trustwallet.gl
 0.0.0.0 trustwallet.global
+0.0.0.0 trustwallet.globalsmssender.com
 0.0.0.0 trustwallet.gr.com
 0.0.0.0 trustwallet.group
 0.0.0.0 trustwallet.gu.cc
@@ -1035085,6 +1035099,7 @@
 0.0.0.0 ubiipagosv.pages.dev
 0.0.0.0 ubiipagosvene.pages.dev
 0.0.0.0 ubiipagosvenez.pages.dev
+0.0.0.0 ubiipagosvenezu.pages.dev
 0.0.0.0 ubiipagoswwe.iceiy.com
 0.0.0.0 ubiipogoingprosu-production.up.railway.app
 0.0.0.0 ubild.top
@@ -1115737,6 +1115752,7 @@
 0.0.0.0 wrestoration.vercel.app
 0.0.0.0 wrevenu-agency.co
 0.0.0.0 wrevoke.cash
+0.0.0.0 wrexgroup.com
 0.0.0.0 wrezs.com
 0.0.0.0 wrf1001-31kf.ca
 0.0.0.0 wrfvcpjf.workers.dev
