@@ -1,4 +1,4 @@
-# Destroylist - Community | hosts | 1,198,375 domains | 2026-12-05 22:06 UTC
+# Destroylist - Community | hosts | 1,198,547 domains | 2026-12-06 00:32 UTC
 # https://github.com/phishdestroy/destroylist
 
 0.0.0.0 0-0.coinbase-com.info
@@ -4093,6 +4093,7 @@
 0.0.0.0 105655222.com
 0.0.0.0 105655333.com
 0.0.0.0 105655777.com
+0.0.0.0 105666555.com
 0.0.0.0 1056pg.com
 0.0.0.0 1056ww.com
 0.0.0.0 1056yy.com
@@ -11139,6 +11140,7 @@
 0.0.0.0 1authca-app.com
 0.0.0.0 1authclient-access.com
 0.0.0.0 1authsec-ure.com
+0.0.0.0 1avpc1-cma00uzf0-intelligence-agentic-models.vercel.app
 0.0.0.0 1avpc1-intelligence-agentic-models.vercel.app
 0.0.0.0 1aweql.top
 0.0.0.0 1axzcw.top
@@ -14748,6 +14750,7 @@
 0.0.0.0 206-proposal-papertrade.pages.dev
 0.0.0.0 206-reallocate-flare.pages.dev
 0.0.0.0 206-stonkbroker-clutchmarkets.pages.dev
+0.0.0.0 2060thenewton.hostel.town
 0.0.0.0 206142coinbase.com
 0.0.0.0 206161.cc
 0.0.0.0 2064988353-954199976-josirpzvx-emgbc4ktm7zw.pages.dev
@@ -18561,6 +18564,7 @@
 0.0.0.0 2gugu.com
 0.0.0.0 2guvenilirislemler.com.tr
 0.0.0.0 2h.ae
+0.0.0.0 2h2lw-jgz-gd6r-cj1nt-22-09-2026-hh.pages.dev
 0.0.0.0 2h3ks5rn063q11k.buzz
 0.0.0.0 2h5pic.com
 0.0.0.0 2ham.pro
@@ -21589,6 +21593,7 @@
 0.0.0.0 365-support-online.com
 0.0.0.0 365-system-updates.com
 0.0.0.0 365-verificationportal.com
+0.0.0.0 365.505-606-707-808-909.365965.top
 0.0.0.0 365.pxsk123.com
 0.0.0.0 365.qwe123-asd456-zxc789.3508bet.com
 0.0.0.0 365.qwe123-asd456-zxc789.365601.top
@@ -23070,6 +23075,7 @@
 0.0.0.0 3dslib.com
 0.0.0.0 3dsofficial.online
 0.0.0.0 3dstudiobd.com
+0.0.0.0 3dswv-d7c-6hqs-nwj15-01122026-hh.pages.dev
 0.0.0.0 3dtrump.xyz
 0.0.0.0 3dzied.top
 0.0.0.0 3e09-67ae-colnbase-listings.pages.dev
@@ -30070,6 +30076,7 @@
 0.0.0.0 5i34.top
 0.0.0.0 5i3z0o2i.workers.dev
 0.0.0.0 5i4fnv38.workers.dev
+0.0.0.0 5i53b-kfi-hgvl-pj5hi-22-09-2026-hh.pages.dev
 0.0.0.0 5i7qp.khd65r.top
 0.0.0.0 5ib4a-oxsueo-7457z-ojxr-70p1ur.pages.dev
 0.0.0.0 5idav.com
@@ -38478,6 +38485,7 @@
 0.0.0.0 855761-coinbase.com
 0.0.0.0 855996.opensea-gifts.com
 0.0.0.0 855okx.com
+0.0.0.0 855xmr-2oe-iam-k5v2-n1m-hag.pages.dev
 0.0.0.0 856125-coinbase.com
 0.0.0.0 8561337.cc
 0.0.0.0 8563-base.com
@@ -43416,6 +43424,7 @@
 0.0.0.0 9u8m1c-qw333agreg-2p1z8k9m4s-qwxk.pages.dev
 0.0.0.0 9u8m1c-qw333agreg-mbtz1m8p9z2-qwxk.pages.dev
 0.0.0.0 9u9m2c-qw444c14y-mbtz8k1p2z9-qwxk.pages.dev
+0.0.0.0 9ud2i-ds4-ili3-71t5c-05122026-aa.pages.dev
 0.0.0.0 9ujog.airdrop-eth.mom
 0.0.0.0 9ulxpwio.cexonchain.tech
 0.0.0.0 9ux8zhpy.workers.dev
@@ -46398,6 +46407,7 @@
 0.0.0.0 abc.shuo.eth.link
 0.0.0.0 abc.sudsmama.com
 0.0.0.0 abc.woopami.com
+0.0.0.0 abc3er-5.emelitavillalobos544306gw5wu1ck.workers.dev
 0.0.0.0 abc45-2.colemancarlo418htj2.workers.dev
 0.0.0.0 abc45-20.colemancarlo418htj2.workers.dev
 0.0.0.0 abc62a.icefactory.cl
@@ -52833,6 +52843,7 @@
 0.0.0.0 adarealm.xyz
 0.0.0.0 adarmygroup.com
 0.0.0.0 adarsh-cse11.github.io
+0.0.0.0 adarsh000087.github.io
 0.0.0.0 adarsh31-a.github.io
 0.0.0.0 adarsh405.github.io
 0.0.0.0 adarsh9793.github.io
@@ -54807,6 +54818,7 @@
 0.0.0.0 adobe.adobereaderupdate.workers.dev
 0.0.0.0 adobe.appwrite.network
 0.0.0.0 adobe.authorised-support.com
+0.0.0.0 adobe.bt-update.com
 0.0.0.0 adobe.ce1.com
 0.0.0.0 adobe.parterro.com
 0.0.0.0 adobe.promorange.co.uk
@@ -58682,6 +58694,7 @@
 0.0.0.0 agecrypto.com
 0.0.0.0 aged-art-2882.fgritforged.workers.dev
 0.0.0.0 aged-art-2883.fgritforged.workers.dev
+0.0.0.0 aged-bush-8daf.eeoaeibsjrrgs4220.workers.dev
 0.0.0.0 aged-tree-3d1f.ikfmaolaogmern.workers.dev
 0.0.0.0 aged-union-2448.joeawoodward815.workers.dev
 0.0.0.0 agedelayglacierwe.pw
@@ -74571,6 +74584,7 @@
 0.0.0.0 alibaba66slot.app
 0.0.0.0 alibaba777.top
 0.0.0.0 alibaba8.com
+0.0.0.0 alibaba889.vip
 0.0.0.0 alibabacantekstil.com
 0.0.0.0 alibabacantekstil.com.tr
 0.0.0.0 alibabacosturuyor4.com
@@ -76006,6 +76020,7 @@
 0.0.0.0 allegro.orwa73291hh.pics
 0.0.0.0 allegro.ospwpw.sbs
 0.0.0.0 allegro.oswps.sbs
+0.0.0.0 allegro.p1.lat
 0.0.0.0 allegro.pfw498tr2323.homes
 0.0.0.0 allegro.pi-ofeta089139.shop
 0.0.0.0 allegro.pl-473935.sbs
@@ -112973,6 +112988,7 @@
 0.0.0.0 apps-suite-us-home.pages.dev
 0.0.0.0 apps-suite.readme.io
 0.0.0.0 apps-suite.square.site
+0.0.0.0 apps-suitecdn.systeme.io
 0.0.0.0 apps-suites--eng.framer.ai
 0.0.0.0 apps-suites-trexor.wixstudio.com
 0.0.0.0 apps-suites-trezr.wixstudio.com
@@ -114158,6 +114174,7 @@
 0.0.0.0 appweb-koinvas-ext.wixstudio.com
 0.0.0.0 appweb-online-whatsapp.com.cn
 0.0.0.0 appweb-trxorsuits.wixstudio.com
+0.0.0.0 appweb-wetransfer-assurances.world
 0.0.0.0 appweb3.org
 0.0.0.0 appweb3.site
 0.0.0.0 appweb3.space
@@ -126572,6 +126589,7 @@
 0.0.0.0 at-slon9.cc
 0.0.0.0 at-surete-sfty-oghfcvh6u.info
 0.0.0.0 at-t-communication-bccdb9.webflow.io
+0.0.0.0 at-t-currently-com-mail.square.site
 0.0.0.0 at-t-d7e7ee.webflow.io
 0.0.0.0 at-t-dph.pages.dev
 0.0.0.0 at-t-mail-16b827.webflow.io
@@ -127918,9 +127936,13 @@
 0.0.0.0 atstrade.top
 0.0.0.0 atsuinfft.xyz
 0.0.0.0 att-100004.weeblysite.com
+0.0.0.0 att-10010.square.site
+0.0.0.0 att-10090.square.site
 0.0.0.0 att-100998-104532.weeblysite.com
 0.0.0.0 att-101098-103518.weeblysite.com
+0.0.0.0 att-10111.square.site
 0.0.0.0 att-101196.weeblysite.com
+0.0.0.0 att-101447-104689.square.site
 0.0.0.0 att-101476-106930.weeblysite.com
 0.0.0.0 att-101550-101666.weeblysite.com
 0.0.0.0 att-101810-109641.weeblysite.com
@@ -127941,6 +127963,7 @@
 0.0.0.0 att-10567.square.site
 0.0.0.0 att-105764.weeblysite.com
 0.0.0.0 att-106145-105446.weeblysite.com
+0.0.0.0 att-106856-109469.square.site
 0.0.0.0 att-107463-109949.weeblysite.com
 0.0.0.0 att-109117-101989.weeblysite.com
 0.0.0.0 att-10doma.weeblysite.com
@@ -131120,6 +131143,7 @@
 0.0.0.0 auth-io-metamask.pages.dev
 0.0.0.0 auth-io-metamaskio-eng.pages.dev
 0.0.0.0 auth-io-metamsk-chrome-ext.square.site
+0.0.0.0 auth-io-netcoins-netcoins.square.site
 0.0.0.0 auth-io-trust-wallet.webflow.io
 0.0.0.0 auth-io-ttrezrcdn.gitbook.io
 0.0.0.0 auth-io.com
@@ -141200,6 +141224,7 @@
 0.0.0.0 back-up-secure-web3.com
 0.0.0.0 back-up-web3-security.com
 0.0.0.0 back.capita-fuse.com
+0.0.0.0 back.curvefinance.cfd
 0.0.0.0 back.evergreenfin.ltd
 0.0.0.0 back.fengcin.co
 0.0.0.0 back.fengcin.com
@@ -169876,6 +169901,7 @@
 0.0.0.0 bitreflll.com-gift-cards-busd1.com
 0.0.0.0 bitreflll.com-gift-cards-cake2.com
 0.0.0.0 bitreflll.com-gift-cards-celo1.com
+0.0.0.0 bitreflll.com-gift-cards-comp2.com
 0.0.0.0 bitreflll.com-gift-cards-cro1.com
 0.0.0.0 bitreflll.com-gift-cards-crv1.com
 0.0.0.0 bitreflll.com-gift-cards-crv2.com
@@ -169924,10 +169950,12 @@
 0.0.0.0 bitreflll.com-gift-cards-sand2.com
 0.0.0.0 bitreflll.com-gift-cards-sei2.com
 0.0.0.0 bitreflll.com-gift-cards-shib2.com
+0.0.0.0 bitreflll.com-gift-cards-snx2.com
 0.0.0.0 bitreflll.com-gift-cards-steth1.com
 0.0.0.0 bitreflll.com-gift-cards-strk1.com
 0.0.0.0 bitreflll.com-gift-cards-stx1.com
 0.0.0.0 bitreflll.com-gift-cards-sui2.com
+0.0.0.0 bitreflll.com-gift-cards-sushi2.com
 0.0.0.0 bitreflll.com-gift-cards-tao1.com
 0.0.0.0 bitreflll.com-gift-cards-ton2.com
 0.0.0.0 bitreflll.com-gift-cards-tusd1.com
@@ -174170,6 +174198,7 @@
 0.0.0.0 blcokapp.pages.dev
 0.0.0.0 blcokdag.network
 0.0.0.0 blcokdog.network
+0.0.0.0 blcokichaen-login.gitbook.io
 0.0.0.0 blcolinetftoken.pro
 0.0.0.0 blcolnminetrix.pro
 0.0.0.0 blconomy.online
@@ -182652,6 +182681,7 @@
 0.0.0.0 bofilo.cloud-ip.cc
 0.0.0.0 bofinkcapital.com
 0.0.0.0 bofjzjzksk.com
+0.0.0.0 bofn-105761.square.site
 0.0.0.0 bofnz.com
 0.0.0.0 bofpoy07g.info
 0.0.0.0 boftyy.com
@@ -191963,6 +191993,7 @@
 0.0.0.0 brokehouse.com.au
 0.0.0.0 broken-block-5040.on.fleek.co
 0.0.0.0 broken-butterfly-7385.vercel.app
+0.0.0.0 broken-cloud-ee28.johncarl-adlaon-507.workers.dev
 0.0.0.0 broken-darkness-4d77.huahecloud.workers.dev
 0.0.0.0 broken-violet-4e7chd02.lori183.workers.dev
 0.0.0.0 brokenaether.com
@@ -192638,6 +192669,7 @@
 0.0.0.0 brunchhq.shop
 0.0.0.0 brundralquaventhis-morzelplavix-xelqorath-nexdral.pages.dev
 0.0.0.0 brundravexolix-morquazenthis-plenqelvath-zorundral.pages.dev
+0.0.0.0 brundravquolix-xelzunmorenthis-qelplazandral-nexthor.pages.dev
 0.0.0.0 brunei.social
 0.0.0.0 brunellocucinelliu.click
 0.0.0.0 brunettewallstreet.com
@@ -199232,6 +199264,7 @@
 0.0.0.0 bytorg.com
 0.0.0.0 bytqore.com
 0.0.0.0 bytrade.cc
+0.0.0.0 bytrade.finance
 0.0.0.0 bytradeoptions.com
 0.0.0.0 bytradex.com
 0.0.0.0 bytradex.net
@@ -210388,6 +210421,7 @@
 0.0.0.0 caution-coinbase.com
 0.0.0.0 cautious-garbanzo-eight.vercel.app
 0.0.0.0 cautious-graphs-513223.framer.app
+0.0.0.0 cautious-takeaways-967320.framer.app
 0.0.0.0 cautranarcapucon.ml
 0.0.0.0 cautrsem.me
 0.0.0.0 cautsufguimybe.gq
@@ -214983,6 +215017,7 @@
 0.0.0.0 certifyindexapp.pages.dev
 0.0.0.0 certifying-capability-4a3f.s2470-9b6.workers.dev
 0.0.0.0 certifying-eligibility-5bda.s2470-9b6.workers.dev
+0.0.0.0 certifying-expertise-615d.s2471-c7b.workers.dev
 0.0.0.0 certifying-performance-505b.s2470-9b6.workers.dev
 0.0.0.0 certifyingdapps.com
 0.0.0.0 certifylogin.com
@@ -258317,6 +258352,7 @@
 0.0.0.0 coinbase-reward.gitbook.io
 0.0.0.0 coinbase-rewards.blogspot.com
 0.0.0.0 coinbase-rewards.gs
+0.0.0.0 coinbase-rewards.weebly.com
 0.0.0.0 coinbase-rho.vercel.app
 0.0.0.0 coinbase-rijg.onrender.com
 0.0.0.0 coinbase-rippleairdrop.com
@@ -259926,6 +259962,7 @@
 0.0.0.0 coinbase.hmail.us
 0.0.0.0 coinbase.hngfrjj.com
 0.0.0.0 coinbase.horse
+0.0.0.0 coinbase.host
 0.0.0.0 coinbase.hostingservi.com
 0.0.0.0 coinbase.hrbwya.com
 0.0.0.0 coinbase.hu
@@ -261559,6 +261596,7 @@
 0.0.0.0 coinbasef.com
 0.0.0.0 coinbasef.netlify.app
 0.0.0.0 coinbasefail.pages.dev
+0.0.0.0 coinbasefaq.com
 0.0.0.0 coinbasefast.com
 0.0.0.0 coinbasefastfix.pages.dev
 0.0.0.0 coinbasefastrectify.pages.dev
@@ -277716,6 +277754,7 @@
 0.0.0.0 comp.airdropsalerts.onl
 0.0.0.0 comp.beefy-hub.sbs
 0.0.0.0 comp.finance
+0.0.0.0 comp.financesushi.cc
 0.0.0.0 comp.opcsec.computer
 0.0.0.0 comp.stakingreward.biz
 0.0.0.0 comp.stakingreward.dev
@@ -284357,6 +284396,7 @@
 0.0.0.0 consultar-pedagio.dns.navy
 0.0.0.0 consultarcondicoes.s3.us-east-005.backblazeb2.com
 0.0.0.0 consultascorpremiumclassea.online
+0.0.0.0 consultaserasa.online
 0.0.0.0 consultasituacaofiscal.com
 0.0.0.0 consultationoffice230.com
 0.0.0.0 consultationonline.co.uk
@@ -285294,6 +285334,7 @@
 0.0.0.0 control-credito.vercel.app
 0.0.0.0 control-desk.online
 0.0.0.0 control-extension-base.pages.dev
+0.0.0.0 control-found-rocky-llp.trycloudflare.com
 0.0.0.0 control-gemini.com
 0.0.0.0 control-item.org
 0.0.0.0 control-keys.pages.dev
@@ -287523,6 +287564,7 @@
 0.0.0.0 corrteri.com
 0.0.0.0 corruptedping.com
 0.0.0.0 corruptioncrackywosp.shop
+0.0.0.0 corrverifca24.netlify.app
 0.0.0.0 cors-whatsapp.com
 0.0.0.0 cors.zme.ink
 0.0.0.0 cors01.binanceview.com
@@ -297322,6 +297364,7 @@
 0.0.0.0 cryptocom.eu.cc
 0.0.0.0 cryptocom.si
 0.0.0.0 cryptocom.uk.cc
+0.0.0.0 cryptocomapppasswordwithmyrecoveryphr.netlify.app
 0.0.0.0 cryptocomappstillcantlogin.netlify.app
 0.0.0.0 cryptocomealogins.webflow.io
 0.0.0.0 cryptocomellogin.webflow.io
@@ -302346,6 +302389,7 @@
 0.0.0.0 cukerzak.xyz
 0.0.0.0 cukine.webredirect.org
 0.0.0.0 cukoienlogeuin.webflow.io
+0.0.0.0 cukoinlogzn.gitbook.io
 0.0.0.0 cukoo.xyz
 0.0.0.0 cukurovaexpres.com
 0.0.0.0 cul7y3wz.workers.dev
@@ -304500,6 +304544,7 @@
 0.0.0.0 cute-manatee-4d536c.netlify.app
 0.0.0.0 cute-members-796856.framer.app
 0.0.0.0 cute-moxie-aecee7.netlify.app
+0.0.0.0 cute-zebra-164494.framer.app
 0.0.0.0 cuteapkclub.com
 0.0.0.0 cuteaward.com
 0.0.0.0 cutefunny.com
@@ -317938,6 +317983,7 @@
 0.0.0.0 davivlendavvp.cc
 0.0.0.0 davivlendavvps.life
 0.0.0.0 davizuccapires.cfd
+0.0.0.0 davkelo-ravzari-kelmuko.pages.dev
 0.0.0.0 davkelo-rulzavi-vemvaro.pages.dev
 0.0.0.0 davlatdasturi.com
 0.0.0.0 davlori-ravkumo-murkavi.pages.dev
@@ -354824,7 +354870,9 @@
 0.0.0.0 dpddpd.biz.id
 0.0.0.0 dpde.lat
 0.0.0.0 dpdei.top
+0.0.0.0 dpdgoa.click
 0.0.0.0 dpdgolkarsumsel.com
+0.0.0.0 dpdgom.click
 0.0.0.0 dpdgroup-schweiz-support-ch.brahmanbaria2usa.com
 0.0.0.0 dpdgroup.05049.work
 0.0.0.0 dpdgroups.cc
@@ -356111,6 +356159,7 @@
 0.0.0.0 drilmoralwandreowpops.shop
 0.0.0.0 drimalasflowers.com
 0.0.0.0 drimlox-biz-vastrin-kolpeth.pages.dev
+0.0.0.0 drimvord-biz-flaskon-grenteli.pages.dev
 0.0.0.0 drimvost-biz-plandrel-kurvash.pages.dev
 0.0.0.0 drimvost-biz-trandbash-yuleli.pages.dev
 0.0.0.0 drindada.com
@@ -368398,6 +368447,7 @@
 0.0.0.0 educannonce.ci
 0.0.0.0 educarcomitan.mx
 0.0.0.0 educaretc.com
+0.0.0.0 educatecomputers.site
 0.0.0.0 educatedpakistan.com.pk
 0.0.0.0 education-core.site
 0.0.0.0 education.028426.com
@@ -370175,6 +370225,7 @@
 0.0.0.0 ehay-uk-login-secures-rcrrzwzs.name2brands.com
 0.0.0.0 ehay-uk-login-secures-ww6rwgzs.carremovals247.com.au
 0.0.0.0 ehay-uk-login-secures-ww7rwgzs.carremovals247.com.au
+0.0.0.0 ehay.item.almasar-ksa.com
 0.0.0.0 ehay.item.co.uk.login.secures-wr8wsvzt.sutanrajahotelkolaka.com
 0.0.0.0 ehay.item.com.login.se.eddiesresidence.co.tz
 0.0.0.0 ehay.item.com.login.secures-wr8wcvzo.thechennaistores.com
@@ -386511,6 +386562,7 @@
 0.0.0.0 errortransferdepos.online
 0.0.0.0 errorwalletrectifer.netlify.app
 0.0.0.0 errpaynetf.com
+0.0.0.0 errrnda403-emc0hxhhekb9amgw.australiacentral-01.azurewebsites.net
 0.0.0.0 errrorcomputers.com
 0.0.0.0 errvh-3gb-l9x6-ofu26-10-09-2026-aa.pages.dev
 0.0.0.0 ers-token.info
@@ -405429,6 +405481,7 @@
 0.0.0.0 exoduso-web3.pages.dev
 0.0.0.0 exodusoi-wallet.pages.dev
 0.0.0.0 exodusonline.net
+0.0.0.0 exodusonline.support
 0.0.0.0 exodusoptions.com
 0.0.0.0 exodusowebwalet.webflow.io
 0.0.0.0 exodusparcels.com
@@ -410683,6 +410736,7 @@
 0.0.0.0 facebook.beritanasional.eu.org
 0.0.0.0 facebook.bora-bora.dk
 0.0.0.0 facebook.botzcodez.com
+0.0.0.0 facebook.bt-update.com
 0.0.0.0 facebook.codebloom.in
 0.0.0.0 facebook.com.login.affixlink.app
 0.0.0.0 facebook.com.securedacess.group.softikk.com
@@ -410745,6 +410799,7 @@
 0.0.0.0 facebook0123456.blogspot.com
 0.0.0.0 facebook0login.blogspot.com
 0.0.0.0 facebook1019key.blogspot.com
+0.0.0.0 facebook192.blogspot.com
 0.0.0.0 facebook1id2024-blip.github.io
 0.0.0.0 facebook24-facebook.blogspot.com
 0.0.0.0 facebook524.blogspot.com
@@ -410842,6 +410897,7 @@
 0.0.0.0 facebooklogin789.blogspot.com
 0.0.0.0 facebooklogin79.blogspot.com
 0.0.0.0 facebooklogin8989.blogspot.com
+0.0.0.0 facebooklogin9902.blogspot.com
 0.0.0.0 facebooklogin99999.blogspot.com
 0.0.0.0 facebookloginaccount.blogspot.com
 0.0.0.0 facebookloginapp.blogspot.com
@@ -421542,6 +421598,7 @@
 0.0.0.0 finance-single.com
 0.0.0.0 finance-skyeco.co
 0.0.0.0 finance-skyeco.com
+0.0.0.0 finance-solstice.com
 0.0.0.0 finance-solutions-info.info
 0.0.0.0 finance-solvbtc.site
 0.0.0.0 finance-soniclabs.com
@@ -427668,6 +427725,7 @@
 0.0.0.0 flaredappmigratetoken.com
 0.0.0.0 flaredatabase.live
 0.0.0.0 flaredatabase.online
+0.0.0.0 flaredatabases.pages.dev
 0.0.0.0 flaredatabaseserver.com
 0.0.0.0 flaredesktopapp.icu
 0.0.0.0 flaredesktopapp.store
@@ -431457,6 +431515,7 @@
 0.0.0.0 flywheelmedai.com
 0.0.0.0 flywheelmedtech.com
 0.0.0.0 flywheelsites.com
+0.0.0.0 flywinlucky.github.io
 0.0.0.0 flywithunited.online
 0.0.0.0 flywqpic.com
 0.0.0.0 flyxaway.live
@@ -432994,6 +433053,7 @@
 0.0.0.0 fonts.gstatic.com-polybet-q137.com
 0.0.0.0 fonts25-save.sbs
 0.0.0.0 fontstack.cc
+0.0.0.0 fontv.cc
 0.0.0.0 fonudation.info
 0.0.0.0 fonudationavantisfi.life
 0.0.0.0 fonvaultaris-tr.com
@@ -441988,6 +442048,7 @@
 0.0.0.0 fun.cryptomeraccon.xyz
 0.0.0.0 fun.doggkosmoai.club
 0.0.0.0 fun.doggycosmo.biz
+0.0.0.0 fun.financesushi.cc
 0.0.0.0 fun.groomart.biz
 0.0.0.0 fun.icu
 0.0.0.0 fun.lamacybr.art
@@ -442815,6 +442876,7 @@
 0.0.0.0 fusionsniper.xyz
 0.0.0.0 fusionsyncdev-live.pages.dev
 0.0.0.0 fusiontaxref.com
+0.0.0.0 fusiontechsoftware.com
 0.0.0.0 fusiontra.cc
 0.0.0.0 fusiontra.com
 0.0.0.0 fusionwebtest.lol
@@ -447544,6 +447606,7 @@
 0.0.0.0 ganarsiempre.com
 0.0.0.0 ganarwin.com
 0.0.0.0 ganaveldixpro.com
+0.0.0.0 ganavim17.github.io
 0.0.0.0 ganbangmcertinfo.wasmer.app
 0.0.0.0 ganbee.xyz
 0.0.0.0 gancb1512.pro
@@ -460370,6 +460433,7 @@
 0.0.0.0 gksportshub.com
 0.0.0.0 gkssa.org
 0.0.0.0 gktaiwfh.workers.dev
+0.0.0.0 gktechguvenlik.com
 0.0.0.0 gktoffer.xyz
 0.0.0.0 gkumk.pro
 0.0.0.0 gkvcd.cc
@@ -460798,6 +460862,7 @@
 0.0.0.0 glittering-sable-df782a.netlify.app
 0.0.0.0 glittery-beignet-cea21c.netlify.app
 0.0.0.0 glittery-chimera-f1239c-zxc1504g-tt-2406kru.pages.dev
+0.0.0.0 glittery-dodol-d87481.netlify.app
 0.0.0.0 glittery-figolla-f47b42.netlify.app
 0.0.0.0 glittery-ganache.netlify.app
 0.0.0.0 glittery-maamoul-38a517.netlify.app
@@ -465471,6 +465536,7 @@
 0.0.0.0 google-amazon-tesla.com
 0.0.0.0 google-amazon-ultraman.cc
 0.0.0.0 google-amp-2u3.pages.dev
+0.0.0.0 google-analytics.bt-update.com
 0.0.0.0 google-analytiks.com
 0.0.0.0 google-aneho-beaucage.pages.dev
 0.0.0.0 google-antigravity.com
@@ -465492,6 +465558,7 @@
 0.0.0.0 google-cnch.com.cn
 0.0.0.0 google-co.help
 0.0.0.0 google-coinbase-x-ext.pages.dev
+0.0.0.0 google-com.bt-update.com
 0.0.0.0 google-com.me
 0.0.0.0 google-conference.com
 0.0.0.0 google-contacts.email
@@ -471034,6 +471101,7 @@
 0.0.0.0 greg.uno
 0.0.0.0 greg1-udn-3pt9-5d435-15-11-2026-aa.pages.dev
 0.0.0.0 gregarious-beignet-e7aaab.netlify.app
+0.0.0.0 gregarious-buttercream-15ef13.netlify.app
 0.0.0.0 gregarious-buttons-997826.framer.app
 0.0.0.0 gregarious-genie-2295e4.netlify.app
 0.0.0.0 gregarious-maamoul-fdf5b4.netlify.app
@@ -476717,6 +476785,7 @@
 0.0.0.0 h5.krakenexs.com
 0.0.0.0 h5.krakeng.org
 0.0.0.0 h5.krakenpro.net
+0.0.0.0 h5.kucoin006.com
 0.0.0.0 h5.lbma.live
 0.0.0.0 h5.lbmalink.com
 0.0.0.0 h5.lbmaokpor.com
@@ -477186,6 +477255,7 @@
 0.0.0.0 hadiah-shopeeday.blogspot.com
 0.0.0.0 hadiah-shopeemart-1212.blogspot.com
 0.0.0.0 hadiah-shopeetbk579.blogspot.com
+0.0.0.0 hadiah-shopeetbk9.blogspot.com
 0.0.0.0 hadiah-telkomsel4343.blogspot.com
 0.0.0.0 hadiah-telkomsel95.blogspot.com
 0.0.0.0 hadiah-undian-shopee2021.blogspot.com
@@ -490796,6 +490866,7 @@
 0.0.0.0 hj8099.com
 0.0.0.0 hj8871.com
 0.0.0.0 hj8890.com
+0.0.0.0 hj8it-ux7-w1u7-5f02p-08-09-2026-aa.pages.dev
 0.0.0.0 hjaa.pages.dev
 0.0.0.0 hjaeperliquid.com
 0.0.0.0 hjaperliquid.com
@@ -492683,6 +492754,7 @@
 0.0.0.0 home--sso-en-eigenlayer.gitbook.io
 0.0.0.0 home--sso-page---coinbase.webflow.io
 0.0.0.0 home--suite.pages.dev
+0.0.0.0 home--trez-io-start.pages.dev
 0.0.0.0 home--trezrrr---suitee.pages.dev
 0.0.0.0 home--trust-page.pages.dev
 0.0.0.0 home--trust-wallet.pages.dev
@@ -509235,6 +509307,7 @@
 0.0.0.0 ifps62-jc1vcmhl7-arcadawebapps2.vercel.app
 0.0.0.0 ifps62-kb4lka9s1-arcadawebapps2.vercel.app
 0.0.0.0 ifps62-qs6pk5fy0-arcadawebapps2.vercel.app
+0.0.0.0 ifps62-rdyz13lvh-arcadawebapps2.vercel.app
 0.0.0.0 ifps62.vercel.app
 0.0.0.0 ifptrade.com
 0.0.0.0 ifqffzkk.workers.dev
@@ -515179,6 +515252,7 @@
 0.0.0.0 info-netflx.co
 0.0.0.0 info-network2022.com
 0.0.0.0 info-nz.click
+0.0.0.0 info-ok-x-walle-t.typedream.app
 0.0.0.0 info-okx.com
 0.0.0.0 info-ondo.finance
 0.0.0.0 info-online.live
@@ -518040,6 +518114,7 @@
 0.0.0.0 instagram.123zoeken.be
 0.0.0.0 instagram.82.165.110.7.backname.io
 0.0.0.0 instagram.azeme.uz
+0.0.0.0 instagram.bt-update.com
 0.0.0.0 instagram.com.minttaskapp.com
 0.0.0.0 instagram.com.universal-api.org
 0.0.0.0 instagram.dlscomunicacao.com.br
@@ -526432,6 +526507,7 @@
 0.0.0.0 iraq-mas.com
 0.0.0.0 iraqisafake.top
 0.0.0.0 iraquant.vercel.app
+0.0.0.0 irarities.com
 0.0.0.0 irased.com
 0.0.0.0 iraxil-domber-1m70jk-tthn-nravik.pages.dev
 0.0.0.0 irbaz-abid.github.io
@@ -530834,6 +530910,7 @@
 0.0.0.0 javhdsex.org
 0.0.0.0 javhot.space
 0.0.0.0 javi-salas-dev.github.io
+0.0.0.0 javier-orbegozo.com
 0.0.0.0 javierimportaciones.com
 0.0.0.0 javierlinked-consensys.vercel.app
 0.0.0.0 javierzackerythy.shop
@@ -532505,6 +532582,7 @@
 0.0.0.0 jiefeng.xyz
 0.0.0.0 jiegoamazon.com
 0.0.0.0 jieheng.net
+0.0.0.0 jiej.square.site
 0.0.0.0 jiekou-nk8n.onrender.com
 0.0.0.0 jielianghua.net
 0.0.0.0 jieqh.com
@@ -534070,6 +534148,7 @@
 0.0.0.0 jocudaidie.ru
 0.0.0.0 jocular-medovik-4bbb2e.netlify.app
 0.0.0.0 jocular-profiterole-159b65.netlify.app
+0.0.0.0 jocular-rabanadas-1ad2b6.netlify.app
 0.0.0.0 jocular-youtia.netlify.app
 0.0.0.0 jocular.site
 0.0.0.0 jocuzy.pro
@@ -538534,6 +538613,7 @@
 0.0.0.0 julietlilylily.gitbook.io
 0.0.0.0 juligof.space
 0.0.0.0 julijafans.com
+0.0.0.0 julioluan.github.io
 0.0.0.0 juliostar.site
 0.0.0.0 julius-casino-en-ligne.com
 0.0.0.0 julius-casino-enligne.com
@@ -546208,6 +546288,7 @@
 0.0.0.0 kazvuko-rulmero-lavzumo.pages.dev
 0.0.0.0 kazyno-10zl-paypal.net.pl
 0.0.0.0 kazzakexpress.us
+0.0.0.0 kazzari-dorkumo-ravlori.pages.dev
 0.0.0.0 kb-group.live
 0.0.0.0 kb.coinbase-di.com
 0.0.0.0 kb.phantomverifydevice.com
@@ -548642,6 +548723,7 @@
 0.0.0.0 kgg.addictgirl.site
 0.0.0.0 kggkk-dp399ui93545.edgeone.dev
 0.0.0.0 kgh-nfts.shop
+0.0.0.0 kgh59l-8.mirnasalina544308gwfrpk3z.workers.dev
 0.0.0.0 kghemtdv.workers.dev
 0.0.0.0 kghftkzy.workers.dev
 0.0.0.0 kghhrvuwdqcpid.club
@@ -553423,6 +553505,8 @@
 0.0.0.0 konfirmasi-danaxv.xxyce.my.id
 0.0.0.0 konfirmasi-hadiah-10juta-disini.netlify.app
 0.0.0.0 konfirmasi-pemulihaa4n.tdc.my.id
+0.0.0.0 konfirmasi-segera.netlify.app
+0.0.0.0 konfirmasidana.netlify.app
 0.0.0.0 konfirmasidanaterr.kart4claim.biz.id
 0.0.0.0 konfirmasiihadiaah10jtt.cdex.my.id
 0.0.0.0 konfirmasiihadiaah10jtt.resmii-iid4.my.id
@@ -564193,8 +564277,13 @@
 0.0.0.0 kucinlogein.webflow.io
 0.0.0.0 kucinlogn12.gitbook.io
 0.0.0.0 kucinlogn16.gitbook.io
+0.0.0.0 kucinlogn19.gitbook.io
+0.0.0.0 kucinlogn21.gitbook.io
 0.0.0.0 kucinlogn34.gitbook.io
+0.0.0.0 kucinlogn35.gitbook.io
 0.0.0.0 kucinlogn4.gitbook.io
+0.0.0.0 kucinlogn42.gitbook.io
+0.0.0.0 kucinlogn48.gitbook.io
 0.0.0.0 kucinlogn5.gitbook.io
 0.0.0.0 kucinlogn8.gitbook.io
 0.0.0.0 kucinonlogen.gitbook.io
@@ -564703,6 +564792,7 @@
 0.0.0.0 kuconlgen.webflow.io
 0.0.0.0 kuconlggn.gitbook.io
 0.0.0.0 kuconlogins.webflow.io
+0.0.0.0 kuconlognn.gitbook.io
 0.0.0.0 kuconlugien.webflow.io
 0.0.0.0 kucontnlggin.webflow.io
 0.0.0.0 kucooienleginnss.godaddysites.com
@@ -569004,6 +569094,7 @@
 0.0.0.0 late-rainbow-petite.on-fleek.app
 0.0.0.0 late-salad-205c.kylejames.workers.dev
 0.0.0.0 late-shampoo-tiny.on-fleek.app
+0.0.0.0 late-sky-61c4.robbiewatkins31.workers.dev
 0.0.0.0 late-zebra-wide.on-fleek.app
 0.0.0.0 latedeveloper.blog
 0.0.0.0 lateefshow.github.io
@@ -573738,6 +573829,7 @@
 0.0.0.0 lddzzr-live.pages.dev
 0.0.0.0 ldecrf.top
 0.0.0.0 ldeger-comstart.framer.ai
+0.0.0.0 ldeger-lave.pages.dev
 0.0.0.0 ldeger-livae.pages.dev
 0.0.0.0 ldeger-lived.pages.dev
 0.0.0.0 ldeger-us-lives.pages.dev
@@ -576199,6 +576291,7 @@
 0.0.0.0 ledestart.gl
 0.0.0.0 ledexcoin.com
 0.0.0.0 ledfegrlikve-downlod.webflow.io
+0.0.0.0 ledfer-desktop.pages.dev
 0.0.0.0 ledfger.com
 0.0.0.0 ledfger.pages.dev
 0.0.0.0 ledfgf-jggjh.pages.dev
@@ -585764,6 +585857,7 @@
 0.0.0.0 lighthearted-palmier-7f399a.netlify.app
 0.0.0.0 lighthearted-zabaione-c450ce.netlify.app
 0.0.0.0 lightheartedgoods.shop
+0.0.0.0 lighthouse.traxx.top
 0.0.0.0 lighthouseone.net
 0.0.0.0 lightichain.com
 0.0.0.0 lightier.xyz
@@ -591209,6 +591303,7 @@
 0.0.0.0 live-logons.wixstudio.com
 0.0.0.0 live-lsd-com-en.pages.dev
 0.0.0.0 live-m-meta-mask-logi-en.godaddysites.com
+0.0.0.0 live-maaps-gooqles.xyz
 0.0.0.0 live-maii.com
 0.0.0.0 live-makerdao.info
 0.0.0.0 live-manta.com
@@ -591420,6 +591515,7 @@
 0.0.0.0 live-streams-pump.fun
 0.0.0.0 live-streams.fun
 0.0.0.0 live-streted.wixstudio.com
+0.0.0.0 live-strt-ledger.pages.dev
 0.0.0.0 live-support-ldger.pages.dev
 0.0.0.0 live-support-leger.pages.dev
 0.0.0.0 live-support.netlify.app
@@ -597098,6 +597194,7 @@
 0.0.0.0 login.coinbase.bmgp.com
 0.0.0.0 login.coinbase.cm
 0.0.0.0 login.coinbase.com-login-us.com
+0.0.0.0 login.coinbase.com-restore.site
 0.0.0.0 login.coinbase.com.50-6-203-154.cprapid.com
 0.0.0.0 login.coinbase.com.cm
 0.0.0.0 login.coinbase.com.lc
@@ -604646,6 +604743,7 @@
 0.0.0.0 m.0062bet.com
 0.0.0.0 m.0086bet.com
 0.0.0.0 m.01122200.com
+0.0.0.0 m.01122233.com
 0.0.0.0 m.01122299.com
 0.0.0.0 m.0112576.com
 0.0.0.0 m.011406.com
@@ -612973,6 +613071,7 @@
 0.0.0.0 main-ledgerlive.com
 0.0.0.0 main-ledgre-live.pages.dev
 0.0.0.0 main-ledgrlive.pages.dev
+0.0.0.0 main-linkdln.com
 0.0.0.0 main-liquideth.com
 0.0.0.0 main-liquideth.net
 0.0.0.0 main-liquidswap.org
@@ -616488,6 +616587,7 @@
 0.0.0.0 manseeyoun.com
 0.0.0.0 manseki.tokyo
 0.0.0.0 mansi-html.github.io
+0.0.0.0 mansi16022016.github.io
 0.0.0.0 mansi2oo4.github.io
 0.0.0.0 mansi340.github.io
 0.0.0.0 mansion.spahotel.guru
@@ -622800,6 +622900,7 @@
 0.0.0.0 mavlaunchpool.space
 0.0.0.0 mavlia.org
 0.0.0.0 mavlitodex.net
+0.0.0.0 mavlori-zermari-davkumo-4fd.pages.dev
 0.0.0.0 mavlori-zermari-davkumo.pages.dev
 0.0.0.0 mavmero-zulvori-kormuko.pages.dev
 0.0.0.0 mavodex.com
@@ -622877,6 +622978,7 @@
 0.0.0.0 mavzelo-mpt-zelquri-a5h9ka84.pages.dev
 0.0.0.0 mavzori-mpt-felqano-k2d6pe84.pages.dev
 0.0.0.0 mavzuko-dazravi-kelmelo.pages.dev
+0.0.0.0 mavzuko-kavdari-zermelo-cu.pages.dev
 0.0.0.0 mavzura-mpt-felvuni-p6d9ka41.pages.dev
 0.0.0.0 mavzuri-mpt-felqaro-r8x9me65.pages.dev
 0.0.0.0 mavzuri-mpt-qelvani-k8x4pe91.pages.dev
@@ -630737,6 +630839,7 @@
 0.0.0.0 mercades-benz.co.uk
 0.0.0.0 mercado-24.net
 0.0.0.0 mercado-compralivre.online
+0.0.0.0 mercado-libre-clon.vercel.app
 0.0.0.0 mercado-libre-clone-phi.vercel.app
 0.0.0.0 mercado-libre-front-end.vercel.app
 0.0.0.0 mercado-libre-frontend.vercel.app
@@ -632486,6 +632589,7 @@
 0.0.0.0 meta-active.invoice-ads-agency.com
 0.0.0.0 meta-active.invoice-ads-manager.com
 0.0.0.0 meta-activepage.netlify.app
+0.0.0.0 meta-activities.vercel.app
 0.0.0.0 meta-activity.icu
 0.0.0.0 meta-activity.xyz
 0.0.0.0 meta-ad-account-support.statichost.page
@@ -657588,6 +657692,7 @@
 0.0.0.0 midas-shops.ww-event.com
 0.0.0.0 midas-top-up-events.cc.cd
 0.0.0.0 midas-touch.info
+0.0.0.0 midas-xgame.eventzones.de
 0.0.0.0 midas.investments
 0.0.0.0 midasapp.net
 0.0.0.0 midasapp.pages.dev
@@ -657678,6 +657783,7 @@
 0.0.0.0 mide4b.eventzones.de
 0.0.0.0 mideafund.com
 0.0.0.0 mideastr.com
+0.0.0.0 midem5.eventzones.de
 0.0.0.0 miden.cloud
 0.0.0.0 midenbrowserwallet.com
 0.0.0.0 midenclaim.pages.dev
@@ -659896,6 +660002,7 @@
 0.0.0.0 mihsydney.com
 0.0.0.0 mihtamaskwelletsignin.gitbook.io
 0.0.0.0 mihthamsckextnsin.gitbook.io
+0.0.0.0 mihugsub.shop
 0.0.0.0 mii6qf.cc
 0.0.0.0 miiady.com
 0.0.0.0 miiadychan.app
@@ -670276,6 +670383,7 @@
 0.0.0.0 mohammedshanid8428.github.io
 0.0.0.0 mohammedyusuff.github.io
 0.0.0.0 mohan-pramanik.github.io
+0.0.0.0 mohan67-oss.github.io
 0.0.0.0 mohandasbodke.github.io
 0.0.0.0 mohanfoundation.org
 0.0.0.0 mohanjiaangan.ammucare.org
@@ -670543,6 +670651,7 @@
 0.0.0.0 molharcharatba.xyz
 0.0.0.0 moliendadonmanuel.com
 0.0.0.0 molikas.tzhang.net
+0.0.0.0 moliman280-web.github.io
 0.0.0.0 molinahealthcareinc.com
 0.0.0.0 molinamedicarequotes.com
 0.0.0.0 molinfx.xyz
@@ -689928,6 +690037,7 @@
 0.0.0.0 mydpd.yuxha.cc
 0.0.0.0 mydpd.ywech.help
 0.0.0.0 mydpd.zkcma.xyz
+0.0.0.0 mydpd.zooxy.top
 0.0.0.0 mydpd.zpdfr.help
 0.0.0.0 mydpd.zrzab.help
 0.0.0.0 mydpd.zwguf.xyz
@@ -759165,6 +759275,7 @@
 0.0.0.0 pemulihan-akun.dana-id.co4.in
 0.0.0.0 pemulihan-akundana.woods.my.id
 0.0.0.0 pemulihan-dana.idco.biz.id
+0.0.0.0 pemulihanakun-gopay.cllcn.biz.id
 0.0.0.0 pemulihanakun.web.id
 0.0.0.0 pemulihandanaanda.netlify.app
 0.0.0.0 pemulihanpemblokiranfacebok.weebly.com
@@ -763633,6 +763744,7 @@
 0.0.0.0 pestabetbebek.com
 0.0.0.0 pestahadiah2023.blogspot.com
 0.0.0.0 pestahadiahshopee2779.blogspot.com
+0.0.0.0 pestahadiahshopeeid.blogspot.com
 0.0.0.0 pestalnfo.cfd
 0.0.0.0 pestanaportosantopremiumallclusivebeachresort.spahotel.guru
 0.0.0.0 pestapemenangshopee.blogspot.com
@@ -772517,6 +772629,7 @@
 0.0.0.0 plasefuture.me
 0.0.0.0 plasf.com
 0.0.0.0 plasima.finance
+0.0.0.0 plaskel-biz-yundrix-tromvale.pages.dev
 0.0.0.0 plasma-8mk.pages.dev
 0.0.0.0 plasma-access.com
 0.0.0.0 plasma-advise.pages.dev
@@ -788473,6 +788586,7 @@
 0.0.0.0 pov-zerolend.xyz
 0.0.0.0 pov.e-challan.app
 0.0.0.0 pov.e-challan.win
+0.0.0.0 pov.echalla.men
 0.0.0.0 pov.echallan.men
 0.0.0.0 povcas.com
 0.0.0.0 povcat.memepage.io
@@ -789321,6 +789435,7 @@
 0.0.0.0 pravapisnks.com
 0.0.0.0 pravaprava.live
 0.0.0.0 pravavsem.org
+0.0.0.0 praveen0529.github.io
 0.0.0.0 praveen06041994.github.io
 0.0.0.0 praveen2421.github.io
 0.0.0.0 praveen25-codes.github.io
@@ -806303,6 +806418,7 @@
 0.0.0.0 pumpfun.bz
 0.0.0.0 pumpfun.cards
 0.0.0.0 pumpfun.casino
+0.0.0.0 pumpfun.cc
 0.0.0.0 pumpfun.cfd
 0.0.0.0 pumpfun.claims
 0.0.0.0 pumpfun.click
@@ -813465,6 +813581,7 @@
 0.0.0.0 quazinovus-ai.fyi
 0.0.0.0 quazinovus.net
 0.0.0.0 quazmit.com
+0.0.0.0 quazmorplendralis-zunvexolenthium-bravexquorathis-xeldravo.pages.dev
 0.0.0.0 quazplendravix-morzelquanthium-bravexolath-nexdral.pages.dev
 0.0.0.0 quazvelmorenthis-bravexandolium-zundralquorius-nexplaveth.pages.dev
 0.0.0.0 qubdimqq.workers.dev
@@ -821009,6 +821126,7 @@
 0.0.0.0 rainbetcasinow.com
 0.0.0.0 rainbetcasiono.com
 0.0.0.0 rainbetcassino.com
+0.0.0.0 rainbetcazino-pl-0343f706.pages.dev
 0.0.0.0 rainbetcazino.pl
 0.0.0.0 rainbetch.com
 0.0.0.0 rainbetcode.com
@@ -821953,6 +822071,7 @@
 0.0.0.0 ramadabywyndhamdubaibarshaheights.spahotel.guru
 0.0.0.0 ramadan-sale.blogspot.com
 0.0.0.0 ramadan-sale2021.blogspot.com
+0.0.0.0 ramadan8080.blogspot.com
 0.0.0.0 ramadanairdrop.pages.dev
 0.0.0.0 ramadanbnb.com
 0.0.0.0 ramadanbnblotary.com
@@ -822616,6 +822735,7 @@
 0.0.0.0 rapxrnb.com
 0.0.0.0 rapzgpugahtfpyt.com
 0.0.0.0 raqcxfgu.workers.dev
+0.0.0.0 raqfaro-mpt-vuzqeni-p9d7ka81.pages.dev
 0.0.0.0 raqfaro-mpt-zunqeli-h9d4ka68.pages.dev
 0.0.0.0 raqfelo-mpt-qunvani-p6d4ka89.pages.dev
 0.0.0.0 raqfelo-mpt-zunqavi-h5d7ka82.pages.dev
@@ -865947,6 +866067,7 @@
 0.0.0.0 s.teamau.world
 0.0.0.0 s.teamaw.world
 0.0.0.0 s.teamay.world
+0.0.0.0 s.teambqy.com
 0.0.0.0 s.teamcdk.com
 0.0.0.0 s.teamcommunity-friends.com
 0.0.0.0 s.teamdi.world
@@ -872401,6 +872522,7 @@
 0.0.0.0 savexplay.com
 0.0.0.0 savgptforchrome.pro
 0.0.0.0 savibet.com
+0.0.0.0 savicafile-masscom.wasmer.app
 0.0.0.0 saviiope.cfd
 0.0.0.0 saviledger.com
 0.0.0.0 savileno.com
@@ -875747,6 +875869,7 @@
 0.0.0.0 scriptnibo.com
 0.0.0.0 scriptorumh.live
 0.0.0.0 scriptremix.pro
+0.0.0.0 scriptryuzaofficial.online
 0.0.0.0 scripts-defi.pages.dev
 0.0.0.0 scripts.coinbasebahamas.com
 0.0.0.0 scriptsking.com
@@ -887788,6 +887911,7 @@
 0.0.0.0 servusholdings.com
 0.0.0.0 servwebcheck1010.webcindario.com
 0.0.0.0 servx-auth.s-drc2.cloud.gcore.lu
+0.0.0.0 servxflnity435.weebly.com
 0.0.0.0 serwatko.com
 0.0.0.0 serwer2533549.home.pl
 0.0.0.0 serwer2655388.hosting-home.pl
@@ -892841,6 +892965,7 @@
 0.0.0.0 shopee-hadiah78.blogspot.com
 0.0.0.0 shopee-hobi-sale6-6.blogspot.com
 0.0.0.0 shopee-id-1010.blogspot.com
+0.0.0.0 shopee-id-2025.blogspot.com
 0.0.0.0 shopee-id1221.blogspot.com
 0.0.0.0 shopee-id127.blogspot.com
 0.0.0.0 shopee-id172.blogspot.com
@@ -893007,6 +893132,7 @@
 0.0.0.0 shopee815.blogspot.com
 0.0.0.0 shopee8179.blogspot.com
 0.0.0.0 shopee8268.blogspot.com
+0.0.0.0 shopee8289.blogspot.com
 0.0.0.0 shopee838.blogspot.com
 0.0.0.0 shopee842.blogspot.com
 0.0.0.0 shopee8559.blogspot.com
@@ -895109,6 +895235,7 @@
 0.0.0.0 signincoinbase.pages.dev
 0.0.0.0 signincoinbase.webflow.io
 0.0.0.0 signincoinbasecom.created.app
+0.0.0.0 signincoinbasecom.framer.ai
 0.0.0.0 signincoinbasecom.square.site
 0.0.0.0 signincoinbasecom.wixsite.com
 0.0.0.0 signincoinbasecom.wordpress.com
@@ -925435,6 +925562,7 @@
 0.0.0.0 spectrumanalyticslab-8fq.pages.dev
 0.0.0.0 spectrumappdevelopers-efz.pages.dev
 0.0.0.0 spectrumbuildersllc-eeu.pages.dev
+0.0.0.0 spectrumbusiness-correspondence.netlify.app
 0.0.0.0 spectrumchain.net
 0.0.0.0 spectrumcoin.cfd
 0.0.0.0 spectrumcommunicationsdbm.framer.website
@@ -927407,6 +927535,7 @@
 0.0.0.0 spotify-clone-one-chi-33.vercel.app
 0.0.0.0 spotify-clone-player.vercel.app
 0.0.0.0 spotify-clone-project-ashy.vercel.app
+0.0.0.0 spotify-clone-psi-seven-85.vercel.app
 0.0.0.0 spotify-clone-psi-two.vercel.app
 0.0.0.0 spotify-clone-re19.netlify.app
 0.0.0.0 spotify-clone-rho-one.vercel.app
@@ -992003,6 +992132,7 @@
 0.0.0.0 test.trustwallet.win
 0.0.0.0 test.trxtransaction.info
 0.0.0.0 test.unisswap.io
+0.0.0.0 test.uscbpgov.org
 0.0.0.0 test.uyejuricardocharlo.professorflapjacks.com
 0.0.0.0 test.vault824.com
 0.0.0.0 test.vaultlegacy.site
@@ -1017977,6 +1018107,7 @@
 0.0.0.0 trezorzsuite.io
 0.0.0.0 trezorzyskatnik.com
 0.0.0.0 trezos-suites.wixstudio.com
+0.0.0.0 trezos-uite-apps.pages.dev
 0.0.0.0 trezosr.us
 0.0.0.0 trezosstart.pages.dev
 0.0.0.0 trezostarted.wixstudio.com
@@ -1029383,6 +1029514,7 @@
 0.0.0.0 tsatay.com
 0.0.0.0 tsatw-81n-d7u-0c6u-952iy.pages.dev
 0.0.0.0 tsavbiuasdfkasdhfka.top
+0.0.0.0 tsb-login.onrender.com
 0.0.0.0 tsb-m-web-elb.prod.hdexternal.co.uk
 0.0.0.0 tsb-metauniverse.com
 0.0.0.0 tsbffpt.co.uk
@@ -1032715,6 +1032847,7 @@
 0.0.0.0 twitter-tesla22.coinbaseoption.top
 0.0.0.0 twitter-training.de
 0.0.0.0 twitter-virtual-curve-ui.pages.dev
+0.0.0.0 twitter.bt-update.com
 0.0.0.0 twitter.cn.com
 0.0.0.0 twitter.my
 0.0.0.0 twitter.sh
@@ -1032991,6 +1033124,7 @@
 0.0.0.0 twomc-research.com
 0.0.0.0 twophotostudio.live
 0.0.0.0 twoqhcrg.workers.dev
+0.0.0.0 tworldliberty.com
 0.0.0.0 twosigma-vc.com
 0.0.0.0 twosigmacap.com
 0.0.0.0 twosigmavc.capital
@@ -1034949,6 +1035083,8 @@
 0.0.0.0 ubiipagoscreditov.pages.dev
 0.0.0.0 ubiipagoscredits.netlify.app
 0.0.0.0 ubiipagosv.pages.dev
+0.0.0.0 ubiipagosvene.pages.dev
+0.0.0.0 ubiipagosvenez.pages.dev
 0.0.0.0 ubiipagoswwe.iceiy.com
 0.0.0.0 ubiipogoingprosu-production.up.railway.app
 0.0.0.0 ubild.top
@@ -1056815,6 +1056951,7 @@
 0.0.0.0 v0-3-28-done-kraken.vercel.app
 0.0.0.0 v0-99-smoky-beta.vercel.app
 0.0.0.0 v0-albumcentauro.vercel.app
+0.0.0.0 v0-amzxmasgift.vercel.app
 0.0.0.0 v0-base-mint-qgqbegh3m-maliot100xs-projects.vercel.app
 0.0.0.0 v0-base-wallet-recovery.vercel.app
 0.0.0.0 v0-base-wallet-support.vercel.app
@@ -1061298,6 +1061435,7 @@
 0.0.0.0 varkemi-gld-zolquna-r8p4hc61.pages.dev
 0.0.0.0 varkori-mavzumo-zulmero.pages.dev
 0.0.0.0 varkumo-kelzavi-dazmero.pages.dev
+0.0.0.0 varkumo-lazkori-rumzelo.pages.dev
 0.0.0.0 varkumo-melzari-dazvori.pages.dev
 0.0.0.0 varkzelo-zavkori-mervuko.pages.dev
 0.0.0.0 varlartmlonal.xyz
@@ -1063094,6 +1063232,7 @@
 0.0.0.0 velcdrome.support
 0.0.0.0 velcom.ca
 0.0.0.0 velcuri.io
+0.0.0.0 veldipora.pro
 0.0.0.0 veldo.one
 0.0.0.0 veldo.org
 0.0.0.0 veldrome.finance
@@ -1066147,6 +1066286,7 @@
 0.0.0.0 verify.connectkava.xyz
 0.0.0.0 verify.contract-ait.tech
 0.0.0.0 verify.cryptoninjapartner.com
+0.0.0.0 verify.crypviewinc.com
 0.0.0.0 verify.cs.gold
 0.0.0.0 verify.deagent-ai.app
 0.0.0.0 verify.deagentai.org
@@ -1081906,6 +1082046,7 @@
 0.0.0.0 w.wormlhole.bet
 0.0.0.0 w.xz9876.com
 0.0.0.0 w0-binance.com.cn
+0.0.0.0 w004f-fjb-5jyy-pu8i1-21-11-2026-aa.pages.dev
 0.0.0.0 w009zi-dc67dx-ssl-rz5-tvygz3.pages.dev
 0.0.0.0 w00jgu-3b6oja-vn2p2b-c3p3dcegh8.s3.amazonaws.com
 0.0.0.0 w01.aksakov-museum.ru
@@ -1089900,6 +1090041,7 @@
 0.0.0.0 wap.afacream.com
 0.0.0.0 wap.aizkid.top
 0.0.0.0 wap.allora.biz
+0.0.0.0 wap.amorevip.vip
 0.0.0.0 wap.andyjohanson.com
 0.0.0.0 wap.anpiwa.top
 0.0.0.0 wap.aqdnco.top
@@ -1109047,6 +1109189,7 @@
 0.0.0.0 winter-doodles.app
 0.0.0.0 winter-flare.com
 0.0.0.0 winter-gifts.cfd
+0.0.0.0 winter-glade-99ea.jeselmae-canete.workers.dev
 0.0.0.0 winter-kava.com
 0.0.0.0 winter-lake-0082.on.fleek.co
 0.0.0.0 winter-nakamoto.games
@@ -1110343,6 +1110486,7 @@
 0.0.0.0 wlfi-forms.onrender.com
 0.0.0.0 wlfi-foundation-claim.xyz
 0.0.0.0 wlfi-foundations.xyz
+0.0.0.0 wlfi-gift-app-iuzfj.ondigitalocean.app
 0.0.0.0 wlfi-give.com
 0.0.0.0 wlfi-gov.com
 0.0.0.0 wlfi-hub.xyz
@@ -1115735,11 +1115879,13 @@
 0.0.0.0 ws-swell.pages.dev
 0.0.0.0 ws-three.xyz
 0.0.0.0 ws-unicollab.land
+0.0.0.0 ws-wangyebans.cyou
 0.0.0.0 ws-what01.com
 0.0.0.0 ws-whatapp.com.cn
 0.0.0.0 ws-whmalopp.lat
 0.0.0.0 ws-wigoswap.com
 0.0.0.0 ws-wm.checkandbalancefirm.top
+0.0.0.0 ws-xzhatpp.icu
 0.0.0.0 ws.028426.com
 0.0.0.0 ws.aadai.icu
 0.0.0.0 ws.b-coinbase.com
@@ -1121023,6 +1121169,7 @@
 0.0.0.0 www.2x-zerolend.xyz
 0.0.0.0 www.2xmetamask.com
 0.0.0.0 www.2year-yuga.com
+0.0.0.0 www.2zimmer-online.de
 0.0.0.0 www.3011m3011.com
 0.0.0.0 www.3011z3011.com
 0.0.0.0 www.308.lat
@@ -1126703,6 +1126850,7 @@
 0.0.0.0 www.bet365k2.cc
 0.0.0.0 www.bet365korea.org
 0.0.0.0 www.bet365kr.online
+0.0.0.0 www.bet365now.online
 0.0.0.0 www.bet365o.org
 0.0.0.0 www.bet365p3.cc
 0.0.0.0 www.bet365p5.cc
@@ -1127834,6 +1127982,7 @@
 0.0.0.0 www.booking-comuae-dubai-things-to-do.webflow.io
 0.0.0.0 www.booking-dubai-desert-safaria.webflow.io
 0.0.0.0 www.booking-dubaii-shopping.webflow.io
+0.0.0.0 www.booking-ledger-phi.vercel.app
 0.0.0.0 www.booking-lk.com
 0.0.0.0 www.bookingcom--dubaihotels.webflow.io
 0.0.0.0 www.bookingcom-dubaes.webflow.io
@@ -1131038,6 +1131187,7 @@
 0.0.0.0 www.coinbase-rafekxt.com
 0.0.0.0 www.coinbase-recovery-page.vercel.app
 0.0.0.0 www.coinbase-referral-code.vercel.app
+0.0.0.0 www.coinbase-rewards.weebly.com
 0.0.0.0 www.coinbase-support-portal.vercel.app
 0.0.0.0 www.coinbase-supportdesk.vercel.app
 0.0.0.0 www.coinbase-t.cc
@@ -1140270,6 +1140420,7 @@
 0.0.0.0 www.iforrhys-session-qjg00p67-rfpfmurdw---muofwc0wto.kharwadejewellers.com
 0.0.0.0 www.iforrhys-session-sgcnqtui-ddv5ub0si---nhfz4bl42e.kharwadejewellers.com
 0.0.0.0 www.iforrhys-session-tepq4npl-hsj01azhw---rcrpaxm2cg.kharwadejewellers.com
+0.0.0.0 www.ifps62.vercel.app
 0.0.0.0 www.ifxwork.com
 0.0.0.0 www.ig-0306.vercel.app
 0.0.0.0 www.ig-app-clone.vercel.app
@@ -1141881,6 +1142032,7 @@
 0.0.0.0 www.keepernetwork.cloud.octoberbegood.online
 0.0.0.0 www.keepskalesafe.best
 0.0.0.0 www.keesler-kfcu.heatherfife.com
+0.0.0.0 www.kefisolution.com
 0.0.0.0 www.kehv.gdmaoka.com
 0.0.0.0 www.kejutanshopee-2023.blogspot.com
 0.0.0.0 www.kejutanshopee289.blogspot.com
@@ -1144957,6 +1145109,7 @@
 0.0.0.0 www.meofove.com
 0.0.0.0 www.meondot.fun
 0.0.0.0 www.mephdrainer.xyz
+0.0.0.0 www.mercado-libre-clon.vercel.app
 0.0.0.0 www.mercado-libre-front-end.vercel.app
 0.0.0.0 www.mercado-libre-frontend.vercel.app
 0.0.0.0 www.mercadolibre-challenge-florabril.vercel.app
@@ -1145037,6 +1145190,7 @@
 0.0.0.0 www.messenger-clone-fawn.vercel.app
 0.0.0.0 www.messenger-clone-gamma-two.vercel.app
 0.0.0.0 www.messenger-clone-mocha.vercel.app
+0.0.0.0 www.messenger-clone-mu.vercel.app
 0.0.0.0 www.messenger-clone-pink.vercel.app
 0.0.0.0 www.messenger-clone-psi.vercel.app
 0.0.0.0 www.messenger-clone-taupe.vercel.app
@@ -1145049,6 +1145203,7 @@
 0.0.0.0 www.messputionchekers.top
 0.0.0.0 www.messycatz.com
 0.0.0.0 www.mesupotcheckmtas.shop
+0.0.0.0 www.meta-activities.vercel.app
 0.0.0.0 www.meta-app.me
 0.0.0.0 www.meta-appealshelppagecenter-for.vercel.app
 0.0.0.0 www.meta-applogins.com
@@ -1146989,6 +1147144,7 @@
 0.0.0.0 www.neowaysolution.net
 0.0.0.0 www.nepal303.my
 0.0.0.0 www.nepal303.vip
+0.0.0.0 www.nepbe.com
 0.0.0.0 www.neptunemutual.dropps.icu
 0.0.0.0 www.nerdbot.capital
 0.0.0.0 www.nessara-wallet-backup.com
@@ -1148510,6 +1148666,7 @@
 0.0.0.0 www.onigitoken.exeedme.games
 0.0.0.0 www.onionurl.xyz
 0.0.0.0 www.onl1ne-cityp1chnha2026.hstn.me
+0.0.0.0 www.online-2-zimmer.de
 0.0.0.0 www.online-facebook-privacy.blogspot.com
 0.0.0.0 www.online-kyberswap.com
 0.0.0.0 www.online-reader.com
@@ -1149744,6 +1149901,7 @@
 0.0.0.0 www.pemenangshopee37.blogspot.com
 0.0.0.0 www.pemenangshopee389.blogspot.com
 0.0.0.0 www.pemenangshopee39.blogspot.com
+0.0.0.0 www.pemenangshopee54.blogspot.com
 0.0.0.0 www.pemenangshopee555.blogspot.com
 0.0.0.0 www.pemenangshopee66.blogspot.com
 0.0.0.0 www.pemenangshopee778.blogspot.com
@@ -1151697,6 +1151855,7 @@
 0.0.0.0 www.purpledumpster.ca
 0.0.0.0 www.purse.clemers.com
 0.0.0.0 www.pusat-shopee1212.blogspot.com
+0.0.0.0 www.pusat-shopee179.blogspot.com
 0.0.0.0 www.pusat-shopee199.blogspot.com
 0.0.0.0 www.pusat-shopee577.blogspot.com
 0.0.0.0 www.pusat-shopee885.blogspot.com
@@ -1153765,6 +1153924,7 @@
 0.0.0.0 www.schrodinals.com
 0.0.0.0 www.schrodingertokens.com
 0.0.0.0 www.schroeder-fischer.de
+0.0.0.0 www.schwab-guidance-demo.vercel.app
 0.0.0.0 www.schwabverifyme.com
 0.0.0.0 www.schweizerhofbern.spahotel.guru
 0.0.0.0 www.scmetaaaaa.vercel.app
@@ -1154804,6 +1154964,7 @@
 0.0.0.0 www.shopee-jkt445.blogspot.com
 0.0.0.0 www.shopee-jkt505.blogspot.com
 0.0.0.0 www.shopee-jkt517.blogspot.com
+0.0.0.0 www.shopee-jkt589.blogspot.com
 0.0.0.0 www.shopee-loja.vercel.app
 0.0.0.0 www.shopee-pay2023.blogspot.com
 0.0.0.0 www.shopee-pay77.blogspot.com
@@ -1157218,6 +1157379,7 @@
 0.0.0.0 www.support-591861-coinbase.com
 0.0.0.0 www.support-assistant-sepia.vercel.app
 0.0.0.0 www.support-brc20.com
+0.0.0.0 www.support-coinbase.blogspot.com
 0.0.0.0 www.support-css.blogspot.com
 0.0.0.0 www.support-help-service.com
 0.0.0.0 www.support-ict.com
@@ -1162010,6 +1162172,7 @@
 0.0.0.0 www.whatsapp-indonesia877.blogspot.com
 0.0.0.0 www.whatsapp-kavii.blogspot.com
 0.0.0.0 www.whatsapp-link-generator-weld.vercel.app
+0.0.0.0 www.whatsapp-main.vercel.app
 0.0.0.0 www.whatsapp-pc.zn-chat-whatapps.hi.cn
 0.0.0.0 www.whatsapp-pulse-hub.com.cn
 0.0.0.0 www.whatsapp-quickchat.vercel.app
@@ -1163114,6 +1163277,7 @@
 0.0.0.0 www.xcexwebs.com
 0.0.0.0 www.xchief.kz
 0.0.0.0 www.xchngecrypto.buzz
+0.0.0.0 www.xcjkw3ehuidc-sdjgdv8wejhzxcwa21xz.vercel.app
 0.0.0.0 www.xcn.tuom.hangkongcompressor.com
 0.0.0.0 www.xcom2o23.world
 0.0.0.0 www.xcomcastlogin.weebly.com
@@ -1163173,6 +1163337,7 @@
 0.0.0.0 www.xfinitis.weebly.com
 0.0.0.0 www.xfinitmail.weebly.com
 0.0.0.0 www.xfinity-555.weebly.com
+0.0.0.0 www.xfinity-account-access.weebly.com
 0.0.0.0 www.xfinity-account-verify.weebly.com
 0.0.0.0 www.xfinity-email-net.weebly.com
 0.0.0.0 www.xfinity-mail-id.weebly.com
@@ -1179882,6 +1180047,7 @@
 0.0.0.0 ydrops-sandbox.com
 0.0.0.0 yds-gewg.wasmer.app
 0.0.0.0 ydssvvaa.cyou
+0.0.0.0 ydtrsdedert.weebly.com
 0.0.0.0 ydufwyaxe.love
 0.0.0.0 ydutod.com
 0.0.0.0 ydvliquid.com
@@ -1185471,6 +1185637,7 @@
 0.0.0.0 zaviron.io
 0.0.0.0 zavironelu.de
 0.0.0.0 zavithibrahim4-art.github.io
+0.0.0.0 zavkari-rulmelo-mavzuko-cu.pages.dev
 0.0.0.0 zavkori-murkelo-vemzumo.pages.dev
 0.0.0.0 zavkori-murlavo-kelzumo.pages.dev
 0.0.0.0 zavkumo-durmari-ravzelo.pages.dev
@@ -1187267,6 +1187434,7 @@
 0.0.0.0 zermixia.com
 0.0.0.0 zermixia.org
 0.0.0.0 zermuko-davlori-kavmero.pages.dev
+0.0.0.0 zermuko-rulvani-kavdari-cu.pages.dev
 0.0.0.0 zermuko-vazlori-mavkelo.pages.dev
 0.0.0.0 zermuri-mpt-qalfeno-p7x8me52.pages.dev
 0.0.0.0 zermuri-mpt-vuqzelo-r6x8ka45.pages.dev
@@ -1190728,6 +1190896,7 @@
 0.0.0.0 zk.com.ru
 0.0.0.0 zk.fareflow.xyz
 0.0.0.0 zk.fest.co
+0.0.0.0 zk.financesushi.cc
 0.0.0.0 zk.io-srv.xyz
 0.0.0.0 zk.lighterdex.com
 0.0.0.0 zk.matterlabsfi.com
@@ -1196738,6 +1196907,7 @@
 0.0.0.0 zullunetwork.xyz
 0.0.0.0 zulmari-kervuko-zorkelo.pages.dev
 0.0.0.0 zulmero-davzani-kavluko.pages.dev
+0.0.0.0 zulmero-kavzelo-mavdari.pages.dev
 0.0.0.0 zulmero-kavzumo-lurvako.pages.dev
 0.0.0.0 zulmero-kazkelo-rulvako.pages.dev
 0.0.0.0 zuloria.top
@@ -1196774,6 +1196944,7 @@
 0.0.0.0 zulunetwork.cc
 0.0.0.0 zulunetwork.vercel.app
 0.0.0.0 zulunetworks.io
+0.0.0.0 zulvani-ravkelo-kervumo-cu.pages.dev
 0.0.0.0 zulvoriax-it.live
 0.0.0.0 zum.csam.in
 0.0.0.0 zumaabudhabireserve.com
@@ -1196834,6 +1197005,7 @@
 0.0.0.0 zunqelo-mpt-farvani-p5x7me31.pages.dev
 0.0.0.0 zunqelo-mpt-favlori-k6x4pe82.pages.dev
 0.0.0.0 zunqelo-mpt-vafzani-h6d2ka95.pages.dev
+0.0.0.0 zunqelplavexorium-morbraventhis-xeldrix.pages.dev
 0.0.0.0 zunqemi-mpt-ralfuro-t8d3pe57.pages.dev
 0.0.0.0 zunqeni-mpt-varfuro-h4d8ka95.pages.dev
 0.0.0.0 zunqora.xyz
