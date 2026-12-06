@@ -419,6 +419,7 @@
 0x4.pages.dev
 0x4meliorate.github.io
 0x51aa5fd06fa566e2b22c411f00592bb9c0fc2eb2d7fc92e393bd63fc.pages.dev
+0x9bc-djc-3plm-6ayiu-05122026-hh.pages.dev
 0xa0b86991c62ihj87aisdfd4a2e9eb0ce36aa.pages.dev
 0xaaee65df7aefbad2bd75bb790ef0ff3fcdf52c68-defi.pages.dev
 0xaihub.pages.dev
@@ -860,6 +861,7 @@
 1-vote-fablesfi.pages.dev
 1-vote-fluidio.pages.dev
 1-vote-fobofun.pages.dev
+1-vote-gauntlet.pages.dev
 1-vote-grvt.pages.dev
 1-vote-hyperlend.pages.dev
 1-vote-jumperhyz.pages.dev
@@ -8089,6 +8091,7 @@
 31-vote-paperstrategy.pages.dev
 31-vote-papertrade.pages.dev
 31-vote-ponsfamily.pages.dev
+31-vote-predict.pages.dev
 310-curvefi.pages.dev
 310-kinetiqgov.pages.dev
 310-lists-okxvotes.pages.dev
@@ -10252,6 +10255,7 @@
 439-lists-okxvotes.pages.dev
 439-reallocate-flare.pages.dev
 43a9-482c-coinbase-listing.pages.dev
+43acr-eo8-o89t-gk9pz-05122026-aa.pages.dev
 43d62c1c-fd02-4156-a94b-92a17ed205b0-00-1rgmk1gjsd1n2.janeway.replit.dev
 43fffeeww2.pages.dev
 43iyfsbd.pages.dev
@@ -12386,6 +12390,7 @@
 5ktt36ut.workers.dev
 5ky3ux8t.workers.dev
 5l0bt-s8v-2umj-x1jlb-01122026-hh.pages.dev
+5l5on-r5o-9izm-sqcbw-01122026-hh.pages.dev
 5la99hla.vercel.app
 5lbos-3tm-v6of-dunsq-07-10-2026-aa.pages.dev
 5lf4v-98t-ryhz-e6a7j-01122026-aa.pages.dev
@@ -12459,6 +12464,7 @@
 5thscapsupport.pages.dev
 5thsscape.pages.dev
 5tj99alk.workers.dev
+5tn75-epk-af9g-46t62-05122026-hh.pages.dev
 5to-2ry4p5-7v5am-qon0-4jje.pages.dev
 5toof-ydf-zh2sr-lts9-qaq6.pages.dev
 5tqzhlzf.workers.dev
@@ -15231,6 +15237,7 @@
 81-venice.pages.dev
 81-view-kinetiq.pages.dev
 81-vote-cashmereexchange.pages.dev
+81-vote-netnetcapital.pages.dev
 81-vote-orbio.pages.dev
 81-vote-papertrade.pages.dev
 81.voting-etherfi-pro.workers.dev
@@ -16572,6 +16579,7 @@
 99e01fa7.wacon.pages.dev
 99forests.netlify.app
 99mexgnpoo2ozapj0x4l.s3.amazonaws.com
+99n-oc7l-lwnj5u-ag72-7ndf6b.pages.dev
 99night-in-the-forest.pages.dev
 99nightforest.blogspot.com
 99nightintheforestx7.netlify.app
@@ -16646,6 +16654,7 @@
 9e802g5f.workers.dev
 9e90-fa8e-5133-c0inbase-list.pages.dev
 9ebank.github.io
+9edvi-ngm-qmp1-rgi37-05122026-hh.pages.dev
 9ei16-gfh-6mk0-5dfcz-08-11-2026-aa.pages.dev
 9eli9-ws9-e4cz-3qisj-22-09-2026-aa.pages.dev
 9elzc-kgr-z9st-xsfwf-16-11-2026-aa.pages.dev
@@ -16711,6 +16720,7 @@
 9li36j-uw1wg-sl6j-mwip8-9apqdw.pages.dev
 9ltpr2q5.workers.dev
 9lw5743f0-x2q56lkdzx72-d3npkawiqt-is0rqhcm7w-drn8jm26q.pages.dev
+9lxnw-yec-0q3k-xsdyr-05122026-hh.pages.dev
 9m209-7xv-kdeq-m29od-02122026-aa.pages.dev
 9m2p1z-8u5m9c-7k8p1m-qw644c24y.pages.dev
 9m8p1z-8u5m9c-1p9k8m-qw644c24y.pages.dev
@@ -17366,6 +17376,7 @@ abhiishx-ai.github.io
 abhijeetkumartiwari.github.io
 abhijeetrajput9.github.io
 abhijeetsingh79.github.io
+abhijitroy893.github.io
 abhila45.github.io
 abhimanyu-kadhane.github.io
 abhimanyu-labs.github.io
@@ -18611,6 +18622,7 @@ aceofspades-101571.weeblysite.com
 acepyr-challenge.web.app
 aceraspire5121-debug.github.io
 aces-auth-upheld-access.pages.dev
+acesoria-app-production.up.railway.app
 acesorvirtual-365--segoffice365.replit.app
 acess-bltkub.blogspot.com
 acess-e-xodusweb.pages.dev
@@ -19044,6 +19056,7 @@ admin.bookingsccomdubaidesertsafari.webflow.io
 admin.coinbase.pl
 admin.e2echo.net
 admin07858.github.io
+admin1972-netizen.github.io
 admincontrol.weebly.com
 admini-veracruz.weebly.com
 adminintternational.netlify.app
@@ -19115,6 +19128,7 @@ adobe-nefwihgbhewubfuhewnfjk.pages.dev
 adobe-ngcckbusxdmnonhfhmaaikji.pages.dev
 adobe-oecikkqwuvaffpyruaysmftz.pages.dev
 adobe-ogwclmualhlamfmflaihvtqd.pages.dev
+adobe-ovxyaajndlplmceaasflofve.pages.dev
 adobe-owieljglewjngjnewjknkwje.pages.dev
 adobe-pdf-yangwoo-company-ltd.netlify.app
 adobe-pewfimjowenfjewnlfmeklw.pages.dev
@@ -19170,6 +19184,7 @@ adorable-madeleine-1f2bf4.netlify.app
 adorable-nasturtium-7335e5.netlify.app
 adorable-notes-312832.framer.app
 adorable-valkyrie.netlify.app
+adored-author-977698.framer.app
 adoring-heyrovsky-2d1534.netlify.app
 adozec.pages.dev
 adp-umber.vercel.app
@@ -19645,6 +19660,7 @@ ahd3-pvxg-s9jz.logistic-altakraina-com-s-account.workers.dev
 ahdbhscasdvejibhasdb9128t78dbhvehbc.github.io
 aheajqrf.workers.dev
 aheruw1.vercel.app
+ahga4-1o7-j3tq-5h5jv-01122026-aa.pages.dev
 ahgq8ks2.workers.dev
 ahh-airdrop.vercel.app
 ahiexzaz.workers.dev
@@ -22662,6 +22678,7 @@ apefest.pages.dev
 apefund.netlify.app
 apeironft.pages.dev
 apeironnft.pages.dev
+apekshyapuri.github.io
 apello.pages.dev
 apemars-claim-presale-launch-oees33-aert0ds.pages.dev
 apemars-in.web.app
@@ -25102,6 +25119,7 @@ apps-blofim.wixstudio.com
 apps-botcompiler.pages.dev
 apps-bridge.wixstudio.com
 apps-ca-bitbuy.wixstudio.com
+apps-cantonnetwork.web.app
 apps-cdn-metmask.wixstudio.com
 apps-chainbridge-portals-html-ukl.vercel.app
 apps-chang-enow.wixstudio.com
@@ -26293,6 +26311,10 @@ ar24-sigma.vercel.app
 ar245.godaddysites.com
 ar24pat.dynv6.net
 ar24security-3920b0.gitlab.io
+ar3it-19.alanachampagne614336gw2bt4xa.workers.dev
+ar3it-2.alanachampagne614336gw2bt4xa.workers.dev
+ar3it-20.alanachampagne614336gw2bt4xa.workers.dev
+ar3it-5.alanachampagne614336gw2bt4xa.workers.dev
 ar6g5uftr5fghlw5v4lmzp7jsnwqzbuy5wu4t7ikeyjs4gdm52xq.arweave.net
 ar9u0a-hume-7e6lb3-t9plv.pages.dev
 arabasiastarsfvote.pages.dev
@@ -27716,6 +27738,7 @@ att-105574ehyj3.weeblysite.com
 att-10567.square.site
 att-105764.weeblysite.com
 att-106145-105446.weeblysite.com
+att-106724-106104.square.site
 att-106856-109469.square.site
 att-107463-109949.weeblysite.com
 att-109117-101989.weeblysite.com
@@ -27776,6 +27799,7 @@ attmail.vercel.app
 attmail8566575.weebly.com
 attmailboxcheck1111.weebly.com
 attmailcenter-106813.weeblysite.com
+attmailerupdate-108544.square.site
 attmailgood.square.site
 attmailing4064selfservices345pporoble.weebly.com
 attmailonline-105057.weeblysite.com
@@ -27802,6 +27826,7 @@ attscripts.github.io
 attserrve.weebly.com
 attserverqa1.weebly.com
 attservicecenter-109513.weeblysite.com
+attservicemail-105055.square.site
 attsupportsecurityinc.github.io
 attt-ailworkinsite991.webflow.io
 attt.framer.website
@@ -30253,6 +30278,7 @@ ayyicesuedecgktec.pages.dev
 ayyisecureweactde.pages.dev
 ayyo-website.pages.dev
 ayyylolo.github.io
+ayz97-bfy-hqmf-f9flm-21-11-2026-aa.pages.dev
 ayzrljwl.workers.dev
 az-phantom.pages.dev
 az-rbx12.netlify.app
@@ -31783,6 +31809,7 @@ bai-qian-finance-h5.pages.dev
 bai.infura-ipfs.io
 baibtbuylooing.webflow.io
 baiclaim0.pages.dev
+baikadideepthika-crypto.github.io
 bajmjjyl.workers.dev
 bak-eeryswap.web.app
 bak-eriyswap.web.app
@@ -33135,6 +33162,7 @@ begin--rebby.webflow.io
 begin--trezor-hardware-wallet.pages.dev
 begin-01.web.app
 begin-12.web.app
+begin-1inch-cdn.framer.website
 begin-access-ge-mini.pages.dev
 begin-app-coinbase-en.pages.dev
 begin-app-meta-io.pages.dev
@@ -37527,6 +37555,7 @@ brainpresale.pages.dev
 brainro.netlify.app
 brainroot.netlify.app
 brainrotts.netlify.app
+brainy-advantage-365597.framer.app
 brainy-core-176300.framer.app
 brainz.netlify.app
 brajbhushan3107.github.io
@@ -38209,6 +38238,7 @@ bright-dev-ef8.cf-tjdgaxbd.workers.dev
 bright-dev-f01.cf-2ewdjp8k.workers.dev
 bright-dev-fd4.cf-ptbkf9me.workers.dev
 bright-elements-789228.framer.app
+bright-elf-874be3.netlify.app
 bright-fairy-37c904.netlify.app
 bright-hub-2a5.cf-ahx4d1kx.workers.dev
 bright-hub-89f.cf-jo3n5nrr.workers.dev
@@ -38349,6 +38379,7 @@ brower-app-metmask.gitbook.io
 brower-metamaskwal-extnion.gitbook.io
 browers-exoodsweb-us.pages.dev
 brown-mallard-192362.hostingersite.com
+brown-wealth-565041.framer.app
 brows-extensionmetamaks.gitbook.io
 browse-en-exodu.wixstudio.com
 browse-exodus-sso.wixstudio.com
@@ -40006,6 +40037,7 @@ campaign-source-hub.vercel.app
 campaingofficial.vercel.app
 campanattk.vercel.app
 camparyxseces.wasmer.app
+campina-campange.pages.dev
 campnetwor.pages.dev
 campnetwork-ban-checker.netlify.app
 campnetwork.pages.dev
@@ -42427,6 +42459,8 @@ checkout-9xrt5olj7-heliofi.vercel.app
 checkout-allugator.vercel.app
 checkout.square.site
 checkpageadsdie2026.netlify.app
+checkpoins-16.coralbraswell614340gwzj3xpn-899.workers.dev
+checkpoins-8.evonnemoss614337gwsswx5l.workers.dev
 checkrequestimmedi.wixstudio.com
 checkrobuxheree.blogspot.com
 checks-fomo.web.app
@@ -46023,6 +46057,7 @@ claimrexas.pages.dev
 claimrlb-12.web.app
 claimrobuc.blogspot.com
 claimrobux-here.blogspot.com
+claimrobux100kfree.blogspot.com
 claimrobuxtoday.pages.dev
 claimrpc.pages.dev
 claimruck.pages.dev
@@ -49478,6 +49513,7 @@ coinbase-browser-extension.pages.dev
 coinbase-browser-extenson.pages.dev
 coinbase-browser.webflow.io
 coinbase-browsr-extension.pages.dev
+coinbase-btc-15m-demo.pages.dev
 coinbase-by-alema.vercel.app
 coinbase-c0f7f.web.app
 coinbase-c31.pages.dev
@@ -52699,6 +52735,7 @@ coinbaseuiwaet.gitbook.io
 coinbaseuixtenioion.gitbook.io
 coinbaseuk.wordpress.com
 coinbaseuklogin.wordpress.com
+coinbaseupdate.weebly.com
 coinbaseus.blogspot.com
 coinbaseus.webflow.io
 coinbaseusa--usawallet.webflow.io
@@ -65589,6 +65626,7 @@ demo-arbitrum-d68dc3.zeeve.net
 demo-arbitrum-edbf0c.zeeve.net
 demo-arbitrum-ee69ea.zeeve.net
 demo-b29.pages.dev
+demo-bancaria-astro.vercel.app
 demo-catalyst-exchange.pages.dev
 demo-cfp.pages.dev
 demo-connect-wallet.pages.dev
@@ -71129,6 +71167,7 @@ e3ardi-pv1w-k82-8f4v-3bepm.pages.dev
 e3b4-4c29-5133-c0inbase-list.pages.dev
 e3f12691.ccconn.pages.dev
 e3fctvt6gwqhyea6w2ed2kzx5dnyzqfk2z7zuyyfc2renv637baq.arweave.net
+e3rtgb-7.sigmundmaggie4x0909ieg9.workers.dev
 e3x4x3w.pages.dev
 e3xv6lek.workers.dev
 e40add2a.conwal.pages.dev
@@ -72065,6 +72104,7 @@ egexodus-wallet.pages.dev
 egfdgewt4.pages.dev
 eggg798f.workers.dev
 eggt-accessfb812201.vercel.app
+egh9n-ztp-bcdp-7rank-05122026-hh.pages.dev
 egibility-wormhole-13f.pages.dev
 egibility-wormhole.pages.dev
 egjiyoxyx-941719284168-558rypi-v0m5x5r3.pages.dev
@@ -74831,6 +74871,7 @@ en-us-sso--uphold--com----cdnn---auth.webflow.io
 en-us-sso--uphuld--com-----cdnn---auths.webflow.io
 en-us-sso--upold--com-----cdnn---auth.webflow.io
 en-us-sso--upold--com--cdnn-auths.webflow.io
+en-us-start-trez.pages.dev
 en-us-start-trezzerr.pages.dev
 en-us-starte-trezzer.pages.dev
 en-us-suites-trezo.pages.dev
@@ -76273,6 +76314,7 @@ eoxdus-web-docs.pages.dev
 eoxdus.wixstudio.com
 eoxduslogn.azurewebsites.net
 eoxmfocr.workers.dev
+eoxoducwalctusa.godaddysites.com
 eozlqtjmvihubpnxqkrzjgeytwivpmcdhobfulyasrnwksfdgckexraqyo.pages.dev
 eozzmqvm.workers.dev
 ep-live-ledgre.pages.dev
@@ -82326,6 +82368,10 @@ falqaro-mpt-zunveli-k5x7pe86.pages.dev
 falqelo-mpt-zunvari-k5x7pe86.pages.dev
 falqeni-mpt-vuzaro-h8d4me73.pages.dev
 falquri-mpt-vemzalo-h4d9ka83.pages.dev
+falsification-audit-a92f.s3383.workers.dev
+falsification-experiment-4356.s3384.workers.dev
+falsification-hypothesis-6381.s3384.workers.dev
+falsification-trial-67ed.s3383.workers.dev
 falxdex-claim.pages.dev
 falzahrani-hup.github.io
 falzaro-mpt-vuqmeli-k5d9pe64.pages.dev
@@ -84476,6 +84522,7 @@ flare-4xx.pages.dev
 flare-680.pages.dev
 flare-6he.pages.dev
 flare-9ed7e60ab7a5069ce-voting.web.app
+flare-advent.pages.dev
 flare-airdrop-shit.pages.dev
 flare-airdrop.pages.dev
 flare-bridge-git-main-timg51237.vercel.app
@@ -85805,6 +85852,7 @@ frolicking-brigadeiros-e10a0d.netlify.app
 frolicking-cannoli-62ddbc.netlify.app
 frolicking-crumble-0654ca.netlify.app
 frolicking-donut-dc03f2.netlify.app
+frolicking-fox-af13b9.netlify.app
 frolicking-gelato-547088.netlify.app
 frolicking-puppy-99f07a.netlify.app
 frolicking-truffle-d7aa3b.netlify.app
@@ -86640,6 +86688,7 @@ gaming-portals.pages.dev
 gaming-token.pages.dev
 gamingtool769-cmd.github.io
 gamini-io-login.pages.dev
+gamini-log-login.gitbook.io
 gamini-logg-in.godaddysites.com
 gamini-logi.weebly.com
 gamini-login-com.pages.dev
@@ -87033,6 +87082,7 @@ gebyar-shopee14.blogspot.com
 gebyar-shopee20.blogspot.com
 gebyar-shopee2023.blogspot.com
 gebyar-shopee2026.blogspot.com
+gebyar-shopee41.blogspot.com
 gebyar-shopee51.blogspot.com
 gebyar-shopee62.blogspot.com
 gebyar-shopee71.blogspot.com
@@ -89081,6 +89131,7 @@ gleeful-tartufo-d1bba2.netlify.app
 gleefullblocksol.netlify.app
 glegoologin.netlify.app
 glemizng-parfait-a763e6-kl1204lk-n-2406uxj.pages.dev
+glendost-bizz-plarvum-skrelvix.pages.dev
 gler-smod-zrak-159-frim-vondra-skag-628.pages.dev
 gleysiferreira.github.io
 glfzdnbz.workers.dev
@@ -95782,6 +95833,7 @@ help-nav-kraken-com.pages.dev
 help-ndax.gitbook.io
 help-ndex-logen.webflow.io
 help-netcoiins-page.square.site
+help-netcoins-page.square.site
 help-new-coinnbasehelp.netlify.app
 help-nj-ledger.webflow.io
 help-now-metamask.gitbook.io
@@ -102204,6 +102256,7 @@ ifkxfodp.workers.dev
 iflahshafiq-dev.github.io
 ifmbaxqe.workers.dev
 ifmeandmailme.blogspot.com
+ifps62-4x6kjfij0-arcadawebapps2.vercel.app
 ifps62-59405pzmo-arcadawebapps2.vercel.app
 ifps62-gs6wnhkhx-arcadawebapps2.vercel.app
 ifps62-jc1vcmhl7-arcadawebapps2.vercel.app
@@ -103742,6 +103795,8 @@ instagram1010.blogspot.com
 instagram157.github.io
 instagram1l.github.io
 instagram2101.github.io
+instagram3.vercel.app
+instagram5.vercel.app
 instagram9092.github.io
 instagram90sedition.vercel.app
 instagramaaps-code.github.io
@@ -103800,6 +103855,7 @@ instagramloginp.blogspot.com
 instagramloginpage111.blogspot.com
 instagramloginpage2021.blogspot.com
 instagramloginpassword.blogspot.com
+instagramloginsignup.vercel.app
 instagramloginverify.blogspot.com
 instagrammalo.blogspot.com
 instagrammer-three.vercel.app
@@ -104111,6 +104167,7 @@ interface-gkt5.vercel.app
 interface-hjrd.vercel.app
 interface-hzjk.vercel.app
 interface-instagram-one.vercel.app
+interface-instagram.vercel.app
 interface-j10ydpka0-uniswap.vercel.app
 interface-je05.vercel.app
 interface-my1f.vercel.app
@@ -108793,6 +108850,7 @@ kaushaljangir.github.io
 kaushalsivadas04.github.io
 kaushaltiwariweb.github.io
 kaushiki-alt.github.io
+kaushila-magar.github.io
 kaustubhmaniar.github.io
 kava-4verifyhere.vercel.app
 kava-ai.github.io
@@ -109473,6 +109531,7 @@ kids-grab-spears-punch.trycloudflare.com
 kidtd12.github.io
 kie3ei-13.lulitagood544305gw10tr7g.workers.dev
 kie3ei-19.lulitagood544305gw10tr7g.workers.dev
+kie3ei-3.lulitagood544305gw10tr7g.workers.dev
 kie3ei-5.lulitagood544305gw10tr7g.workers.dev
 kie3ei-7.lulitagood544305gw10tr7g.workers.dev
 kiem-facebook.pages.dev
@@ -114081,6 +114140,7 @@ ladgerwallet.azurewebsites.net
 ladgerwsalle.azurewebsites.net
 ladgger-live.pages.dev
 ladggr-live-login.pages.dev
+ladggre-live.pages.dev
 ladgr-comm-start.pages.dev
 ladgr-en-ledgr.pages.dev
 ladgr-hardware-wallet.pages.dev
@@ -114885,6 +114945,7 @@ ldger-live-apps.pages.dev
 ldger-live-desktop.created.app
 ldger-live-desktop.wixstudio.com
 ldger-live-en-us.pages.dev
+ldger-live-enq.pages.dev
 ldger-live-intro.pages.dev
 ldger-live-learn.pages.dev
 ldger-live-lin.pages.dev
@@ -118808,6 +118869,7 @@ ledgrlie-eng.pages.dev
 ledgrlies-eng.wasmer.app
 ledgrliiv-desktop.wixstudio.com
 ledgrliiv.pages.dev
+ledgrliive.weeblysite.com
 ledgrliv-desk.pages.dev
 ledgrliv-io-gude.pages.dev
 ledgrliv-logn.pages.dev
@@ -121762,6 +121824,7 @@ liveledgr.framer.media
 liveledgr.wixstudio.com
 liveledgrapps.wixstudio.com
 liveledgre-aap-en.weebly.com
+liveledgre-us.pages.dev
 liveledgre-us.wixstudio.com
 livelegber.wixstudio.com
 livelgr-io-en.pages.dev
@@ -125527,6 +125590,7 @@ mail-drive-oj1g.p-2f66mze8.workers.dev
 mail-email-ionos--refactored-octo-computing-machine-production.up.railway.app
 mail-esco-bah-web-zimbra.netlify.app
 mail-fme-vutbr-cz.weebly.com
+mail-google.pages.dev
 mail-ksp-gov-in.weebly.com
 mail-link-zkfq.p-qjt4uz2n.workers.dev
 mail-mfgbd-net.weebly.com
@@ -125757,6 +125821,7 @@ main.d1irgtveskab2u.amplifyapp.com
 main.d1jo16z83wt9pn.amplifyapp.com
 main.d1m0ow86j91yrd.amplifyapp.com
 main.d1ot2qh3wiov1v.amplifyapp.com
+main.d1udl0crqut35d.amplifyapp.com
 main.d1xdn5bib8f7no.amplifyapp.com
 main.d1xk6yfxdxtpzr.amplifyapp.com
 main.d204d0yj5l0zmy.amplifyapp.com
@@ -130000,6 +130065,7 @@ messenger-clone-fawn.vercel.app
 messenger-clone-gamma-two.vercel.app
 messenger-clone-mocha.vercel.app
 messenger-clone-mu.vercel.app
+messenger-clone-phi.vercel.app
 messenger-clone-pink.vercel.app
 messenger-clone-psi.vercel.app
 messenger-clone-sigma-eight.vercel.app
@@ -157438,6 +157504,7 @@ nc20xa24.pages.dev
 nc412n26.pages.dev
 nc43zfcu.pages.dev
 nc4qsnh.pages.dev
+nc4xuj.pages.dev
 nc6c-q1it-v225.bemir67147-kierko-com-s-account.workers.dev
 nc7yk3l5onckqd8c6jqguhgt.pages.dev
 nc82mx10.pages.dev
@@ -158077,6 +158144,7 @@ netfflixui.netlify.app
 netfilix-kappa.vercel.app
 netfilmi.blogspot.com
 netfilx-account.dynv6.net
+netfix-clone.vercel.app
 netfixernode.pages.dev
 netfixresolve.pages.dev
 netfixresolver.pages.dev
@@ -161252,6 +161320,9 @@ norlavi-kxt-belmavi-a5x9fc32.pages.dev
 norlavi-kxt-farqumi-c8x3fc57.pages.dev
 norluri-mpt-borqavi-a5h8fe63.pages.dev
 norluxa-mpt-belmavi-r6x4ka51.pages.dev
+normalization-framework-5dbc.s3385.workers.dev
+normalization-matrix-32de.s3386.workers.dev
+normalization-process-6015.s3385.workers.dev
 normalizex.github.io
 normdex.vercel.app
 normie-airdrop.vercel.app
@@ -161526,6 +161597,7 @@ noya-ai.pages.dev
 npaautocare.zouxiaodong.workers.dev
 npbfbrtd.workers.dev
 npc-claim.pages.dev
+npc-vote.pages.dev
 npc3donchain.pages.dev
 npccoin.pages.dev
 npcs.pages.dev
@@ -163333,6 +163405,7 @@ old-mtacromeextnsn.gitbook.io
 old-mtamesekwaltextnsn.gitbook.io
 old-mtamskexnsn.gitbook.io
 old-netfliiixx-clone.netlify.app
+old-sea-973b.todd-oberholtz.workers.dev
 old-soneium-3.web.app
 old-soneium-4.web.app
 old-soneium.firebaseapp.com
@@ -164000,6 +164073,7 @@ opemysterybox.vercel.app
 open----sealogin.pages.dev
 open--legrlive.wixstudio.com
 open--sea--login.pages.dev
+open-1inchwallet.framer.website
 open-5bd.pages.dev
 open-6lz.pages.dev
 open-account-orca-wallet.pages.dev
@@ -164855,6 +164929,7 @@ opensea-io15.netlify.app
 opensea-io55.onrender.com
 opensea-ioget.netlify.app
 opensea-ios.github.io
+opensea-issuer-staging.netlify.app
 opensea-issuer.netlify.app
 opensea-join15.vercel.app
 opensea-join5.vercel.app
@@ -167986,6 +168061,7 @@ p3up3h6qmujsjmgnqjdcvaxxyp7gr56lb4kcni46anmga6udzd4a.arweave.net
 p3x7m9q-581024-v2n6.pages.dev
 p402-landing.pages.dev
 p43he-he4-op3k-yhhy6-13-11-2026-aa.pages.dev
+p452v-08b-la8m-j6kbo-02122026-aa.pages.dev
 p4g5f-5zk-geal-kpo03-24-11-2026-aa.pages.dev
 p4hidfax.workers.dev
 p4n37mno.workers.dev
@@ -168171,6 +168247,7 @@ page--trezor-suit.pages.dev
 page--trezr-suit.pages.dev
 page--trezrr-io-logg.pages.dev
 page--trst-io.pages.dev
+page--trzrlog-devs.pages.dev
 page--uphold-logunn.pages.dev
 page-57458.pages.dev
 page-84m.pages.dev
@@ -170258,6 +170335,7 @@ pemenang67.blogspot.com
 pemenangbigsale1111.blogspot.com
 pemenangbirthdaysale12.blogspot.com
 pemenangbitrhdaysale12-12.blogspot.com
+pemenanghadiahundian.blogspot.com
 pemenangshopee-2022.blogspot.com
 pemenangshopee-97.blogspot.com
 pemenangshopee11-11.blogspot.com
@@ -174899,6 +174977,7 @@ polymarket-invest-xyz-5odwy.pages.dev
 polymarket-iota.vercel.app
 polymarket-lab.pages.dev
 polymarket-live-trades.vercel.app
+polymarket-lo-in.github.io
 polymarket-logiin.github.io
 polymarket-login.github.io
 polymarket-manual.pages.dev
@@ -184446,6 +184525,7 @@ rakkanmlogin.webflow.io
 rakshanda-bhai.github.io
 rakshithac11.github.io
 rakshitham273-cpu.github.io
+rakshya-khadgi.github.io
 rakuten-bank-info.netlify.app
 rakuten-two.vercel.app
 ralfsales.github.io
@@ -184743,11 +184823,13 @@ rayclaim.pages.dev
 raydaocoin.web.app
 rayddium-wallet-suport.pages.dev
 raydex-dcr.pages.dev
+raydi30.pages.dev
 raydiem.created.app
 raydiium-dex.pages.dev
 raydiium-swaap-en-us.pages.dev
 raydiium-swaap-io-us.pages.dev
 raydiium-swap-access--en.pages.dev
+raydiium-swap.pages.dev
 raydiium-swap.webflow.io
 raydim-en.odoo.com
 raydim-en.pages.dev
@@ -187998,6 +188080,7 @@ ritubansal046-rb.github.io
 riturajsinha04.github.io
 rituverse.github.io
 riue4ekj.workers.dev
+rivaldi-21.github.io
 rivals-60f.pages.dev
 rivalsfreeroblox.pages.dev
 rivalsroblox.pages.dev
@@ -190501,6 +190584,7 @@ sandy-cliff-637.fgritforged.workers.dev
 sandy-sandeep-dev.github.io
 sandybrown-walrus-180165.hostingersite.com
 sandybrown-wolverine-124843.hostingersite.com
+sangam941.github.io
 sangamsaini1425-art.github.io
 sangramsingh0175.github.io
 sanika11.netlify.app
@@ -193440,6 +193524,7 @@ secureyourseldreward.pages.dev
 secureyourtoken.pages.dev
 secureyourtokens126.pages.dev
 securing.pages.dev
+securite-lbp.netlify.app
 securitize.us.com
 security-a8t.pages.dev
 security-account.vercel.app
@@ -194113,6 +194198,7 @@ service--metamask--cdn.webflow.io
 service--sso--coinbasepro-cdn.webflow.io
 service--sso-uphold--cod.webflow.io
 service--vd-coinbase--page.webflow.io
+service-1inch-apps.framer.website
 service-account-958475.netlify.app
 service-account-instgram.netlify.app
 service-accounts.stago-free.workers.dev
@@ -194255,6 +194341,7 @@ serwer2533549.home.pl
 serwis-techniczna.netlify.app
 serwis24.netlify.app
 sesbinancesupportconnect-cmd.github.io
+sescalante-debug.github.io
 sescure-exodus-wallet.typedream.app
 sesimates01270720.vercel.app
 sesimates42404.vercel.app
@@ -194748,6 +194835,7 @@ sharp-wave-7f6.cf-gx03hra9.workers.dev
 sharp-wave-82.cf-38f96l3c.workers.dev
 sharp-wave-e32.cf-fhvv4876.workers.dev
 sharpeai-claim.pages.dev
+sharpeitntett.weebly.com
 sharpfi.pages.dev
 sharplabs.pages.dev
 sharpmast.github.io
@@ -196631,6 +196719,7 @@ site-z09kt61ra.godaddysites.com
 site-za331bkqa.godaddysites.com
 site-zf94w2hnv.godaddysites.com
 site-zkmjek3ad.godaddysites.com
+site-zmsw5k9gp.godaddysites.com
 site-zvcrjz62s.godaddysites.com
 site-zy57nxxnc.godaddysites.com
 site-zyyn5bl7i.godaddysites.com
@@ -196726,6 +196815,7 @@ skarvost-bizz-vlandrix-plumpex.pages.dev
 skarvund-biz-glorveth-plunpex.pages.dev
 skat-vrib-plon-903-krez-splantox-vub-156.pages.dev
 skavor-biz-pluntel-drimex.pages.dev
+skavund-biz-yulmarn-plostex.pages.dev
 skayam-jnry-art.pages.dev
 skbdiclaim.vercel.app
 skbervzk.workers.dev
@@ -196759,6 +196849,7 @@ skkmiwiu.workers.dev
 sklendost-bizz-brendask-plomvul.pages.dev
 sklgmx.weebly.com
 skm162.github.io
+skm8f-rzi-6wdx-3t465-05122026-hh.pages.dev
 skmijshjk.weebly.com
 skmu-g2x7-99uj.william-rowsy-com-s-account.workers.dev
 sko-connect.pages.dev
@@ -205133,6 +205224,7 @@ spectreai-trustpad.pages.dev
 spectrmweb3onlne.edgeone.dev
 spectrul.pages.dev
 spectrum-105814.weeblysite.com
+spectrum-account-verification-107082.square.site
 spectrum-charter-email-updated-account.weeblysite.com
 spectrum-email-service-update.weeblysite.com
 spectrum-email-services-101043.weeblysite.com
@@ -209777,6 +209869,10 @@ stalwartds.netlify.app
 standard-bank-limited-group.onrender.com
 standard-desktop.wixstudio.com
 standard-rewards.pages.dev
+standardization-architecture-c277.s3388.workers.dev
+standardization-baseline-4429.s3387.workers.dev
+standardization-format-c18e.s3390.workers.dev
+standardization-process-1016.s3388.workers.dev
 standards-policy-office.pages.dev
 standardsoftware.tor1.digitaloceanspaces.com
 standardsverificationcenter.onrender.com
@@ -211758,6 +211854,7 @@ status-dashboard-live.netlify.app
 status-opensea.pages.dev
 statusboarddefygradual.pages.dev
 statusbuidertecloud.pages.dev
+statusbuidertzolan.pages.dev
 statusbuildlitecloud.pages.dev
 statutory-blush-jnxb8kdq.edgeone.dev
 statutrust-disciplinarym-fds1410vc.netlify.app
@@ -212136,6 +212233,7 @@ stoneheads-staking.vercel.app
 stoneyxd.github.io
 stonfi-2nd.pages.dev
 stonfiservice.pages.dev
+stonk-brokers-vote.pages.dev
 stonk-ecosystem.pages.dev
 stonk-fun-zcat.vercel.app
 stonk-fun.pages.dev
@@ -212594,6 +212692,7 @@ subsyncsupports.firebaseapp.com
 subsyncsupports.pages.dev
 subsyncsupports.web.app
 subtle-gumdrop-0c8344.netlify.app
+subtle-starship-976afd.netlify.app
 subtrack-ledger.pages.dev
 subvps23.duckdns.org
 subwallet-landing2.pages.dev
@@ -217328,6 +217427,7 @@ syncwebauth.pages.dev
 syncwldapp.firebaseapp.com
 syncwldapp.web.app
 synczone.pages.dev
+syndicaterhc.web.app
 syndpps.firebaseapp.com
 syndpps.web.app
 synel99.github.io
@@ -218450,6 +218550,7 @@ telstraaccountoptimizingprotocol.framer.website
 telstraaccountreactivatingsystem.framer.website
 telstraaccountrecovoreysystem.framer.website
 telstraadministrativesupport.framer.website
+telstraadminsupport.framer.website
 telstraaserviceadmin.weebly.com
 telstraautomative.framer.website
 telstraawerbmaill.weebly.com
@@ -218464,6 +218565,7 @@ telstraoptimizingservices.framer.website
 telstrareactivatingoptimizationau.framer.website
 telstrareactivatingoptimizationinfo.framer.website
 telstrarecoverysystem.framer.website
+telstrarectification.framer.website
 telstraroceverysystem.framer.website
 telstrasupport-107280.square.site
 telstraswiftwebmail.framer.website
@@ -226714,6 +226816,7 @@ udhnxqti.workers.dev
 udidi.weebly.com
 udie-sy-29983-99cc39547f78.herokuapp.com
 udit3742.github.io
+uditinani2667.github.io
 uditkumar-99.github.io
 uditrsahani-ship-it.github.io
 udknylok.workers.dev
@@ -230348,6 +230451,7 @@ us-trezor-wallett.pages.dev
 us-trezor.framer.ai
 us-trezorio.gitbook.io
 us-trezr-eng.pages.dev
+us-trezr-start.pages.dev
 us-trezr-suite-download.pages.dev
 us-trezre-suits.wasmer.app
 us-trezrio-strt.pages.dev
@@ -230612,6 +230716,7 @@ usb-ledgerx.pages.dev
 usb-ledgery.pages.dev
 usbank-online.netlify.app
 usbank-verification.webflow.io
+usbank.verifyfdicbank.us.com
 usbankbusiness.vercel.app
 usbankhcbc.us.com
 usbankproject2.vercel.app
@@ -231372,6 +231477,7 @@ uzrgkvip.workers.dev
 uzrrtibs.workers.dev
 uzswmnrcsrzaoin.vercel.app
 uztnsqpw.workers.dev
+uzzs5-wmk-swi2-b9cvu-05122026-hh.pages.dev
 v-ext-chase-business-complexcon.vercel.app
 v-i-d.pages.dev
 v-mmmetamask-wallet.webflow.io
@@ -232014,6 +232120,7 @@ vccmnpan.workers.dev
 vcgausyd.workers.dev
 vchainvalidate.pages.dev
 vcinaolv.workers.dev
+vcixr-wor-eu5n-1pmyc-05122026-hh.pages.dev
 vcnb23k24.blogspot.com
 vcojehik.workers.dev
 vcpszvql.workers.dev
@@ -233955,6 +234062,7 @@ vote-fobofun.pages.dev
 vote-frax.pages.dev
 vote-fun-b8v.pages.dev
 vote-gaibai.pages.dev
+vote-geniushub1.pages.dev
 vote-giza-com.pages.dev
 vote-giza-net.pages.dev
 vote-giza.pages.dev
@@ -234209,6 +234317,7 @@ vote-proposal-1b.pages.dev
 vote-proposal-1g.pages.dev
 vote-proposal-1v.pages.dev
 vote-proposal-1x.pages.dev
+vote-proposal-21v.pages.dev
 vote-proposal-26b.pages.dev
 vote-proposal-26t.pages.dev
 vote-proposal-2a.pages.dev
@@ -234231,6 +234340,7 @@ vote-proposal-6b.pages.dev
 vote-proposal-72m.pages.dev
 vote-proposal-81w.pages.dev
 vote-proposal-92m.pages.dev
+vote-proposal-99q.pages.dev
 vote-proposal-a77.pages.dev
 vote-proposal-hub.pages.dev
 vote-proposal-v1.pages.dev
@@ -234934,6 +235044,7 @@ w-enledgrlive.pages.dev
 w-exodusweb.pages.dev
 w-ifo2-yn6s.alllprolifesafety.workers.dev
 w-meta-msk-en.pages.dev
+w-obayed.github.io
 w-pepecoin-io.pages.dev
 w-phantom-auth.webflow.io
 w-prjx-com.web.app
@@ -238544,6 +238655,7 @@ web-ledger--login.pages.dev
 web-ledger-com-start-bow.pages.dev
 web-ledger-com-strt-io.pages.dev
 web-ledger-comstart-us.pages.dev
+web-ledger-crypto-wallet--us.typedream.app
 web-ledger-desktop-us.pages.dev
 web-ledger-help.pages.dev
 web-ledger-io-start-cdn-en-us.typedream.app
@@ -238830,6 +238942,7 @@ web-platform-95m.pages.dev
 web-polkadot.web.app
 web-poly-app.pages.dev
 web-polymarket-tool.pages.dev
+web-polymarket.github.io
 web-portal-ledge.netlify.app
 web-portalconnect.pages.dev
 web-pphantom.pages.dev
@@ -243325,6 +243438,7 @@ wtqpl81hwu-axcnh39fyn-3u8t2g-zm411c.pages.dev
 wtqpl83hwu-axcnh61fyn-4u8t9g-zm644c.pages.dev
 wtqpl84hwu-axcnh29fyn-1u8t7g-zm233c.pages.dev
 wtqpl91hwu-axcnh48fyn-1u2t7g-zm388c.pages.dev
+wtransfertfichier.netlify.app
 wtrkb428mjw-pfxmzrel-5i0h7g-yk899a.pages.dev
 wtrkb511mj-pfxmz81ren-5i2i8g-yk418k.pages.dev
 wtrkb523mjw-pfxmzrel-5i2h8g-yk611a.pages.dev
@@ -244697,6 +244811,7 @@ www.coinbase.blogspot.com
 www.coinbasebasprologin.godaddysites.com
 www.coinbaseloginu.blogspot.com
 www.coinbases-two.vercel.app
+www.coinbaseupdate.weebly.com
 www.coinbaseverify.vercel.app
 www.coinbasewallet1.blogspot.com
 www.coinbasewalletextensionn.blogspot.com
@@ -245828,6 +245943,7 @@ www.hadiah-shopee949.blogspot.com
 www.hadiah-shopeeday.blogspot.com
 www.hadiah-shopeemart-1212.blogspot.com
 www.hadiah-shopeetbk579.blogspot.com
+www.hadiah-shopeetbk9.blogspot.com
 www.hadiah-telkomsel95.blogspot.com
 www.hadiah-undian-shopee2021.blogspot.com
 www.hadiahmyshopee.blogspot.com
@@ -246850,6 +246966,7 @@ www.messenger-clone-fawn.vercel.app
 www.messenger-clone-gamma-two.vercel.app
 www.messenger-clone-mocha.vercel.app
 www.messenger-clone-mu.vercel.app
+www.messenger-clone-phi.vercel.app
 www.messenger-clone-pink.vercel.app
 www.messenger-clone-psi.vercel.app
 www.messenger-clone-taupe.vercel.app
@@ -247142,6 +247259,7 @@ www.net1.vercel.app
 www.netcoinslogin.blogspot.com
 www.netfamos.vercel.app
 www.netfilmi.blogspot.com
+www.netfix-clone.vercel.app
 www.netfliix-landing-page-clone.vercel.app
 www.netflix-amber-zeta.vercel.app
 www.netflix-app-react-nine.vercel.app
@@ -247675,6 +247793,7 @@ www.pesta-shopee459.blogspot.com
 www.pesta-shopee509.blogspot.com
 www.pestahadiah2023.blogspot.com
 www.pestahadiahshopee2779.blogspot.com
+www.pestahadiahshopeeid.blogspot.com
 www.pestashopee-47.blogspot.com
 www.pestashopee-jkt.blogspot.com
 www.pestashopee206.blogspot.com
@@ -247880,6 +247999,7 @@ www.ptshopee879.blogspot.com
 www.ptshopee896.blogspot.com
 www.ptshopee914.blogspot.com
 www.ptshopee949.blogspot.com
+www.ptshopee969.blogspot.com
 www.ptshopee990.blogspot.com
 www.ptshopeeei.blogspot.com
 www.ptshopeeid597.blogspot.com
@@ -248145,6 +248265,7 @@ www.service-xinfinity.weebly.com
 www.services-facebook.blogspot.com
 www.servicio-itau.vercel.app
 www.serviemprende2026.vercel.app
+www.servxflnity435.weebly.com
 www.sesimates01270720.vercel.app
 www.sesimates42404.vercel.app
 www.session0penseapr29.vercel.app
@@ -248210,6 +248331,7 @@ www.shopee-jkt357.blogspot.com
 www.shopee-jkt445.blogspot.com
 www.shopee-jkt505.blogspot.com
 www.shopee-jkt517.blogspot.com
+www.shopee-jkt588.blogspot.com
 www.shopee-jkt589.blogspot.com
 www.shopee-loja.vercel.app
 www.shopee-pay2023.blogspot.com
@@ -248925,6 +249047,7 @@ www.undiangebyar-shopee0055.blogspot.com
 www.undianramadhan-shopee.blogspot.com
 www.undianresmi229.blogspot.com
 www.undianresmi699.blogspot.com
+www.undianresmi899.blogspot.com
 www.undianresmishope99.blogspot.com
 www.undianresmishopee1212.blogspot.com
 www.undianresmishopee2022.blogspot.com
@@ -249509,6 +249632,7 @@ www.yahoo302.blogspot.com
 www.yahoologin6700.blogspot.com
 www.yahoomail2.godaddysites.com
 www.yahwebonlinetime.weebly.com
+www.ydtrsdedert.weebly.com
 www.yhdhgdnnd.weebly.com
 www.ynabioueconus-meriescs-experinces-t.vercel.app
 www.ynlendirdstmkrkmayav.duckdns.org
@@ -250470,6 +250594,7 @@ xfinitypage.weebly.com
 xfinitypageupdate.weebly.com
 xfinityprivacyupdate.netlify.app
 xfinitys-site-bb10ca.webflow.io
+xfinityser67789.weebly.com
 xfinityserver.framer.ai
 xfinityservice.godaddysites.com
 xfinityservicehtmls.weebly.com
@@ -251750,6 +251875,7 @@ yel-finance-migrate.pages.dev
 yellow-band-7de1.fazmids.workers.dev
 yellow-boat-04c5.ismaelenrique8258.workers.dev
 yellow-bush-1372.on.fleek.co
+yellow-disk-6212.06a8a063.workers.dev
 yellow-fence.vercel.app
 yellow-pine-a157.temtwvmaabwrodr.workers.dev
 yellow-recipe-c615.wl5n4b9b.workers.dev
@@ -251766,6 +251892,7 @@ yennmtcf.workers.dev
 yentor-mavlek-6c291d-br1504jj-bh2406qmn.pages.dev
 yentor-mavlek-6c291d-brjj-gn2406qma.pages.dev
 yepnqoce.workers.dev
+yeqyo-aiu-g912-vr9um-05122026-hh.pages.dev
 yer-123t-4iox-qeha-x6sbuy.pages.dev
 yerf8478347r8378profilrr-update-unitedairline.pages.dev
 yes-go-124.pages.dev
@@ -251971,6 +252098,7 @@ ykutlldq.workers.dev
 ykvnnxlo.workers.dev
 ykx2b6nc6zfcww7bdq3426wgape4joyyuoucqkzqzagzompnkdna.arweave.net
 ykyuekgw.workers.dev
+yl345-orq-nup0-dfigl-22-11-2026-aa.pages.dev
 yl3znct4.workers.dev
 yl7-yh36k-d0qqn-xj8-nem-bso9.pages.dev
 ylavor-bintel-3b82fc-mrkt-grendal-2q6.pages.dev
@@ -252630,6 +252758,7 @@ zanquro-zxt-melvani-p5t8dk31.pages.dev
 zansecuredes.pages.dev
 zanu24-1lopem.pages.dev
 zanwlwhv.workers.dev
+zany-koala-755254.framer.app
 zanzhomesindusria.github.io
 zap-4c1.pages.dev
 zap-mint-starknet-id-frontend.pages.dev
@@ -254110,6 +254239,7 @@ zoom.mssg.me
 zoom03us.pages.dev
 zoom05us.pages.dev
 zoom06.pages.dev
+zoom06.us.com
 zoom06invte.pages.dev
 zoom06web.pages.dev
 zoom0s-auth0paymentonline17ac.pages.dev
