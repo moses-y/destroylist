@@ -1,10 +1,10 @@
-Sync: -5 OpenPhish, -412 MetaMask, +4 Phishunt, -414 SEAL, +64 ScamSn...
+Sync: +13 OpenPhish, +764 MetaMask, -2 Phishunt, +762 SEAL, +95 ScamS...
 
-Total domains: 1,198,829
+Total domains: 1,200,263
 
 Changes:
-- OpenPhish: -5
-- MetaMask: -412
-- Phishunt: +4
-- SEAL: -414
-- ScamSniffer: +64
+- OpenPhish: +13
+- MetaMask: +764
+- Phishunt: -2
+- SEAL: +762
+- ScamSniffer: +95
